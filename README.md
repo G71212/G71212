@@ -1,6 +1,6 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-11-29 02:37 UTC · kick-off times in UTC_
+_Generated 2026-11-29 14:19 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
@@ -135,6 +135,8 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 98 matches analysed across 27 leagues.
 
+**Results:** ✅ 2 won · ❌ 2 lost · 76 pending
+
 ### 🔒 Bankers: the day's safest tips
 
 | Kick-off | Match | Market | Tip | Probability | Fair odds | Result |
@@ -163,7 +165,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 18:30 | Germany · Bundesliga | Dortmund vs Leverkusen | BTTS & Over 2.5 | 56% ★★ | 1.78 | - |  |
 | 03:30 | USA · MLS | Portland Timbers vs FC Dallas | BTTS & Over 2.5 | 55% ★★ | 1.81 | - |  |
 | 18:15 | Norway · Eliteserien | Viking vs Valerenga | BTTS & Over 2.5 | 55% ★★ | 1.81 | - |  |
-| 12:00 | England · Championship | Swansea vs Cardiff | BTTS & Over 2.5 | 55% ★ | 1.83 | - |  |
+| 12:00 | England · Championship | Swansea vs Cardiff | BTTS & Over 2.5 | 55% ★ | 1.83 | - | ❌ 3-0 |
 | 15:15 | Spain · La Liga | La Coruna vs Barcelona | BTTS & Over 2.5 | 55% ★ | 1.83 | - |  |
 | 15:00 | Scotland · Premiership | Hearts vs Celtic | BTTS & Over 2.5 | 54% ★ | 1.84 | - |  |
 | 13:00 | Switzerland · Super League | Luzern vs Lugano | BTTS & Over 2.5 | 54% ★ | 1.84 | - |  |
@@ -194,7 +196,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 14:30 | Germany · Bundesliga | Freiburg vs RB Leipzig | Over 2.5 | 65% ★ | 1.53 | 1.46 |  |
 | 03:30 | USA · MLS | Portland Timbers vs FC Dallas | Over 2.5 | 64% ★ | 1.55 | - |  |
 | 15:00 | Scotland · Premiership | Hearts vs Celtic | Over 2.5 | 64% ★ | 1.56 | 1.46 |  |
-| 12:00 | England · Championship | Swansea vs Cardiff | Over 2.5 | 64% ★ | 1.56 | 1.46 |  |
+| 12:00 | England · Championship | Swansea vs Cardiff | Over 2.5 | 64% ★ | 1.56 | 1.46 | ✅ 3-0 |
 | 13:00 | Switzerland · Super League | Luzern vs Lugano | Over 2.5 | 63% ★ | 1.58 | - |  |
 | 16:00 | Turkey · Süper Lig | Fenerbahce vs Erzurumspor | Over 2.5 | 63% ★ | 1.58 | 1.52 |  |
 
@@ -213,13 +215,13 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 12:30 | Germany · 2. Bundesliga | Braunschweig vs Wolfsburg | BTTS Yes | 66% ★★ | 1.52 | - |  |
 | 03:30 | USA · MLS | Portland Timbers vs FC Dallas | BTTS Yes | 65% ★★ | 1.53 | - |  |
 | 13:00 | Switzerland · Super League | Luzern vs Lugano | BTTS Yes | 65% ★ | 1.54 | - |  |
-| 12:00 | England · Championship | Swansea vs Cardiff | BTTS Yes | 65% ★ | 1.55 | - |  |
+| 12:00 | England · Championship | Swansea vs Cardiff | BTTS Yes | 65% ★ | 1.55 | - | ❌ 3-0 |
 | 15:00 | Denmark · Superliga | FC Copenhagen vs Midtjylland | BTTS Yes | 65% ★ | 1.55 | - |  |
 | 16:00 | Austria · Bundesliga | Salzburg vs LASK | BTTS Yes | 64% ★ | 1.56 | - |  |
 | 15:00 | Scotland · Premiership | Hearts vs Celtic | BTTS Yes | 64% ★ | 1.56 | - |  |
 | 12:30 | Belgium · Pro League | St Truiden vs Genk | BTTS Yes | 64% ★ | 1.56 | - |  |
 | 17:30 | Spain · Segunda División | Cadiz vs Cordoba | BTTS Yes | 63% ★ | 1.58 | - |  |
-| 11:15 | Netherlands · Eredivisie | Den Haag vs Utrecht | BTTS Yes | 63% ★ | 1.58 | - |  |
+| 11:15 | Netherlands · Eredivisie | Den Haag vs Utrecht | BTTS Yes | 63% ★ | 1.58 | - | ✅ 3-4 |
 | 13:30 | Norway · Eliteserien | Fredrikstad vs Aalesund | BTTS Yes | 63% ★ | 1.58 | - |  |
 | 13:30 | Netherlands · Eredivisie | For Sittard vs Heerenveen | BTTS Yes | 63% ★ | 1.59 | - |  |
 
@@ -332,9 +334,9 @@ _No upcoming matches in the published fixtures for this day._
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
 | 🔒 Bankers | 13/14 (93%), ROI +0% | 98/109 (90%), ROI -5% | 181/202 (90%), ROI -6% |
-| BTTS & Over 2.5 | 24/54 (44%) | 131/252 (52%) | 321/586 (55%) |
-| Over 2.5 Goals | 35/55 (64%), ROI -5% | 170/254 (67%), ROI -7% | 399/589 (68%), ROI -4% |
-| Both Teams To Score | 36/62 (58%) | 156/266 (59%) | 377/611 (62%) |
+| BTTS & Over 2.5 | 24/55 (44%) | 131/253 (52%) | 321/587 (55%) |
+| Over 2.5 Goals | 36/56 (64%), ROI -4% | 171/255 (67%), ROI -7% | 400/590 (68%), ROI -4% |
+| Both Teams To Score | 37/64 (58%) | 157/268 (59%) | 378/613 (62%) |
 | Double Chance | 55/69 (80%), ROI -6% | 242/290 (83%), ROI -6% | 572/676 (85%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.

@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
  "created_at": "2026-11-27T01:00:19+00:00",
- "updated_at": "2026-11-29T02:37:15+00:00",
+ "updated_at": "2026-11-29T14:19:08+00:00",
  "fixtures": [
   {
    "id": "BRA|2026-11-29|Botafogo RJ|Bahia",
@@ -840,8 +840,12 @@
    "flags": [
     "Den Haag new to league"
    ],
-   "result": null,
-   "predicted_at": "2026-11-27T15:10:18+00:00"
+   "result": [
+    3,
+    4
+   ],
+   "predicted_at": "2026-11-27T15:10:18+00:00",
+   "provisional": true
   },
   {
    "id": "I1|2026-11-29|Udinese|Fiorentina",
@@ -904,8 +908,12 @@
     113
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-11-27T15:10:18+00:00"
+   "result": [
+    1,
+    0
+   ],
+   "predicted_at": "2026-11-27T15:10:18+00:00",
+   "provisional": true
   },
   {
    "id": "E0|2026-11-29|Everton|Liverpool",
@@ -968,8 +976,12 @@
     112
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-11-27T15:10:18+00:00"
+   "result": [
+    1,
+    1
+   ],
+   "predicted_at": "2026-11-27T15:10:18+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-11-29|Swansea|Cardiff",
@@ -1032,8 +1044,12 @@
     91
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-11-27T15:10:18+00:00"
+   "result": [
+    3,
+    0
+   ],
+   "predicted_at": "2026-11-27T15:10:18+00:00",
+   "provisional": true
   },
   {
    "id": "B1|2026-11-29|St Truiden|Genk",
@@ -6509,8 +6525,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     3,
+     0
+    ],
+    "provisional": true
    },
    {
     "market": "btts_over25",
@@ -6953,8 +6973,12 @@
     "market_odds": 1.46,
     "edge": -0.063,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     3,
+     0
+    ],
+    "provisional": true
    },
    {
     "market": "over25",
@@ -7193,8 +7217,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     3,
+     0
+    ],
+    "provisional": true
    },
    {
     "market": "btts",
@@ -7295,8 +7323,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     3,
+     4
+    ],
+    "provisional": true
    },
    {
     "market": "btts",
