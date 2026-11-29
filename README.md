@@ -1,112 +1,16 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-11-28 22:48 UTC · kick-off times in UTC_
+_Generated 2026-11-29 02:37 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
 _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below the usual confidence bar_
 
-## Friday 27 November 2026
-
-24 matches analysed across 19 leagues.
-
-**Results:** ✅ 20 won · ❌ 11 lost · 32 pending
-
-### 🔒 Bankers: the day's safest tips
-
-| Kick-off | Match | Market | Tip | Probability | Fair odds | Result |
-|---|---|---|---|---|---|---|
-| 19:00 | Groningen vs Willem II | Double Chance | 1X | 90% | 1.12 | ✅ 1-1 |
-
-### 🔥 BTTS & Over 2.5
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 17:30 | Germany · 2. Bundesliga | Heidenheim vs Nurnberg | BTTS & Over 2.5 | 58% ★★ | 1.72 | - |  |
-| 20:00 | Spain · La Liga | Levante vs Santander | BTTS & Over 2.5 | 58% ★★ | 1.72 | - | ✅ 1-3 |
-| 19:45 | England · National League | Scunthorpe vs Wealdstone | BTTS & Over 2.5 | 56% ★★ | 1.79 | - |  |
-| 20:00 | England · Championship | Southampton vs Middlesbrough | BTTS & Over 2.5 | 52% ★ | 1.94 | - | ❌ 2-0 |
-| 19:30 | Germany · Bundesliga | Werder Bremen vs M'gladbach | BTTS & Over 2.5 | 50% ★ | 1.99 | - | ✅ 3-3 |
-| 17:00 | Turkey · Süper Lig | Rizespor vs Kasimpasa | BTTS & Over 2.5 | 47% ☆ | 2.12 | - |  |
-| 03:10 | Mexico · Liga MX | Club Leon vs Cruz Azul | BTTS & Over 2.5 | 47% ☆ | 2.13 | - | ❌ 0-4 |
-| 19:00 | Netherlands · Eredivisie | Groningen vs Willem II | BTTS & Over 2.5 | 47% ☆ | 2.13 | - | ❌ 1-1 |
-| 19:45 | Belgium · Pro League | Oud-Heverlee Leuven vs Kortrijk | BTTS & Over 2.5 | 47% ☆ | 2.14 | - |  |
-| 18:00 | Denmark · Superliga | Sonderjyske vs Brondby | BTTS & Over 2.5 | 47% ☆ | 2.14 | - |  |
-| 17:30 | Germany · 2. Bundesliga | Bochum vs Darmstadt | BTTS & Over 2.5 | 46% ☆ | 2.19 | - |  |
-| 17:00 | Poland · Ekstraklasa | Rakow vs Piast Gliwice | BTTS & Over 2.5 | 43% ☆ | 2.31 | - |  |
-| 20:00 | England · Premier League | Nott'm Forest vs Chelsea | BTTS & Over 2.5 | 43% ☆ | 2.35 | - | ✅ 3-2 |
-| 19:45 | France · Ligue 1 | Brest vs Paris FC | BTTS & Over 2.5 | 42% ☆ | 2.36 | - | ❌ 1-0 |
-
-### ⚽ Over 2.5 Goals
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 20:00 | Spain · La Liga | Levante vs Santander | Over 2.5 | 68% ★★ | 1.47 | 1.39 | ✅ 1-3 |
-| 17:30 | Germany · 2. Bundesliga | Heidenheim vs Nurnberg | Over 2.5 | 68% ★★ | 1.48 | 1.39 |  |
-| 19:00 | Netherlands · Eredivisie | Groningen vs Willem II | Over 2.5 | 67% ★ | 1.50 | 1.42 | ❌ 1-1 |
-| 19:45 | England · National League | Scunthorpe vs Wealdstone | Over 2.5 | 65% ★ | 1.54 | 1.45 |  |
-| 19:30 | Germany · Bundesliga | Werder Bremen vs M'gladbach | Over 2.5 | 62% ★ | 1.61 | 1.52 | ✅ 3-3 |
-| 20:00 | England · Championship | Southampton vs Middlesbrough | Over 2.5 | 60% ☆ | 1.66 | 1.55 | ❌ 2-0 |
-| 18:00 | Denmark · Superliga | Sonderjyske vs Brondby | Over 2.5 | 58% ☆ | 1.72 | - |  |
-| 17:30 | Germany · 2. Bundesliga | Bochum vs Darmstadt | Over 2.5 | 57% ☆ | 1.76 | 1.63 |  |
-| 17:00 | Turkey · Süper Lig | Rizespor vs Kasimpasa | Over 2.5 | 57% ☆ | 1.76 | 1.64 |  |
-| 19:45 | Belgium · Pro League | Oud-Heverlee Leuven vs Kortrijk | Over 2.5 | 56% ☆ | 1.78 | 1.63 |  |
-| 03:10 | Mexico · Liga MX | Club Leon vs Cruz Azul | Over 2.5 | 56% ☆ | 1.79 | - | ✅ 0-4 |
-| 17:00 | Poland · Ekstraklasa | Rakow vs Piast Gliwice | Over 2.5 | 53% ☆ | 1.87 | - |  |
-| 19:45 | France · Ligue 1 | Brest vs Paris FC | Over 2.5 | 51% ☆ | 1.97 | 1.86 | ❌ 1-0 |
-| 20:00 | England · Premier League | Nott'm Forest vs Chelsea | Over 2.5 | 51% ☆ | 1.97 | 1.86 | ✅ 3-2 |
-| 15:30 | Romania · Superliga | U. Cluj vs Sepsi Sf. Gheorghe | Over 2.5 | 50% ☆ | 1.99 | - |  |
-
-### 🎯 Both Teams To Score
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 17:30 | Germany · 2. Bundesliga | Heidenheim vs Nurnberg | BTTS Yes | 68% ★★ | 1.47 | - |  |
-| 20:00 | Spain · La Liga | Levante vs Santander | BTTS Yes | 67% ★★ | 1.48 | - | ✅ 1-3 |
-| 19:45 | England · National League | Scunthorpe vs Wealdstone | BTTS Yes | 66% ★★ | 1.52 | - |  |
-| 20:00 | England · Championship | Southampton vs Middlesbrough | BTTS Yes | 62% ★ | 1.60 | - | ❌ 2-0 |
-| 19:30 | Germany · Bundesliga | Werder Bremen vs M'gladbach | BTTS Yes | 60% ★ | 1.65 | - | ✅ 3-3 |
-| 17:00 | Turkey · Süper Lig | Rizespor vs Kasimpasa | BTTS Yes | 59% ☆ | 1.70 | - |  |
-| 03:10 | Mexico · Liga MX | Club Leon vs Cruz Azul | BTTS Yes | 59% ☆ | 1.70 | - | ❌ 0-4 |
-| 18:00 | Denmark · Superliga | Sonderjyske vs Brondby | BTTS Yes | 58% ☆ | 1.72 | - |  |
-| 19:45 | Belgium · Pro League | Oud-Heverlee Leuven vs Kortrijk | BTTS Yes | 58% ☆ | 1.72 | - |  |
-| 17:30 | Germany · 2. Bundesliga | Bochum vs Darmstadt | BTTS Yes | 57% ☆ | 1.76 | - |  |
-| 17:00 | Poland · Ekstraklasa | Rakow vs Piast Gliwice | BTTS Yes | 56% ☆ | 1.79 | - |  |
-| 20:00 | England · Premier League | Nott'm Forest vs Chelsea | BTTS Yes | 56% ☆ | 1.80 | - | ✅ 3-2 |
-| 19:45 | France · Ligue 1 | Brest vs Paris FC | BTTS Yes | 55% ☆ | 1.83 | - | ❌ 1-0 |
-| 19:00 | Netherlands · Eredivisie | Groningen vs Willem II | BTTS Yes | 54% ☆ | 1.84 | - | ✅ 1-1 |
-| 01:00 | Mexico · Liga MX | Pachuca vs Guadalajara Chivas | BTTS Yes | 53% ☆ | 1.89 | - | ✅ 2-1 |
-| 18:30 | Austria · Bundesliga | Grazer AK vs Altach | BTTS Yes | 52% ☆ | 1.93 | - |  |
-| 23:00 | Brazil · Serie A | Fluminense vs Cruzeiro | BTTS Yes | 51% ☆ | 1.98 | - | ❌ 0-1 |
-
-### 🛡️ Double Chance
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 19:00 | Netherlands · Eredivisie | Groningen vs Willem II | 1X | 90% 🔒 | 1.12 | 1.04 | ✅ 1-1 |
-| 19:30 | Poland · Ekstraklasa | Gornik Zabrze vs Wisla Plock | 1X | 87% ★★ | 1.14 | 1.07 |  |
-| 15:30 | Romania · Superliga | U. Cluj vs Sepsi Sf. Gheorghe | 1X | 84% ★ | 1.19 | 1.10 |  |
-| 18:00 | Denmark · Superliga | Sonderjyske vs Brondby | X2 | 79% ☆ | 1.26 | 1.16 |  |
-| 19:30 | Germany · Bundesliga | Werder Bremen vs M'gladbach | 1X | 79% ☆ | 1.27 | 1.19 | ✅ 3-3 |
-| 17:30 | Germany · 2. Bundesliga | Bochum vs Darmstadt | 1X | 79% ☆ | 1.27 | 1.17 |  |
-| 20:00 | Spain · La Liga | Levante vs Santander | 12 | 78% ☆ | 1.28 | 1.24 | ✅ 1-3 |
-| 19:45 | England · National League | Scunthorpe vs Wealdstone | 12 | 77% ☆ | 1.29 | 1.20 |  |
-| 17:30 | Germany · 2. Bundesliga | Heidenheim vs Nurnberg | 12 | 77% ☆ | 1.30 | 1.22 |  |
-| 17:00 | Poland · Ekstraklasa | Rakow vs Piast Gliwice | 1X | 77% ☆ | 1.30 | 1.22 |  |
-| 19:45 | Belgium · Pro League | Oud-Heverlee Leuven vs Kortrijk | 12 | 76% ☆ | 1.31 | 1.25 |  |
-| 20:00 | England · Championship | Southampton vs Middlesbrough | 12 | 76% ☆ | 1.32 | 1.26 | ✅ 2-0 |
-| 17:00 | Turkey · Süper Lig | Rizespor vs Kasimpasa | 12 | 75% ☆ | 1.33 | 1.24 |  |
-| 03:10 | Mexico · Liga MX | Club Leon vs Cruz Azul | 12 | 75% ☆ | 1.34 | 1.24 | ✅ 0-4 |
-| 20:15 | Portugal · Primeira Liga | Maritimo vs Nacional | 12 | 74% ☆ | 1.35 | 1.32 | ✅ 1-2 |
-| 19:45 | France · Ligue 1 | Brest vs Paris FC | 12 | 74% ☆ | 1.35 | 1.30 | ✅ 1-0 |
-| 01:00 | Mexico · Liga MX | Pachuca vs Guadalajara Chivas | 12 | 72% ☆ | 1.38 | 1.26 | ✅ 2-1 |
-
-
 ## Saturday 28 November 2026
 
 124 matches analysed across 26 leagues.
 
-**Results:** ✅ 18 won · ❌ 12 lost · 50 pending
+**Results:** ✅ 19 won · ❌ 12 lost · 49 pending
 
 ### 🔒 Bankers: the day's safest tips
 
@@ -223,7 +127,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 19:45 | Belgium · Pro League | Charleroi vs Beveren | 1X | 84% ★ | 1.19 | 1.11 |  |
 | 17:30 | Spain · La Liga | Elche vs Ath Madrid | X2 | 84% ★ | 1.19 | 1.11 | ✅ 2-3 |
 | 14:30 | Germany · Bundesliga | Mainz vs Union Berlin | 1X | 84% ★ | 1.19 | 1.12 | ✅ 2-1 |
-| 12:30 | England · Championship | Lincoln vs Wolves | X2 | 84% ★ | 1.20 | 1.12 |  |
+| 12:30 | England · Championship | Lincoln vs Wolves | X2 | 84% ★ | 1.20 | 1.12 | ✅ 0-0 |
 | 15:00 | England · Championship | Birmingham vs Bolton | 1X | 83% ★ | 1.20 | 1.13 | ❌ 2-4 |
 
 
@@ -418,15 +322,20 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 18:00 | Poland · Ekstraklasa | Korona Kielce vs Cracovia | 1X | 73% ☆ | 1.36 | 1.27 |  |
 | 19:30 | Italy · Serie B | Catanzaro vs Avellino | 12 | 73% ☆ | 1.38 | 1.28 |  |
 
+
+## Tuesday 01 December 2026
+
+_No upcoming matches in the published fixtures for this day._
+
 ## 📊 Track record
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
-| 🔒 Bankers | 26/27 (96%), ROI +3% | 101/112 (90%), ROI -5% | 181/202 (90%), ROI -6% |
-| BTTS & Over 2.5 | 36/74 (49%) | 142/267 (53%) | 321/586 (55%) |
-| Over 2.5 Goals | 50/75 (67%), ROI -2% | 182/269 (68%), ROI -6% | 399/589 (68%), ROI -4% |
-| Both Teams To Score | 47/82 (57%) | 167/282 (59%) | 377/611 (62%) |
-| Double Chance | 71/88 (81%), ROI -7% | 255/305 (84%), ROI -6% | 571/675 (85%), ROI -5% |
+| 🔒 Bankers | 13/14 (93%), ROI +0% | 98/109 (90%), ROI -5% | 181/202 (90%), ROI -6% |
+| BTTS & Over 2.5 | 24/54 (44%) | 131/252 (52%) | 321/586 (55%) |
+| Over 2.5 Goals | 35/55 (64%), ROI -5% | 170/254 (67%), ROI -7% | 399/589 (68%), ROI -4% |
+| Both Teams To Score | 36/62 (58%) | 156/266 (59%) | 377/611 (62%) |
+| Double Chance | 55/69 (80%), ROI -6% | 242/290 (83%), ROI -6% | 572/676 (85%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 

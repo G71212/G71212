@@ -704,8 +704,12 @@
     63
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-11-27T15:10:18+00:00"
+   "result": [
+    1,
+    0
+   ],
+   "predicted_at": "2026-11-27T15:10:18+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-11-28|Lincoln|Wolves",
@@ -771,8 +775,12 @@
     "Lincoln new to league",
     "Wolves relegated"
    ],
-   "result": null,
-   "predicted_at": "2026-11-27T15:10:18+00:00"
+   "result": [
+    0,
+    0
+   ],
+   "predicted_at": "2026-11-27T15:10:18+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-11-28|Preston|Norwich",
@@ -835,8 +843,12 @@
     137
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-11-27T15:10:18+00:00"
+   "result": [
+    1,
+    1
+   ],
+   "predicted_at": "2026-11-27T15:10:18+00:00",
+   "provisional": true
   },
   {
    "id": "E2|2026-11-28|Milton Keynes Dons|Notts County",
@@ -9615,8 +9627,12 @@
     "market_odds": 1.12,
     "edge": -0.0644,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     0,
+     0
+    ],
+    "provisional": true
    },
    {
     "market": "double_chance",
