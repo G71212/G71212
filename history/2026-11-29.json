@@ -6166,8 +6166,12 @@
     115
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-11-27T15:10:18+00:00"
+   "result": [
+    3,
+    1
+   ],
+   "predicted_at": "2026-11-27T15:10:18+00:00",
+   "provisional": true
   },
   {
    "id": "BRA|2026-11-29|Internacional|Bragantino",
@@ -6230,8 +6234,12 @@
     115
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-11-27T15:10:18+00:00"
+   "result": [
+    1,
+    0
+   ],
+   "predicted_at": "2026-11-27T15:10:18+00:00",
+   "provisional": true
   },
   {
    "id": "BRA|2026-11-29|Mirassol|Athletico-PR",
@@ -6294,8 +6302,12 @@
     77
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-11-27T15:10:18+00:00"
+   "result": [
+    3,
+    0
+   ],
+   "predicted_at": "2026-11-27T15:10:18+00:00",
+   "provisional": true
   },
   {
    "id": "BRA|2026-11-29|Atletico-MG|Vasco",
@@ -6358,8 +6370,12 @@
     114
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-11-27T15:10:18+00:00"
+   "result": [
+    0,
+    2
+   ],
+   "predicted_at": "2026-11-27T15:10:18+00:00",
+   "provisional": true
   },
   {
    "id": "ARG|2026-11-29|Boca Juniors|Gimnasia L.P.",
@@ -7827,8 +7843,12 @@
     "market_odds": 1.13,
     "edge": -0.0627,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     3,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "double_chance",
