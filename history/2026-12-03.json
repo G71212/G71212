@@ -1,13 +1,1547 @@
 {
  "date": "2026-12-03",
  "created_at": "2026-12-01T07:43:20+00:00",
- "updated_at": "2026-12-01T07:43:20+00:00",
- "fixtures": [],
+ "updated_at": "2026-12-01T10:10:21+00:00",
+ "fixtures": [
+  {
+   "id": "USA|2026-12-03|New England Revolution|Philadelphia Union",
+   "league": "USA",
+   "league_name": "USA · MLS",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-03T00:00:00+00:00",
+   "home": "New England Revolution",
+   "away": "Philadelphia Union",
+   "expected_goals": [
+    1.45,
+    1.58
+   ],
+   "model_expected_goals": [
+    1.54,
+    1.5
+   ],
+   "rho": -0.0306,
+   "probabilities": {
+    "home": 0.3489,
+    "draw": 0.2479,
+    "away": 0.4032,
+    "over25": 0.5837,
+    "under25": 0.4163,
+    "btts": 0.6114,
+    "btts_over25": 0.4973,
+    "dc_1x": 0.5968,
+    "dc_x2": 0.6511,
+    "dc_12": 0.7521
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1141
+    ],
+    [
+     "1-2",
+     0.0873
+    ],
+    [
+     "2-1",
+     0.0804
+    ]
+   ],
+   "market": {
+    "home": 0.3362,
+    "draw": 0.2608,
+    "away": 0.403,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.73,
+    "draw": 3.45,
+    "away": 2.31,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    103,
+    106
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-01T10:10:21+00:00"
+  },
+  {
+   "id": "BRA|2026-12-03|Athletico-PR|Sao Paulo",
+   "league": "BRA",
+   "league_name": "Brazil · Serie A",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-03T00:30:00+00:00",
+   "home": "Athletico-PR",
+   "away": "Sao Paulo",
+   "expected_goals": [
+    1.77,
+    0.77
+   ],
+   "model_expected_goals": [
+    1.52,
+    1.02
+   ],
+   "rho": -0.0382,
+   "probabilities": {
+    "home": 0.6086,
+    "draw": 0.2373,
+    "away": 0.1542,
+    "over25": 0.4656,
+    "under25": 0.5344,
+    "btts": 0.4486,
+    "btts_over25": 0.3371,
+    "dc_1x": 0.8458,
+    "dc_x2": 0.3914,
+    "dc_12": 0.7627
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1359
+    ],
+    [
+     "2-0",
+     0.1238
+    ],
+    [
+     "1-1",
+     0.1116
+    ]
+   ],
+   "market": {
+    "home": 0.6353,
+    "draw": 0.218,
+    "away": 0.1467,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.52,
+    "draw": 4.08,
+    "away": 5.88,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    75,
+    114
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-01T10:10:21+00:00"
+  },
+  {
+   "id": "BRA|2026-12-03|Bahia|Atletico-MG",
+   "league": "BRA",
+   "league_name": "Brazil · Serie A",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-03T00:30:00+00:00",
+   "home": "Bahia",
+   "away": "Atletico-MG",
+   "expected_goals": [
+    1.47,
+    1.0
+   ],
+   "model_expected_goals": [
+    1.45,
+    1.01
+   ],
+   "rho": -0.0382,
+   "probabilities": {
+    "home": 0.4754,
+    "draw": 0.2728,
+    "away": 0.2518,
+    "over25": 0.4461,
+    "under25": 0.5539,
+    "btts": 0.4896,
+    "btts_over25": 0.3603,
+    "dc_1x": 0.7482,
+    "dc_x2": 0.5246,
+    "dc_12": 0.7272
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1293
+    ],
+    [
+     "1-0",
+     0.1203
+    ],
+    [
+     "2-0",
+     0.0917
+    ]
+   ],
+   "market": {
+    "home": 0.4854,
+    "draw": 0.2549,
+    "away": 0.2596,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.96,
+    "draw": 3.57,
+    "away": 3.51,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    113,
+    113
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-01T10:10:21+00:00"
+  },
+  {
+   "id": "BRA|2026-12-03|Bragantino|Fluminense",
+   "league": "BRA",
+   "league_name": "Brazil · Serie A",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-03T00:30:00+00:00",
+   "home": "Bragantino",
+   "away": "Fluminense",
+   "expected_goals": [
+    1.51,
+    0.89
+   ],
+   "model_expected_goals": [
+    1.3,
+    1.12
+   ],
+   "rho": -0.0382,
+   "probabilities": {
+    "home": 0.5121,
+    "draw": 0.2694,
+    "away": 0.2185,
+    "over25": 0.4317,
+    "under25": 0.5683,
+    "btts": 0.4654,
+    "btts_over25": 0.3388,
+    "dc_1x": 0.7815,
+    "dc_x2": 0.4879,
+    "dc_12": 0.7306
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1317
+    ],
+    [
+     "1-1",
+     0.1266
+    ],
+    [
+     "2-0",
+     0.103
+    ]
+   ],
+   "market": {
+    "home": 0.543,
+    "draw": 0.242,
+    "away": 0.215,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.76,
+    "draw": 3.72,
+    "away": 4.15,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    113,
+    113
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-01T10:10:21+00:00"
+  },
+  {
+   "id": "BRA|2026-12-03|Cruzeiro|Internacional",
+   "league": "BRA",
+   "league_name": "Brazil · Serie A",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-03T00:30:00+00:00",
+   "home": "Cruzeiro",
+   "away": "Internacional",
+   "expected_goals": [
+    1.43,
+    1.26
+   ],
+   "model_expected_goals": [
+    1.76,
+    0.95
+   ],
+   "rho": -0.0382,
+   "probabilities": {
+    "home": 0.4046,
+    "draw": 0.267,
+    "away": 0.3284,
+    "over25": 0.504,
+    "under25": 0.496,
+    "btts": 0.5498,
+    "btts_over25": 0.4228,
+    "dc_1x": 0.6716,
+    "dc_x2": 0.5954,
+    "dc_12": 0.733
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.127
+    ],
+    [
+     "1-0",
+     0.0922
+    ],
+    [
+     "2-1",
+     0.0873
+    ]
+   ],
+   "market": {
+    "home": 0.3826,
+    "draw": 0.257,
+    "away": 0.3604,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.45,
+    "draw": 3.55,
+    "away": 2.59,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    113,
+    113
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-01T10:10:21+00:00"
+  },
+  {
+   "id": "BRA|2026-12-03|Flamengo RJ|Chapecoense-SC",
+   "league": "BRA",
+   "league_name": "Brazil · Serie A",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-03T00:30:00+00:00",
+   "home": "Flamengo RJ",
+   "away": "Chapecoense-SC",
+   "expected_goals": [
+    3.2,
+    0.38
+   ],
+   "model_expected_goals": [
+    2.91,
+    0.68
+   ],
+   "rho": -0.0382,
+   "probabilities": {
+    "home": 0.9029,
+    "draw": 0.0765,
+    "away": 0.0206,
+    "over25": 0.693,
+    "under25": 0.307,
+    "btts": 0.3048,
+    "btts_over25": 0.2694,
+    "dc_1x": 0.9794,
+    "dc_x2": 0.0971,
+    "dc_12": 0.9235
+   },
+   "top_scores": [
+    [
+     "3-0",
+     0.1522
+    ],
+    [
+     "2-0",
+     0.1429
+    ],
+    [
+     "4-0",
+     0.1216
+    ]
+   ],
+   "market": {
+    "home": 0.9209,
+    "draw": 0.0534,
+    "away": 0.0257,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.07,
+    "draw": 11.11,
+    "away": 20.25,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    113,
+    37
+   ],
+   "flags": [
+    "Chapecoense-SC new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-01T10:10:21+00:00"
+  },
+  {
+   "id": "BRA|2026-12-03|Gremio|Mirassol",
+   "league": "BRA",
+   "league_name": "Brazil · Serie A",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-03T00:30:00+00:00",
+   "home": "Gremio",
+   "away": "Mirassol",
+   "expected_goals": [
+    1.51,
+    0.91
+   ],
+   "model_expected_goals": [
+    1.36,
+    1.06
+   ],
+   "rho": -0.0382,
+   "probabilities": {
+    "home": 0.5074,
+    "draw": 0.2695,
+    "away": 0.2232,
+    "over25": 0.4357,
+    "under25": 0.5643,
+    "btts": 0.4706,
+    "btts_over25": 0.3437,
+    "dc_1x": 0.7768,
+    "dc_x2": 0.4926,
+    "dc_12": 0.7305
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1294
+    ],
+    [
+     "1-1",
+     0.1269
+    ],
+    [
+     "2-0",
+     0.1012
+    ]
+   ],
+   "market": {
+    "home": 0.5308,
+    "draw": 0.2464,
+    "away": 0.2228,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.8,
+    "draw": 3.67,
+    "away": 4.03,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    113,
+    74
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-01T10:10:21+00:00"
+  },
+  {
+   "id": "BRA|2026-12-03|Palmeiras|Coritiba",
+   "league": "BRA",
+   "league_name": "Brazil · Serie A",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-03T00:30:00+00:00",
+   "home": "Palmeiras",
+   "away": "Coritiba",
+   "expected_goals": [
+    1.53,
+    1.18
+   ],
+   "model_expected_goals": [
+    1.99,
+    0.75
+   ],
+   "rho": -0.0382,
+   "probabilities": {
+    "home": 0.449,
+    "draw": 0.2623,
+    "away": 0.2886,
+    "over25": 0.5084,
+    "under25": 0.4916,
+    "btts": 0.547,
+    "btts_over25": 0.4222,
+    "dc_1x": 0.7114,
+    "dc_x2": 0.551,
+    "dc_12": 0.7377
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1248
+    ],
+    [
+     "1-0",
+     0.0973
+    ],
+    [
+     "2-1",
+     0.0919
+    ]
+   ],
+   "market": {
+    "home": 0.4059,
+    "draw": 0.2717,
+    "away": 0.3224,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.55,
+    "draw": 3.81,
+    "away": 3.21,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    114,
+    37
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-01T10:10:21+00:00"
+  },
+  {
+   "id": "BRA|2026-12-03|Remo|Corinthians",
+   "league": "BRA",
+   "league_name": "Brazil · Serie A",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-03T00:30:00+00:00",
+   "home": "Remo",
+   "away": "Corinthians",
+   "expected_goals": [
+    0.82,
+    1.69
+   ],
+   "model_expected_goals": [
+    1.24,
+    1.29
+   ],
+   "rho": -0.0382,
+   "probabilities": {
+    "home": 0.1747,
+    "draw": 0.2479,
+    "away": 0.5775,
+    "over25": 0.4581,
+    "under25": 0.5419,
+    "btts": 0.4594,
+    "btts_over25": 0.3426,
+    "dc_1x": 0.4225,
+    "dc_x2": 0.8253,
+    "dc_12": 0.7521
+   },
+   "top_scores": [
+    [
+     "0-1",
+     0.1335
+    ],
+    [
+     "1-1",
+     0.1168
+    ],
+    [
+     "0-2",
+     0.1165
+    ]
+   ],
+   "market": {
+    "home": 0.1569,
+    "draw": 0.2253,
+    "away": 0.6178,
+    "over25": null
+   },
+   "odds": {
+    "home": 5.53,
+    "draw": 3.96,
+    "away": 1.56,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    37,
+    113
+   ],
+   "flags": [
+    "Remo new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-01T10:10:21+00:00"
+  },
+  {
+   "id": "BRA|2026-12-03|Santos|Botafogo RJ",
+   "league": "BRA",
+   "league_name": "Brazil · Serie A",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-03T00:30:00+00:00",
+   "home": "Santos",
+   "away": "Botafogo RJ",
+   "expected_goals": [
+    1.66,
+    1.03
+   ],
+   "model_expected_goals": [
+    1.55,
+    1.14
+   ],
+   "rho": -0.0382,
+   "probabilities": {
+    "home": 0.5163,
+    "draw": 0.2529,
+    "away": 0.2308,
+    "over25": 0.5043,
+    "under25": 0.4957,
+    "btts": 0.5256,
+    "btts_over25": 0.4051,
+    "dc_1x": 0.7692,
+    "dc_x2": 0.4837,
+    "dc_12": 0.7471
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1205
+    ],
+    [
+     "1-0",
+     0.1081
+    ],
+    [
+     "2-1",
+     0.0963
+    ]
+   ],
+   "market": {
+    "home": 0.5342,
+    "draw": 0.2335,
+    "away": 0.2322,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.79,
+    "draw": 3.86,
+    "away": 3.88,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    75,
+    113
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-01T10:10:21+00:00"
+  },
+  {
+   "id": "BRA|2026-12-03|Vasco|Vitoria",
+   "league": "BRA",
+   "league_name": "Brazil · Serie A",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-03T00:30:00+00:00",
+   "home": "Vasco",
+   "away": "Vitoria",
+   "expected_goals": [
+    1.94,
+    0.78
+   ],
+   "model_expected_goals": [
+    1.66,
+    1.07
+   ],
+   "rho": -0.0382,
+   "probabilities": {
+    "home": 0.6418,
+    "draw": 0.2183,
+    "away": 0.1399,
+    "over25": 0.5113,
+    "under25": 0.4887,
+    "btts": 0.4685,
+    "btts_over25": 0.3648,
+    "dc_1x": 0.8601,
+    "dc_x2": 0.3582,
+    "dc_12": 0.7817
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1238
+    ],
+    [
+     "2-0",
+     0.1236
+    ],
+    [
+     "1-1",
+     0.1037
+    ]
+   ],
+   "market": {
+    "home": 0.6718,
+    "draw": 0.1934,
+    "away": 0.1348,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.44,
+    "draw": 4.51,
+    "away": 6.28,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    113,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-01T10:10:21+00:00"
+  },
+  {
+   "id": "USA|2026-12-03|St. Louis City|Los Angeles FC",
+   "league": "USA",
+   "league_name": "USA · MLS",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-03T01:30:00+00:00",
+   "home": "St. Louis City",
+   "away": "Los Angeles FC",
+   "expected_goals": [
+    1.53,
+    1.53
+   ],
+   "model_expected_goals": [
+    1.58,
+    1.48
+   ],
+   "rho": -0.0306,
+   "probabilities": {
+    "home": 0.3763,
+    "draw": 0.2473,
+    "away": 0.3764,
+    "over25": 0.5888,
+    "under25": 0.4112,
+    "btts": 0.6162,
+    "btts_over25": 0.5028,
+    "dc_1x": 0.6236,
+    "dc_x2": 0.6237,
+    "dc_12": 0.7527
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1134
+    ],
+    [
+     "1-2",
+     0.084
+    ],
+    [
+     "2-1",
+     0.084
+    ]
+   ],
+   "market": {
+    "home": 0.3647,
+    "draw": 0.2627,
+    "away": 0.3726,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.54,
+    "draw": 3.44,
+    "away": 2.49,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    103,
+    111
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-01T10:10:21+00:00"
+  },
+  {
+   "id": "MEX|2026-12-03|Toluca|Cruz Azul",
+   "league": "MEX",
+   "league_name": "Mexico · Liga MX",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-03T02:00:00+00:00",
+   "home": "Toluca",
+   "away": "Cruz Azul",
+   "expected_goals": [
+    1.73,
+    1.36
+   ],
+   "model_expected_goals": [
+    1.74,
+    1.35
+   ],
+   "rho": -0.0462,
+   "probabilities": {
+    "home": 0.4561,
+    "draw": 0.2447,
+    "away": 0.2992,
+    "over25": 0.5966,
+    "under25": 0.4034,
+    "btts": 0.6167,
+    "btts_over25": 0.5047,
+    "dc_1x": 0.7008,
+    "dc_x2": 0.5439,
+    "dc_12": 0.7553
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1121
+    ],
+    [
+     "2-1",
+     0.0925
+    ],
+    [
+     "1-0",
+     0.0736
+    ]
+   ],
+   "market": {
+    "home": 0.4533,
+    "draw": 0.2483,
+    "away": 0.2984,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.07,
+    "draw": 3.6,
+    "away": 3.04,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    121,
+    127
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-01T10:10:21+00:00"
+  },
+  {
+   "id": "USA|2026-12-03|San Jose Earthquakes|Houston Dynamo",
+   "league": "USA",
+   "league_name": "USA · MLS",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-03T03:00:00+00:00",
+   "home": "San Jose Earthquakes",
+   "away": "Houston Dynamo",
+   "expected_goals": [
+    1.67,
+    1.22
+   ],
+   "model_expected_goals": [
+    1.6,
+    1.29
+   ],
+   "rho": -0.0306,
+   "probabilities": {
+    "home": 0.4744,
+    "draw": 0.2483,
+    "away": 0.2773,
+    "over25": 0.5525,
+    "under25": 0.4475,
+    "btts": 0.5765,
+    "btts_over25": 0.4598,
+    "dc_1x": 0.7227,
+    "dc_x2": 0.5256,
+    "dc_12": 0.7517
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1167
+    ],
+    [
+     "2-1",
+     0.0944
+    ],
+    [
+     "1-0",
+     0.089
+    ]
+   ],
+   "market": {
+    "home": 0.4734,
+    "draw": 0.2604,
+    "away": 0.2662,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.99,
+    "draw": 3.45,
+    "away": 3.38,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    103,
+    105
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-01T10:10:21+00:00"
+  }
+ ],
  "picks": {
-  "btts_over25": [],
-  "over25": [],
-  "btts": [],
-  "double_chance": []
+  "btts_over25": [
+   {
+    "market": "btts_over25",
+    "match_id": "MEX|2026-12-03|Toluca|Cruz Azul",
+    "league": "MEX",
+    "kickoff": "2026-12-03T02:00:00+00:00",
+    "home": "Toluca",
+    "away": "Cruz Azul",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5047,
+    "fair_odds": 1.98,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "USA|2026-12-03|St. Louis City|Los Angeles FC",
+    "league": "USA",
+    "kickoff": "2026-12-03T01:30:00+00:00",
+    "home": "St. Louis City",
+    "away": "Los Angeles FC",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5028,
+    "fair_odds": 1.99,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "USA|2026-12-03|New England Revolution|Philadelphia Union",
+    "league": "USA",
+    "kickoff": "2026-12-03T00:00:00+00:00",
+    "home": "New England Revolution",
+    "away": "Philadelphia Union",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4973,
+    "fair_odds": 2.01,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "USA|2026-12-03|San Jose Earthquakes|Houston Dynamo",
+    "league": "USA",
+    "kickoff": "2026-12-03T03:00:00+00:00",
+    "home": "San Jose Earthquakes",
+    "away": "Houston Dynamo",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4598,
+    "fair_odds": 2.17,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "BRA|2026-12-03|Cruzeiro|Internacional",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Cruzeiro",
+    "away": "Internacional",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4228,
+    "fair_odds": 2.37,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "BRA|2026-12-03|Palmeiras|Coritiba",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Palmeiras",
+    "away": "Coritiba",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4222,
+    "fair_odds": 2.37,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "BRA|2026-12-03|Santos|Botafogo RJ",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Santos",
+    "away": "Botafogo RJ",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4051,
+    "fair_odds": 2.47,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "over25": [
+   {
+    "market": "over25",
+    "match_id": "BRA|2026-12-03|Flamengo RJ|Chapecoense-SC",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Flamengo RJ",
+    "away": "Chapecoense-SC",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.693,
+    "fair_odds": 1.44,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "MEX|2026-12-03|Toluca|Cruz Azul",
+    "league": "MEX",
+    "kickoff": "2026-12-03T02:00:00+00:00",
+    "home": "Toluca",
+    "away": "Cruz Azul",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5966,
+    "fair_odds": 1.68,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "USA|2026-12-03|St. Louis City|Los Angeles FC",
+    "league": "USA",
+    "kickoff": "2026-12-03T01:30:00+00:00",
+    "home": "St. Louis City",
+    "away": "Los Angeles FC",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5888,
+    "fair_odds": 1.7,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "USA|2026-12-03|New England Revolution|Philadelphia Union",
+    "league": "USA",
+    "kickoff": "2026-12-03T00:00:00+00:00",
+    "home": "New England Revolution",
+    "away": "Philadelphia Union",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5837,
+    "fair_odds": 1.71,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "USA|2026-12-03|San Jose Earthquakes|Houston Dynamo",
+    "league": "USA",
+    "kickoff": "2026-12-03T03:00:00+00:00",
+    "home": "San Jose Earthquakes",
+    "away": "Houston Dynamo",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5525,
+    "fair_odds": 1.81,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "BRA|2026-12-03|Vasco|Vitoria",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Vasco",
+    "away": "Vitoria",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5113,
+    "fair_odds": 1.96,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "BRA|2026-12-03|Palmeiras|Coritiba",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Palmeiras",
+    "away": "Coritiba",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5084,
+    "fair_odds": 1.97,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "BRA|2026-12-03|Santos|Botafogo RJ",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Santos",
+    "away": "Botafogo RJ",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5043,
+    "fair_odds": 1.98,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "BRA|2026-12-03|Cruzeiro|Internacional",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Cruzeiro",
+    "away": "Internacional",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.504,
+    "fair_odds": 1.98,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "btts": [
+   {
+    "market": "btts",
+    "match_id": "MEX|2026-12-03|Toluca|Cruz Azul",
+    "league": "MEX",
+    "kickoff": "2026-12-03T02:00:00+00:00",
+    "home": "Toluca",
+    "away": "Cruz Azul",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6167,
+    "fair_odds": 1.62,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "USA|2026-12-03|St. Louis City|Los Angeles FC",
+    "league": "USA",
+    "kickoff": "2026-12-03T01:30:00+00:00",
+    "home": "St. Louis City",
+    "away": "Los Angeles FC",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6162,
+    "fair_odds": 1.62,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "USA|2026-12-03|New England Revolution|Philadelphia Union",
+    "league": "USA",
+    "kickoff": "2026-12-03T00:00:00+00:00",
+    "home": "New England Revolution",
+    "away": "Philadelphia Union",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6114,
+    "fair_odds": 1.64,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "USA|2026-12-03|San Jose Earthquakes|Houston Dynamo",
+    "league": "USA",
+    "kickoff": "2026-12-03T03:00:00+00:00",
+    "home": "San Jose Earthquakes",
+    "away": "Houston Dynamo",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5765,
+    "fair_odds": 1.73,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "BRA|2026-12-03|Cruzeiro|Internacional",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Cruzeiro",
+    "away": "Internacional",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5498,
+    "fair_odds": 1.82,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "BRA|2026-12-03|Palmeiras|Coritiba",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Palmeiras",
+    "away": "Coritiba",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.547,
+    "fair_odds": 1.83,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "BRA|2026-12-03|Santos|Botafogo RJ",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Santos",
+    "away": "Botafogo RJ",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5256,
+    "fair_odds": 1.9,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "double_chance": [
+   {
+    "market": "double_chance",
+    "match_id": "BRA|2026-12-03|Flamengo RJ|Chapecoense-SC",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Flamengo RJ",
+    "away": "Chapecoense-SC",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.9794,
+    "fair_odds": 1.02,
+    "market_odds": 0.98,
+    "edge": -0.0441,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "BRA|2026-12-03|Vasco|Vitoria",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Vasco",
+    "away": "Vitoria",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8601,
+    "fair_odds": 1.16,
+    "market_odds": 1.09,
+    "edge": -0.0612,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "BRA|2026-12-03|Athletico-PR|Sao Paulo",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Athletico-PR",
+    "away": "Sao Paulo",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8458,
+    "fair_odds": 1.18,
+    "market_odds": 1.11,
+    "edge": -0.0633,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "BRA|2026-12-03|Remo|Corinthians",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Remo",
+    "away": "Corinthians",
+    "selection": "X2",
+    "tier": "strong",
+    "probability": 0.8253,
+    "fair_odds": 1.21,
+    "market_odds": 1.12,
+    "edge": -0.0763,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "BRA|2026-12-03|Bragantino|Fluminense",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Bragantino",
+    "away": "Fluminense",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7815,
+    "fair_odds": 1.28,
+    "market_odds": 1.19,
+    "edge": -0.0663,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "BRA|2026-12-03|Gremio|Mirassol",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Gremio",
+    "away": "Mirassol",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7768,
+    "fair_odds": 1.29,
+    "market_odds": 1.21,
+    "edge": -0.0618,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "BRA|2026-12-03|Santos|Botafogo RJ",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Santos",
+    "away": "Botafogo RJ",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7692,
+    "fair_odds": 1.3,
+    "market_odds": 1.22,
+    "edge": -0.0593,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "MEX|2026-12-03|Toluca|Cruz Azul",
+    "league": "MEX",
+    "kickoff": "2026-12-03T02:00:00+00:00",
+    "home": "Toluca",
+    "away": "Cruz Azul",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7553,
+    "fair_odds": 1.32,
+    "market_odds": 1.23,
+    "edge": -0.0699,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "USA|2026-12-03|St. Louis City|Los Angeles FC",
+    "league": "USA",
+    "kickoff": "2026-12-03T01:30:00+00:00",
+    "home": "St. Louis City",
+    "away": "Los Angeles FC",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7527,
+    "fair_odds": 1.33,
+    "market_odds": 1.26,
+    "edge": -0.0535,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "USA|2026-12-03|New England Revolution|Philadelphia Union",
+    "league": "USA",
+    "kickoff": "2026-12-03T00:00:00+00:00",
+    "home": "New England Revolution",
+    "away": "Philadelphia Union",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7521,
+    "fair_odds": 1.33,
+    "market_odds": 1.25,
+    "edge": -0.0589,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "USA|2026-12-03|San Jose Earthquakes|Houston Dynamo",
+    "league": "USA",
+    "kickoff": "2026-12-03T03:00:00+00:00",
+    "home": "San Jose Earthquakes",
+    "away": "Houston Dynamo",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7517,
+    "fair_odds": 1.33,
+    "market_odds": 1.25,
+    "edge": -0.0584,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "BRA|2026-12-03|Bahia|Atletico-MG",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Bahia",
+    "away": "Atletico-MG",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7482,
+    "fair_odds": 1.34,
+    "market_odds": 1.27,
+    "edge": -0.0532,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "BRA|2026-12-03|Palmeiras|Coritiba",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Palmeiras",
+    "away": "Coritiba",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7377,
+    "fair_odds": 1.36,
+    "market_odds": 1.42,
+    "edge": 0.0483,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "BRA|2026-12-03|Cruzeiro|Internacional",
+    "league": "BRA",
+    "kickoff": "2026-12-03T00:30:00+00:00",
+    "home": "Cruzeiro",
+    "away": "Internacional",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.733,
+    "fair_odds": 1.36,
+    "market_odds": 1.26,
+    "edge": -0.0772,
+    "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ]
  },
  "notified": []
 }

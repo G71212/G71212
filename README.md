@@ -1,6 +1,6 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-01 07:43 UTC · kick-off times in UTC_
+_Generated 2026-12-01 10:10 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
@@ -94,7 +94,70 @@ _No upcoming matches in the published fixtures for this day._
 
 ## Thursday 03 December 2026
 
-_No upcoming matches in the published fixtures for this day._
+14 matches analysed across 3 leagues.
+
+### 🔒 Bankers: the day's safest tips
+
+| Kick-off | Match | Market | Tip | Probability | Fair odds | Result |
+|---|---|---|---|---|---|---|
+| 00:30 | Flamengo RJ vs Chapecoense-SC | Double Chance | 1X | 98% | 1.02 |  |
+
+### 🔥 BTTS & Over 2.5
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 02:00 | Mexico · Liga MX | Toluca vs Cruz Azul | BTTS & Over 2.5 | 50% ★ | 1.98 | - |  |
+| 01:30 | USA · MLS | St. Louis City vs Los Angeles FC | BTTS & Over 2.5 | 50% ★ | 1.99 | - |  |
+| 00:00 | USA · MLS | New England Revolution vs Philadelphia Union | BTTS & Over 2.5 | 50% ☆ | 2.01 | - |  |
+| 03:00 | USA · MLS | San Jose Earthquakes vs Houston Dynamo | BTTS & Over 2.5 | 46% ☆ | 2.17 | - |  |
+| 00:30 | Brazil · Serie A | Cruzeiro vs Internacional | BTTS & Over 2.5 | 42% ☆ | 2.37 | - |  |
+| 00:30 | Brazil · Serie A | Palmeiras vs Coritiba | BTTS & Over 2.5 | 42% ☆ | 2.37 | - |  |
+| 00:30 | Brazil · Serie A | Santos vs Botafogo RJ | BTTS & Over 2.5 | 41% ☆ | 2.47 | - |  |
+
+### ⚽ Over 2.5 Goals
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 00:30 | Brazil · Serie A | Flamengo RJ vs Chapecoense-SC | Over 2.5 | 69% ★★ | 1.44 | - |  |
+| 02:00 | Mexico · Liga MX | Toluca vs Cruz Azul | Over 2.5 | 60% ☆ | 1.68 | - |  |
+| 01:30 | USA · MLS | St. Louis City vs Los Angeles FC | Over 2.5 | 59% ☆ | 1.70 | - |  |
+| 00:00 | USA · MLS | New England Revolution vs Philadelphia Union | Over 2.5 | 58% ☆ | 1.71 | - |  |
+| 03:00 | USA · MLS | San Jose Earthquakes vs Houston Dynamo | Over 2.5 | 55% ☆ | 1.81 | - |  |
+| 00:30 | Brazil · Serie A | Vasco vs Vitoria | Over 2.5 | 51% ☆ | 1.96 | - |  |
+| 00:30 | Brazil · Serie A | Palmeiras vs Coritiba | Over 2.5 | 51% ☆ | 1.97 | - |  |
+| 00:30 | Brazil · Serie A | Santos vs Botafogo RJ | Over 2.5 | 50% ☆ | 1.98 | - |  |
+| 00:30 | Brazil · Serie A | Cruzeiro vs Internacional | Over 2.5 | 50% ☆ | 1.98 | - |  |
+
+### 🎯 Both Teams To Score
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 02:00 | Mexico · Liga MX | Toluca vs Cruz Azul | BTTS Yes | 62% ★ | 1.62 | - |  |
+| 01:30 | USA · MLS | St. Louis City vs Los Angeles FC | BTTS Yes | 62% ★ | 1.62 | - |  |
+| 00:00 | USA · MLS | New England Revolution vs Philadelphia Union | BTTS Yes | 61% ★ | 1.64 | - |  |
+| 03:00 | USA · MLS | San Jose Earthquakes vs Houston Dynamo | BTTS Yes | 58% ☆ | 1.73 | - |  |
+| 00:30 | Brazil · Serie A | Cruzeiro vs Internacional | BTTS Yes | 55% ☆ | 1.82 | - |  |
+| 00:30 | Brazil · Serie A | Palmeiras vs Coritiba | BTTS Yes | 55% ☆ | 1.83 | - |  |
+| 00:30 | Brazil · Serie A | Santos vs Botafogo RJ | BTTS Yes | 53% ☆ | 1.90 | - |  |
+
+### 🛡️ Double Chance
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 00:30 | Brazil · Serie A | Flamengo RJ vs Chapecoense-SC | 1X | 98% 🔒 | 1.02 | 0.98 |  |
+| 00:30 | Brazil · Serie A | Vasco vs Vitoria | 1X | 86% ★★ | 1.16 | 1.09 |  |
+| 00:30 | Brazil · Serie A | Athletico-PR vs Sao Paulo | 1X | 85% ★ | 1.18 | 1.11 |  |
+| 00:30 | Brazil · Serie A | Remo vs Corinthians | X2 | 83% ★ | 1.21 | 1.12 |  |
+| 00:30 | Brazil · Serie A | Bragantino vs Fluminense | 1X | 78% ☆ | 1.28 | 1.19 |  |
+| 00:30 | Brazil · Serie A | Gremio vs Mirassol | 1X | 78% ☆ | 1.29 | 1.21 |  |
+| 00:30 | Brazil · Serie A | Santos vs Botafogo RJ | 1X | 77% ☆ | 1.30 | 1.22 |  |
+| 02:00 | Mexico · Liga MX | Toluca vs Cruz Azul | 12 | 76% ☆ | 1.32 | 1.23 |  |
+| 01:30 | USA · MLS | St. Louis City vs Los Angeles FC | 12 | 75% ☆ | 1.33 | 1.26 |  |
+| 00:00 | USA · MLS | New England Revolution vs Philadelphia Union | 12 | 75% ☆ | 1.33 | 1.25 |  |
+| 03:00 | USA · MLS | San Jose Earthquakes vs Houston Dynamo | 12 | 75% ☆ | 1.33 | 1.25 |  |
+| 00:30 | Brazil · Serie A | Bahia vs Atletico-MG | 1X | 75% ☆ | 1.34 | 1.27 |  |
+| 00:30 | Brazil · Serie A | Palmeiras vs Coritiba | 12 | 74% ☆ | 1.36 | 1.42 |  |
+| 00:30 | Brazil · Serie A | Cruzeiro vs Internacional | 12 | 73% ☆ | 1.36 | 1.26 |  |
 
 ## 📊 Track record
 
