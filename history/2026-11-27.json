@@ -198,7 +198,10 @@
     78
    ],
    "flags": [],
-   "result": null,
+   "result": [
+    0,
+    1
+   ],
    "predicted_at": "2026-11-27T15:10:18+00:00"
   },
   {
@@ -262,7 +265,10 @@
     101
    ],
    "flags": [],
-   "result": null,
+   "result": [
+    1,
+    2
+   ],
    "predicted_at": "2026-11-27T15:10:18+00:00"
   },
   {
@@ -596,7 +602,10 @@
     95
    ],
    "flags": [],
-   "result": null,
+   "result": [
+    1,
+    1
+   ],
    "predicted_at": "2026-11-27T15:10:18+00:00"
   },
   {
@@ -660,7 +669,10 @@
     94
    ],
    "flags": [],
-   "result": null,
+   "result": [
+    2,
+    3
+   ],
    "predicted_at": "2026-11-27T15:10:18+00:00"
   },
   {
@@ -724,7 +736,10 @@
     56
    ],
    "flags": [],
-   "result": null,
+   "result": [
+    0,
+    1
+   ],
    "predicted_at": "2026-11-27T15:10:18+00:00"
   },
   {
@@ -922,7 +937,10 @@
     48
    ],
    "flags": [],
-   "result": null,
+   "result": [
+    3,
+    2
+   ],
    "predicted_at": "2026-11-27T15:10:18+00:00"
   },
   {
@@ -1599,8 +1617,7 @@
     0,
     1
    ],
-   "predicted_at": "2026-11-27T15:10:18+00:00",
-   "provisional": true
+   "predicted_at": "2026-11-27T15:10:18+00:00"
   }
  ],
  "picks": {
@@ -1799,8 +1816,11 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     1,
+     1
+    ]
    },
    {
     "market": "btts_over25",
@@ -1836,8 +1856,11 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     1,
+     2
+    ]
    },
    {
     "market": "btts_over25",
@@ -2015,8 +2038,11 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     1,
+     1
+    ]
    },
    {
     "market": "over25",
@@ -2112,8 +2138,11 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     1,
+     2
+    ]
    },
    {
     "market": "over25",
@@ -2169,8 +2198,11 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     0,
+     1
+    ]
    }
   ],
   "btts": [
@@ -2328,8 +2360,11 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     1,
+     1
+    ]
    },
    {
     "market": "btts",
@@ -2385,8 +2420,11 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     1,
+     2
+    ]
    },
    {
     "market": "btts",
@@ -2482,8 +2520,11 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     2,
+     3
+    ]
    },
    {
     "market": "btts",
@@ -2503,8 +2544,7 @@
     "result": [
      0,
      1
-    ],
-    "provisional": true
+    ]
    }
   ],
   "double_chance": [
@@ -2542,8 +2582,11 @@
     "market_odds": 1.07,
     "edge": -0.06,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     3,
+     2
+    ]
    },
    {
     "market": "double_chance",
@@ -2559,8 +2602,11 @@
     "market_odds": 1.1,
     "edge": -0.0757,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     0,
+     1
+    ]
    },
    {
     "market": "double_chance",
@@ -2576,8 +2622,11 @@
     "market_odds": 1.16,
     "edge": -0.0819,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     1,
+     1
+    ]
    },
    {
     "market": "double_chance",
@@ -2693,8 +2742,11 @@
     "market_odds": 1.22,
     "edge": -0.064,
     "published_at": "2026-11-27T15:10:18+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     1,
+     2
+    ]
    },
    {
     "market": "double_chance",

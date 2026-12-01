@@ -1,7 +1,7 @@
 {
  "date": "2026-12-03",
  "created_at": "2026-12-01T07:43:20+00:00",
- "updated_at": "2026-12-01T10:10:21+00:00",
+ "updated_at": "2026-12-01T23:56:25+00:00",
  "fixtures": [
   {
    "id": "USA|2026-12-03|New England Revolution|Philadelphia Union",
@@ -902,6 +902,70 @@
    "flags": [],
    "result": null,
    "predicted_at": "2026-12-01T10:10:21+00:00"
+  },
+  {
+   "id": "E0|2026-12-03|Tottenham|Fulham",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-03",
+   "kickoff": "2026-12-03T20:00:00+00:00",
+   "home": "Tottenham",
+   "away": "Fulham",
+   "expected_goals": [
+    1.78,
+    1.04
+   ],
+   "model_expected_goals": [
+    1.45,
+    1.22
+   ],
+   "rho": -0.0647,
+   "probabilities": {
+    "home": 0.5391,
+    "draw": 0.2473,
+    "away": 0.2136,
+    "over25": 0.5356,
+    "under25": 0.4644,
+    "btts": 0.5453,
+    "btts_over25": 0.4278,
+    "dc_1x": 0.7864,
+    "dc_x2": 0.4609,
+    "dc_12": 0.7527
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1175
+    ],
+    [
+     "1-0",
+     0.0987
+    ],
+    [
+     "2-1",
+     0.0982
+    ]
+   ],
+   "market": {
+    "home": 0.5621,
+    "draw": 0.2391,
+    "away": 0.1988,
+    "over25": 0.5443
+   },
+   "odds": {
+    "home": 1.71,
+    "draw": 3.79,
+    "away": 4.5,
+    "over25": 1.73,
+    "under25": 2.03
+   },
+   "team_matches": [
+    112,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-01T23:56:25+00:00"
   }
  ],
  "picks": {
@@ -971,6 +1035,23 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "E0|2026-12-03|Tottenham|Fulham",
+    "league": "E0",
+    "kickoff": "2026-12-03T20:00:00+00:00",
+    "home": "Tottenham",
+    "away": "Fulham",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4278,
+    "fair_odds": 2.34,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T23:56:25+00:00",
     "status": "pending",
     "result": null
    },
@@ -1109,6 +1190,23 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E0|2026-12-03|Tottenham|Fulham",
+    "league": "E0",
+    "kickoff": "2026-12-03T20:00:00+00:00",
+    "home": "Tottenham",
+    "away": "Fulham",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5356,
+    "fair_odds": 1.87,
+    "market_odds": 1.73,
+    "edge": -0.0734,
+    "published_at": "2026-12-01T23:56:25+00:00",
     "status": "pending",
     "result": null
    },
@@ -1286,6 +1384,23 @@
    },
    {
     "market": "btts",
+    "match_id": "E0|2026-12-03|Tottenham|Fulham",
+    "league": "E0",
+    "kickoff": "2026-12-03T20:00:00+00:00",
+    "home": "Tottenham",
+    "away": "Fulham",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5453,
+    "fair_odds": 1.83,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-01T23:56:25+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
     "match_id": "BRA|2026-12-03|Santos|Botafogo RJ",
     "league": "BRA",
     "kickoff": "2026-12-03T00:30:00+00:00",
@@ -1368,6 +1483,23 @@
     "market_odds": 1.12,
     "edge": -0.0763,
     "published_at": "2026-12-01T10:10:21+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E0|2026-12-03|Tottenham|Fulham",
+    "league": "E0",
+    "kickoff": "2026-12-03T20:00:00+00:00",
+    "home": "Tottenham",
+    "away": "Fulham",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7864,
+    "fair_odds": 1.27,
+    "market_odds": 1.18,
+    "edge": -0.0734,
+    "published_at": "2026-12-01T23:56:25+00:00",
     "status": "pending",
     "result": null
    },
