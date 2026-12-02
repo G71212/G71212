@@ -11929,7 +11929,7 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-11-20T14:05:11+00:00",
-    "status": "pending",
+    "status": "void",
     "result": null
    }
   ],
@@ -12068,7 +12068,7 @@
     "market_odds": 1.01,
     "edge": -0.0744,
     "published_at": "2026-11-20T14:05:11+00:00",
-    "status": "pending",
+    "status": "void",
     "result": null
    },
    {

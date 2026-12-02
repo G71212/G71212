@@ -1,91 +1,10 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-01 23:56 UTC · kick-off times in UTC_
+_Generated 2026-12-02 14:26 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
 _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below the usual confidence bar_
-
-## Monday 30 November 2026
-
-15 matches analysed across 11 leagues.
-
-**Results:** ✅ 29 won · ❌ 14 lost
-
-### 🔒 Bankers: the day's safest tips
-
-| Kick-off | Match | Market | Tip | Probability | Fair odds | Result |
-|---|---|---|---|---|---|---|
-| 20:15 | Benfica vs Famalicao | Double Chance | 1X | 93% | 1.07 | ✅ 4-0 |
-
-### 🔥 BTTS & Over 2.5
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 18:00 | Turkey · Süper Lig | Besiktas vs Galatasaray | BTTS & Over 2.5 | 55% ★ | 1.83 | - | ❌ 1-1 |
-| 16:00 | Turkey · Süper Lig | Goztep vs Trabzonspor | BTTS & Over 2.5 | 50% ★ | 1.99 | - | ❌ 0-1 |
-| 03:00 | Mexico · Liga MX | Cruz Azul vs Club Leon | BTTS & Over 2.5 | 50% ☆ | 2.01 | - | ✅ 2-2 |
-| 18:00 | Denmark · Superliga | Odense vs Nordsjaelland | BTTS & Over 2.5 | 50% ☆ | 2.02 | - | ✅ 2-1 |
-| 17:30 | Italy · Serie A | Lecce vs Atalanta | BTTS & Over 2.5 | 47% ☆ | 2.12 | - | ✅ 1-2 |
-| 18:00 | Norway · Eliteserien | Lillestrom vs HamKam | BTTS & Over 2.5 | 45% ☆ | 2.20 | - | ❌ 2-0 |
-| 19:30 | Italy · Serie B | Catanzaro vs Avellino | BTTS & Over 2.5 | 45% ☆ | 2.22 | - | ✅ 2-1 |
-| 19:30 | Spain · Segunda División | Oviedo vs Celta B | BTTS & Over 2.5 | 43% ☆ | 2.34 | - | ✅ 2-2 |
-
-### ⚽ Over 2.5 Goals
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 20:15 | Portugal · Primeira Liga | Benfica vs Famalicao | Over 2.5 | 65% ★ | 1.54 | 1.41 | ✅ 4-0 |
-| 18:00 | Turkey · Süper Lig | Besiktas vs Galatasaray | Over 2.5 | 64% ★ | 1.56 | 1.46 | ❌ 1-1 |
-| 03:00 | Mexico · Liga MX | Cruz Azul vs Club Leon | Over 2.5 | 60% ☆ | 1.65 | - | ✅ 2-2 |
-| 18:00 | Denmark · Superliga | Odense vs Nordsjaelland | Over 2.5 | 59% ☆ | 1.68 | - | ✅ 2-1 |
-| 16:00 | Turkey · Süper Lig | Goztep vs Trabzonspor | Over 2.5 | 59% ☆ | 1.69 | 1.57 | ❌ 0-1 |
-| 17:30 | Italy · Serie A | Lecce vs Atalanta | Over 2.5 | 58% ☆ | 1.74 | 1.60 | ✅ 1-2 |
-| 19:30 | Spain · Segunda División | Oviedo vs Celta B | Over 2.5 | 57% ☆ | 1.75 | 1.62 | ✅ 2-2 |
-| 18:00 | Norway · Eliteserien | Lillestrom vs HamKam | Over 2.5 | 57% ☆ | 1.75 | - | ❌ 2-0 |
-| 19:30 | Italy · Serie B | Catanzaro vs Avellino | Over 2.5 | 53% ☆ | 1.88 | 1.75 | ✅ 2-1 |
-| 19:45 | Italy · Serie A | Cagliari vs Milan | Over 2.5 | 51% ☆ | 1.96 | 1.82 | ❌ 0-1 |
-
-### 🎯 Both Teams To Score
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 18:00 | Turkey · Süper Lig | Besiktas vs Galatasaray | BTTS Yes | 65% ★★ | 1.53 | - | ✅ 1-1 |
-| 16:00 | Turkey · Süper Lig | Goztep vs Trabzonspor | BTTS Yes | 62% ★ | 1.62 | - | ❌ 0-1 |
-| 18:00 | Denmark · Superliga | Odense vs Nordsjaelland | BTTS Yes | 61% ★ | 1.63 | - | ✅ 2-1 |
-| 03:00 | Mexico · Liga MX | Cruz Azul vs Club Leon | BTTS Yes | 60% ★ | 1.65 | - | ✅ 2-2 |
-| 19:30 | Italy · Serie B | Catanzaro vs Avellino | BTTS Yes | 58% ☆ | 1.73 | - | ✅ 2-1 |
-| 17:30 | Italy · Serie A | Lecce vs Atalanta | BTTS Yes | 58% ☆ | 1.73 | - | ✅ 1-2 |
-| 18:00 | Norway · Eliteserien | Lillestrom vs HamKam | BTTS Yes | 56% ☆ | 1.79 | - | ❌ 2-0 |
-| 19:30 | Spain · Segunda División | Oviedo vs Celta B | BTTS Yes | 52% ☆ | 1.91 | - | ✅ 2-2 |
-| 18:00 | Poland · Ekstraklasa | Korona Kielce vs Cracovia | BTTS Yes | 51% ☆ | 1.95 | - | ❌ 0-1 |
-| 19:45 | Italy · Serie A | Cagliari vs Milan | BTTS Yes | 51% ☆ | 1.96 | - | ❌ 0-1 |
-
-### 🛡️ Double Chance
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 20:15 | Portugal · Primeira Liga | Benfica vs Famalicao | 1X | 93% 🔒 | 1.07 | 1.00 | ✅ 4-0 |
-| 20:15 | Portugal · Primeira Liga | Casa Pia vs Sp Braga | X2 | 85% ★★ | 1.17 | 1.07 | ✅ 1-1 |
-| 19:30 | Spain · Segunda División | Oviedo vs Celta B | 1X | 84% ★ | 1.18 | 1.09 | ✅ 2-2 |
-| 01:07 | Mexico · Liga MX | Guadalajara Chivas vs Pachuca | 1X | 80% ★ | 1.24 | 1.15 | ✅ 4-1 |
-| 18:00 | Romania · Superliga | Univ. Craiova vs Dinamo Bucuresti | 1X | 80% ★ | 1.25 | 1.14 | ✅ 3-1 |
-| 19:45 | Italy · Serie A | Cagliari vs Milan | X2 | 79% ☆ | 1.26 | 1.17 | ✅ 0-1 |
-| 18:00 | Norway · Eliteserien | Lillestrom vs HamKam | 1X | 79% ☆ | 1.26 | 1.16 | ✅ 2-0 |
-| 17:30 | Italy · Serie A | Lecce vs Atalanta | 12 | 77% ☆ | 1.30 | 1.24 | ✅ 1-2 |
-| 03:00 | Mexico · Liga MX | Cruz Azul vs Club Leon | 12 | 77% ☆ | 1.30 | 1.21 | ❌ 2-2 |
-| 18:00 | Turkey · Süper Lig | Besiktas vs Galatasaray | 12 | 76% ☆ | 1.32 | 1.22 | ❌ 1-1 |
-| 20:00 | Spain · La Liga | Espanol vs Getafe | 1X | 75% ☆ | 1.33 | 1.24 | ✅ 0-0 |
-| 18:00 | Denmark · Superliga | Odense vs Nordsjaelland | 12 | 75% ☆ | 1.33 | 1.20 | ✅ 2-1 |
-| 16:00 | Turkey · Süper Lig | Goztep vs Trabzonspor | 12 | 75% ☆ | 1.33 | 1.22 | ✅ 0-1 |
-| 18:00 | Poland · Ekstraklasa | Korona Kielce vs Cracovia | 1X | 73% ☆ | 1.36 | 1.27 | ❌ 0-1 |
-| 19:30 | Italy · Serie B | Catanzaro vs Avellino | 12 | 73% ☆ | 1.38 | 1.28 | ✅ 2-1 |
-
-
-## Tuesday 01 December 2026
-
-_No upcoming matches in the published fixtures for this day._
-
 
 ## Wednesday 02 December 2026
 
@@ -253,15 +172,44 @@ _No upcoming matches in the published fixtures for this day._
 | 00:30 | Brazil · Serie A | Palmeiras vs Coritiba | 12 | 74% ☆ | 1.36 | 1.42 |  |
 | 00:30 | Brazil · Serie A | Cruzeiro vs Internacional | 12 | 73% ☆ | 1.36 | 1.26 |  |
 
+
+## Friday 04 December 2026
+
+1 matches analysed across 1 leagues.
+
+### 🔥 BTTS & Over 2.5
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 03:00 | Mexico · Liga MX | Monterrey vs Guadalajara Chivas | BTTS & Over 2.5 | 44% ☆ | 2.25 | - |  |
+
+### ⚽ Over 2.5 Goals
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 03:00 | Mexico · Liga MX | Monterrey vs Guadalajara Chivas | Over 2.5 | 53% ☆ | 1.89 | - |  |
+
+### 🎯 Both Teams To Score
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 03:00 | Mexico · Liga MX | Monterrey vs Guadalajara Chivas | BTTS Yes | 57% ☆ | 1.76 | - |  |
+
+### 🛡️ Double Chance
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 03:00 | Mexico · Liga MX | Monterrey vs Guadalajara Chivas | 12 | 74% ☆ | 1.36 | 1.28 |  |
+
 ## 📊 Track record
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
-| 🔒 Bankers | 24/26 (92%), ROI -1% | 89/97 (92%), ROI -4% | 195/217 (90%), ROI -5% |
-| BTTS & Over 2.5 | 42/75 (56%) | 143/261 (55%) | 351/634 (55%) |
-| Over 2.5 Goals | 51/79 (65%), ROI -4% | 184/268 (69%), ROI -2% | 434/641 (68%), ROI -3% |
-| Both Teams To Score | 54/85 (64%) | 170/277 (61%) | 412/663 (62%) |
-| Double Chance | 75/92 (82%), ROI -7% | 250/304 (82%), ROI -7% | 616/731 (84%), ROI -5% |
+| 🔒 Bankers | 22/24 (92%), ROI -3% | 88/96 (92%), ROI -4% | 195/217 (90%), ROI -5% |
+| BTTS & Over 2.5 | 36/64 (56%) | 135/246 (55%) | 351/634 (55%) |
+| Over 2.5 Goals | 44/68 (65%), ROI -1% | 174/253 (69%), ROI -1% | 434/641 (68%), ROI -3% |
+| Both Teams To Score | 43/70 (61%) | 162/262 (62%) | 412/663 (62%) |
+| Double Chance | 63/77 (82%), ROI -8% | 238/289 (82%), ROI -7% | 616/731 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
