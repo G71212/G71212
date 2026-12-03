@@ -1,6 +1,6 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-02 17:00 UTC · kick-off times in UTC_
+_Generated 2026-12-03 05:07 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
@@ -10,95 +10,97 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 16 matches analysed across 3 leagues.
 
+**Results:** ✅ 26 won · ❌ 10 lost · 24 pending
+
 ### 🔒 Bankers: the day's safest tips
 
 | Kick-off | Match | Market | Tip | Probability | Fair odds | Result |
 |---|---|---|---|---|---|---|
 | 19:45 | Rangers vs Dundee United | Double Chance | 1X | 91% | 1.10 |  |
-| 19:30 | Liverpool vs Sunderland | Double Chance | 1X | 90% | 1.11 |  |
+| 19:30 | Liverpool vs Sunderland | Double Chance | 1X | 90% | 1.11 | ✅ 2-1 |
 | 19:45 | Dundee vs Celtic | Double Chance | X2 | 88% | 1.13 |  |
-| 20:30 | Barcelona vs Ath Madrid | Over 2.5 Goals | Over 2.5 | 76% | 1.32 |  |
+| 20:30 | Barcelona vs Ath Madrid | Over 2.5 Goals | Over 2.5 | 76% | 1.32 | ✅ 2-1 |
 | 19:45 | Rangers vs Dundee United | Over 2.5 Goals | Over 2.5 | 75% | 1.33 |  |
 
 ### 🔥 BTTS & Over 2.5
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 20:30 | Spain · La Liga | Barcelona vs Ath Madrid | BTTS & Over 2.5 | 60% ★★ | 1.68 | - |  |
-| 18:00 | Spain · La Liga | Sociedad vs Real Madrid | BTTS & Over 2.5 | 58% ★★ | 1.73 | - |  |
-| 20:15 | England · Premier League | Newcastle vs Man United | BTTS & Over 2.5 | 56% ★★ | 1.78 | - |  |
+| 20:30 | Spain · La Liga | Barcelona vs Ath Madrid | BTTS & Over 2.5 | 60% ★★ | 1.68 | - | ✅ 2-1 |
+| 18:00 | Spain · La Liga | Sociedad vs Real Madrid | BTTS & Over 2.5 | 58% ★★ | 1.73 | - | ❌ 0-4 |
+| 20:15 | England · Premier League | Newcastle vs Man United | BTTS & Over 2.5 | 56% ★★ | 1.78 | - | ✅ 2-1 |
 | 19:45 | Scotland · Premiership | Rangers vs Dundee United | BTTS & Over 2.5 | 53% ★ | 1.88 | - |  |
-| 19:30 | England · Premier League | Chelsea vs Crystal Palace | BTTS & Over 2.5 | 51% ★ | 1.97 | - |  |
+| 19:30 | England · Premier League | Chelsea vs Crystal Palace | BTTS & Over 2.5 | 51% ★ | 1.97 | - | ✅ 2-1 |
 | 19:45 | Scotland · Premiership | Kilmarnock vs Hibernian | BTTS & Over 2.5 | 50% ☆ | 2.02 | - |  |
 | 19:45 | Scotland · Premiership | Falkirk vs Motherwell | BTTS & Over 2.5 | 49% ☆ | 2.03 | - |  |
 | 19:45 | Scotland · Premiership | Dundee vs Celtic | BTTS & Over 2.5 | 48% ☆ | 2.08 | - |  |
 | 19:45 | Scotland · Premiership | Hearts vs Aberdeen | BTTS & Over 2.5 | 48% ☆ | 2.09 | - |  |
-| 19:30 | England · Premier League | Man City vs Leeds | BTTS & Over 2.5 | 48% ☆ | 2.10 | - |  |
+| 19:30 | England · Premier League | Man City vs Leeds | BTTS & Over 2.5 | 48% ☆ | 2.10 | - | ❌ 2-0 |
 | 19:45 | Scotland · Premiership | St Johnstone vs St Mirren | BTTS & Over 2.5 | 48% ☆ | 2.10 | - |  |
-| 20:15 | England · Premier League | Bournemouth vs Brighton | BTTS & Over 2.5 | 47% ☆ | 2.11 | - |  |
-| 20:15 | England · Premier League | Aston Villa vs Everton | BTTS & Over 2.5 | 46% ☆ | 2.19 | - |  |
-| 20:15 | England · Premier League | Brentford vs Arsenal | BTTS & Over 2.5 | 44% ☆ | 2.30 | - |  |
-| 19:30 | England · Premier League | Liverpool vs Sunderland | BTTS & Over 2.5 | 40% ☆ | 2.48 | - |  |
+| 20:15 | England · Premier League | Bournemouth vs Brighton | BTTS & Over 2.5 | 47% ☆ | 2.11 | - | ❌ 0-0 |
+| 20:15 | England · Premier League | Aston Villa vs Everton | BTTS & Over 2.5 | 46% ☆ | 2.19 | - | ✅ 2-1 |
+| 20:15 | England · Premier League | Brentford vs Arsenal | BTTS & Over 2.5 | 44% ☆ | 2.30 | - | ❌ 1-1 |
+| 19:30 | England · Premier League | Liverpool vs Sunderland | BTTS & Over 2.5 | 40% ☆ | 2.48 | - | ✅ 2-1 |
 
 ### ⚽ Over 2.5 Goals
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 20:30 | Spain · La Liga | Barcelona vs Ath Madrid | Over 2.5 | 76% 🔒 | 1.32 | 1.26 |  |
+| 20:30 | Spain · La Liga | Barcelona vs Ath Madrid | Over 2.5 | 76% 🔒 | 1.32 | 1.26 | ✅ 2-1 |
 | 19:45 | Scotland · Premiership | Rangers vs Dundee United | Over 2.5 | 75% 🔒 | 1.33 | 1.25 |  |
-| 18:00 | Spain · La Liga | Sociedad vs Real Madrid | Over 2.5 | 72% ★★★ | 1.38 | 1.30 |  |
+| 18:00 | Spain · La Liga | Sociedad vs Real Madrid | Over 2.5 | 72% ★★★ | 1.38 | 1.30 | ✅ 0-4 |
 | 19:45 | Scotland · Premiership | Dundee vs Celtic | Over 2.5 | 67% ★★ | 1.49 | 1.41 |  |
-| 20:15 | England · Premier League | Newcastle vs Man United | Over 2.5 | 65% ★ | 1.53 | 1.45 |  |
-| 19:30 | England · Premier League | Chelsea vs Crystal Palace | Over 2.5 | 64% ★ | 1.56 | 1.47 |  |
+| 20:15 | England · Premier League | Newcastle vs Man United | Over 2.5 | 65% ★ | 1.53 | 1.45 | ✅ 2-1 |
+| 19:30 | England · Premier League | Chelsea vs Crystal Palace | Over 2.5 | 64% ★ | 1.56 | 1.47 | ✅ 2-1 |
 | 19:45 | Scotland · Premiership | Hearts vs Aberdeen | Over 2.5 | 61% ☆ | 1.64 | 1.53 |  |
-| 19:30 | England · Premier League | Man City vs Leeds | Over 2.5 | 60% ☆ | 1.66 | 1.56 |  |
-| 19:30 | England · Premier League | Liverpool vs Sunderland | Over 2.5 | 60% ☆ | 1.66 | 1.55 |  |
+| 19:30 | England · Premier League | Man City vs Leeds | Over 2.5 | 60% ☆ | 1.66 | 1.56 | ❌ 2-0 |
+| 19:30 | England · Premier League | Liverpool vs Sunderland | Over 2.5 | 60% ☆ | 1.66 | 1.55 | ✅ 2-1 |
 | 19:45 | Scotland · Premiership | Kilmarnock vs Hibernian | Over 2.5 | 59% ☆ | 1.70 | 1.60 |  |
 | 19:45 | Scotland · Premiership | Falkirk vs Motherwell | Over 2.5 | 58% ☆ | 1.73 | 1.61 |  |
 | 19:45 | Scotland · Premiership | St Johnstone vs St Mirren | Over 2.5 | 57% ☆ | 1.75 | 1.62 |  |
-| 20:15 | England · Premier League | Bournemouth vs Brighton | Over 2.5 | 56% ☆ | 1.78 | 1.67 |  |
-| 20:15 | England · Premier League | Aston Villa vs Everton | Over 2.5 | 55% ☆ | 1.81 | 1.68 |  |
-| 20:15 | England · Premier League | Brentford vs Arsenal | Over 2.5 | 53% ☆ | 1.88 | 1.76 |  |
+| 20:15 | England · Premier League | Bournemouth vs Brighton | Over 2.5 | 56% ☆ | 1.78 | 1.67 | ❌ 0-0 |
+| 20:15 | England · Premier League | Aston Villa vs Everton | Over 2.5 | 55% ☆ | 1.81 | 1.68 | ✅ 2-1 |
+| 20:15 | England · Premier League | Brentford vs Arsenal | Over 2.5 | 53% ☆ | 1.88 | 1.76 | ❌ 1-1 |
 
 ### 🎯 Both Teams To Score
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 20:15 | England · Premier League | Newcastle vs Man United | BTTS Yes | 67% ★★ | 1.50 | - |  |
-| 20:30 | Spain · La Liga | Barcelona vs Ath Madrid | BTTS Yes | 66% ★★ | 1.51 | - |  |
-| 18:00 | Spain · La Liga | Sociedad vs Real Madrid | BTTS Yes | 65% ★★ | 1.53 | - |  |
-| 19:30 | England · Premier League | Chelsea vs Crystal Palace | BTTS Yes | 60% ★ | 1.65 | - |  |
+| 20:15 | England · Premier League | Newcastle vs Man United | BTTS Yes | 67% ★★ | 1.50 | - | ✅ 2-1 |
+| 20:30 | Spain · La Liga | Barcelona vs Ath Madrid | BTTS Yes | 66% ★★ | 1.51 | - | ✅ 2-1 |
+| 18:00 | Spain · La Liga | Sociedad vs Real Madrid | BTTS Yes | 65% ★★ | 1.53 | - | ❌ 0-4 |
+| 19:30 | England · Premier League | Chelsea vs Crystal Palace | BTTS Yes | 60% ★ | 1.65 | - | ✅ 2-1 |
 | 19:45 | Scotland · Premiership | Kilmarnock vs Hibernian | BTTS Yes | 60% ★ | 1.66 | - |  |
 | 19:45 | Scotland · Premiership | Falkirk vs Motherwell | BTTS Yes | 60% ★ | 1.66 | - |  |
-| 20:15 | England · Premier League | Bournemouth vs Brighton | BTTS Yes | 59% ☆ | 1.68 | - |  |
+| 20:15 | England · Premier League | Bournemouth vs Brighton | BTTS Yes | 59% ☆ | 1.68 | - | ❌ 0-0 |
 | 19:45 | Scotland · Premiership | Rangers vs Dundee United | BTTS Yes | 59% ☆ | 1.70 | - |  |
 | 19:45 | Scotland · Premiership | St Johnstone vs St Mirren | BTTS Yes | 58% ☆ | 1.71 | - |  |
-| 19:30 | England · Premier League | Man City vs Leeds | BTTS Yes | 58% ☆ | 1.72 | - |  |
-| 20:15 | England · Premier League | Aston Villa vs Everton | BTTS Yes | 58% ☆ | 1.74 | - |  |
+| 19:30 | England · Premier League | Man City vs Leeds | BTTS Yes | 58% ☆ | 1.72 | - | ❌ 2-0 |
+| 20:15 | England · Premier League | Aston Villa vs Everton | BTTS Yes | 58% ☆ | 1.74 | - | ✅ 2-1 |
 | 19:45 | Scotland · Premiership | Hearts vs Aberdeen | BTTS Yes | 57% ☆ | 1.75 | - |  |
-| 20:15 | England · Premier League | Brentford vs Arsenal | BTTS Yes | 56% ☆ | 1.79 | - |  |
+| 20:15 | England · Premier League | Brentford vs Arsenal | BTTS Yes | 56% ☆ | 1.79 | - | ✅ 1-1 |
 | 19:45 | Scotland · Premiership | Dundee vs Celtic | BTTS Yes | 55% ☆ | 1.81 | - |  |
-| 19:30 | England · Premier League | Hull vs Nott'm Forest | BTTS Yes | 53% ☆ | 1.89 | - |  |
+| 19:30 | England · Premier League | Hull vs Nott'm Forest | BTTS Yes | 53% ☆ | 1.89 | - | ✅ 1-1 |
 
 ### 🛡️ Double Chance
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 19:45 | Scotland · Premiership | Rangers vs Dundee United | 1X | 91% 🔒 | 1.10 | 1.03 |  |
-| 19:30 | England · Premier League | Liverpool vs Sunderland | 1X | 90% 🔒 | 1.11 | 1.05 |  |
+| 19:30 | England · Premier League | Liverpool vs Sunderland | 1X | 90% 🔒 | 1.11 | 1.05 | ✅ 2-1 |
 | 19:45 | Scotland · Premiership | Dundee vs Celtic | X2 | 88% 🔒 | 1.13 | 1.05 |  |
-| 20:30 | Spain · La Liga | Barcelona vs Ath Madrid | 1X | 86% ★★ | 1.17 | 1.10 |  |
-| 18:00 | Spain · La Liga | Sociedad vs Real Madrid | X2 | 83% ★ | 1.20 | 1.12 |  |
+| 20:30 | Spain · La Liga | Barcelona vs Ath Madrid | 1X | 86% ★★ | 1.17 | 1.10 | ✅ 2-1 |
+| 18:00 | Spain · La Liga | Sociedad vs Real Madrid | X2 | 83% ★ | 1.20 | 1.12 | ✅ 0-4 |
 | 19:45 | Scotland · Premiership | Hearts vs Aberdeen | 1X | 82% ★ | 1.22 | 1.15 |  |
-| 19:30 | England · Premier League | Chelsea vs Crystal Palace | 1X | 82% ★ | 1.22 | 1.14 |  |
-| 19:30 | England · Premier League | Man City vs Leeds | 1X | 81% ★ | 1.24 | 1.17 |  |
+| 19:30 | England · Premier League | Chelsea vs Crystal Palace | 1X | 82% ★ | 1.22 | 1.14 | ✅ 2-1 |
+| 19:30 | England · Premier League | Man City vs Leeds | 1X | 81% ★ | 1.24 | 1.17 | ✅ 2-0 |
 | 19:45 | Scotland · Premiership | St Johnstone vs St Mirren | 12 | 77% ☆ | 1.30 | 1.25 |  |
 | 19:45 | Scotland · Premiership | Kilmarnock vs Hibernian | 12 | 77% ☆ | 1.30 | 1.25 |  |
 | 19:45 | Scotland · Premiership | Falkirk vs Motherwell | 12 | 76% ☆ | 1.31 | 1.25 |  |
-| 20:15 | England · Premier League | Newcastle vs Man United | 12 | 76% ☆ | 1.31 | 1.24 |  |
-| 20:15 | England · Premier League | Brentford vs Arsenal | X2 | 75% ☆ | 1.34 | 1.25 |  |
-| 19:30 | England · Premier League | Hull vs Nott'm Forest | X2 | 75% ☆ | 1.34 | 1.24 |  |
-| 20:15 | England · Premier League | Aston Villa vs Everton | 12 | 75% ☆ | 1.34 | 1.26 |  |
+| 20:15 | England · Premier League | Newcastle vs Man United | 12 | 76% ☆ | 1.31 | 1.24 | ✅ 2-1 |
+| 20:15 | England · Premier League | Brentford vs Arsenal | X2 | 75% ☆ | 1.34 | 1.25 | ✅ 1-1 |
+| 19:30 | England · Premier League | Hull vs Nott'm Forest | X2 | 75% ☆ | 1.34 | 1.24 | ✅ 1-1 |
+| 20:15 | England · Premier League | Aston Villa vs Everton | 12 | 75% ☆ | 1.34 | 1.26 | ✅ 2-1 |
 
 
 ## Thursday 03 December 2026
@@ -201,15 +203,20 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 |---|---|---|---|---|---|---|---|
 | 03:00 | Mexico · Liga MX | Monterrey vs Guadalajara Chivas | 12 | 74% ☆ | 1.36 | 1.28 |  |
 
+
+## Saturday 05 December 2026
+
+_No upcoming matches in the published fixtures for this day._
+
 ## 📊 Track record
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
-| 🔒 Bankers | 22/24 (92%), ROI -3% | 88/96 (92%), ROI -4% | 195/217 (90%), ROI -5% |
-| BTTS & Over 2.5 | 36/64 (56%) | 135/246 (55%) | 351/634 (55%) |
-| Over 2.5 Goals | 44/68 (65%), ROI -1% | 174/253 (69%), ROI -1% | 434/641 (68%), ROI -3% |
-| Both Teams To Score | 43/70 (61%) | 162/262 (62%) | 412/663 (62%) |
-| Double Chance | 63/77 (82%), ROI -8% | 238/289 (82%), ROI -7% | 616/731 (84%), ROI -5% |
+| 🔒 Bankers | 23/25 (92%), ROI -1% | 89/97 (92%), ROI -3% | 197/219 (90%), ROI -5% |
+| BTTS & Over 2.5 | 40/70 (57%) | 139/245 (57%) | 356/643 (55%) |
+| Over 2.5 Goals | 49/74 (66%), ROI -3% | 177/252 (70%), ROI +1% | 440/650 (68%), ROI -3% |
+| Both Teams To Score | 48/76 (63%) | 163/261 (62%) | 418/672 (62%) |
+| Double Chance | 68/81 (84%), ROI -5% | 237/284 (83%), ROI -6% | 625/740 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
