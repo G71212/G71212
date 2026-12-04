@@ -1,13 +1,3026 @@
 {
  "date": "2026-12-06",
  "created_at": "2026-12-04T06:00:01+00:00",
- "updated_at": "2026-12-04T06:00:01+00:00",
- "fixtures": [],
+ "updated_at": "2026-12-04T10:48:12+00:00",
+ "fixtures": [
+  {
+   "id": "USA|2026-12-06|New England Revolution|Columbus Crew",
+   "league": "USA",
+   "league_name": "USA · MLS",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T00:30:00+00:00",
+   "home": "New England Revolution",
+   "away": "Columbus Crew",
+   "expected_goals": [
+    1.54,
+    1.43
+   ],
+   "model_expected_goals": [
+    1.52,
+    1.45
+   ],
+   "rho": -0.0183,
+   "probabilities": {
+    "home": 0.4014,
+    "draw": 0.248,
+    "away": 0.3506,
+    "over25": 0.5704,
+    "under25": 0.4296,
+    "btts": 0.5999,
+    "btts_over25": 0.4849,
+    "dc_1x": 0.6494,
+    "dc_x2": 0.5986,
+    "dc_12": 0.752
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.115
+    ],
+    [
+     "2-1",
+     0.0871
+    ],
+    [
+     "1-2",
+     0.0806
+    ]
+   ],
+   "market": {
+    "home": 0.3924,
+    "draw": 0.2696,
+    "away": 0.338,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.37,
+    "draw": 3.35,
+    "away": 2.72,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    104,
+    110
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "MEX|2026-12-06|Cruz Azul|Toluca",
+   "league": "MEX",
+   "league_name": "Mexico · Liga MX",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T03:00:00+00:00",
+   "home": "Cruz Azul",
+   "away": "Toluca",
+   "expected_goals": [
+    2.13,
+    0.95
+   ],
+   "model_expected_goals": [
+    1.72,
+    1.38
+   ],
+   "rho": -0.0465,
+   "probabilities": {
+    "home": 0.6405,
+    "draw": 0.2063,
+    "away": 0.1532,
+    "over25": 0.5958,
+    "under25": 0.4042,
+    "btts": 0.5455,
+    "btts_over25": 0.4484,
+    "dc_1x": 0.8468,
+    "dc_x2": 0.3595,
+    "dc_12": 0.7937
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1041
+    ],
+    [
+     "2-1",
+     0.099
+    ],
+    [
+     "1-1",
+     0.0971
+    ]
+   ],
+   "market": {
+    "home": 0.6775,
+    "draw": 0.1824,
+    "away": 0.1401,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.42,
+    "draw": 4.63,
+    "away": 5.87,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    128,
+    122
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "JPN|2026-12-06|Sanfrecce Hiroshima|Vissel Kobe",
+   "league": "JPN",
+   "league_name": "Japan · J1 League",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T05:00:00+00:00",
+   "home": "Sanfrecce Hiroshima",
+   "away": "Vissel Kobe",
+   "expected_goals": [
+    1.52,
+    1.0
+   ],
+   "model_expected_goals": [
+    1.46,
+    1.06
+   ],
+   "rho": 0.0059,
+   "probabilities": {
+    "home": 0.4937,
+    "draw": 0.2563,
+    "away": 0.25,
+    "over25": 0.462,
+    "under25": 0.538,
+    "btts": 0.4937,
+    "btts_over25": 0.3722,
+    "dc_1x": 0.75,
+    "dc_x2": 0.5063,
+    "dc_12": 0.7437
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1228
+    ],
+    [
+     "1-1",
+     0.1215
+    ],
+    [
+     "2-1",
+     0.093
+    ]
+   ],
+   "market": {
+    "home": 0.5057,
+    "draw": 0.2419,
+    "away": 0.2524,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.87,
+    "draw": 3.68,
+    "away": 3.54,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    93,
+    92
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "JPN|2026-12-06|Gamba Osaka|Yokohama F. Marinos",
+   "league": "JPN",
+   "league_name": "Japan · J1 League",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T06:00:00+00:00",
+   "home": "Gamba Osaka",
+   "away": "Yokohama F. Marinos",
+   "expected_goals": [
+    1.45,
+    1.24
+   ],
+   "model_expected_goals": [
+    1.38,
+    1.32
+   ],
+   "rho": 0.0059,
+   "probabilities": {
+    "home": 0.4199,
+    "draw": 0.2556,
+    "away": 0.3245,
+    "over25": 0.5043,
+    "under25": 0.4957,
+    "btts": 0.5436,
+    "btts_over25": 0.4223,
+    "dc_1x": 0.6755,
+    "dc_x2": 0.5801,
+    "dc_12": 0.7444
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1213
+    ],
+    [
+     "1-0",
+     0.099
+    ],
+    [
+     "2-1",
+     0.0884
+    ]
+   ],
+   "market": {
+    "home": 0.4262,
+    "draw": 0.2551,
+    "away": 0.3188,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.19,
+    "draw": 3.51,
+    "away": 2.86,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    92,
+    93
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "JPN|2026-12-06|Kashiwa Reysol|Avispa Fukuoka",
+   "league": "JPN",
+   "league_name": "Japan · J1 League",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T07:00:00+00:00",
+   "home": "Kashiwa Reysol",
+   "away": "Avispa Fukuoka",
+   "expected_goals": [
+    1.81,
+    0.73
+   ],
+   "model_expected_goals": [
+    1.65,
+    0.89
+   ],
+   "rho": 0.0059,
+   "probabilities": {
+    "home": 0.6327,
+    "draw": 0.2217,
+    "away": 0.1457,
+    "over25": 0.4661,
+    "under25": 0.5339,
+    "btts": 0.4321,
+    "btts_over25": 0.3286,
+    "dc_1x": 0.8543,
+    "dc_x2": 0.3673,
+    "dc_12": 0.7783
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1436
+    ],
+    [
+     "2-0",
+     0.1294
+    ],
+    [
+     "1-1",
+     0.1035
+    ]
+   ],
+   "market": {
+    "home": 0.645,
+    "draw": 0.2183,
+    "away": 0.1367,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.49,
+    "draw": 3.99,
+    "away": 6.11,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    92,
+    93
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "JPN|2026-12-06|Machida|Okayama",
+   "league": "JPN",
+   "league_name": "Japan · J1 League",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T07:00:00+00:00",
+   "home": "Machida",
+   "away": "Okayama",
+   "expected_goals": [
+    1.55,
+    0.91
+   ],
+   "model_expected_goals": [
+    1.61,
+    0.85
+   ],
+   "rho": 0.0059,
+   "probabilities": {
+    "home": 0.525,
+    "draw": 0.2542,
+    "away": 0.2208,
+    "over25": 0.445,
+    "under25": 0.555,
+    "btts": 0.4687,
+    "btts_over25": 0.349,
+    "dc_1x": 0.7792,
+    "dc_x2": 0.475,
+    "dc_12": 0.7458
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1337
+    ],
+    [
+     "1-1",
+     0.1197
+    ],
+    [
+     "2-0",
+     0.1031
+    ]
+   ],
+   "market": {
+    "home": 0.517,
+    "draw": 0.2604,
+    "away": 0.2226,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.83,
+    "draw": 3.43,
+    "away": 3.96,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    92,
+    55
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "POL|2026-12-06|Radomiak Radom|Rakow",
+   "league": "POL",
+   "league_name": "Poland · Ekstraklasa",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T11:15:00+00:00",
+   "home": "Radomiak Radom",
+   "away": "Rakow",
+   "expected_goals": [
+    1.32,
+    1.71
+   ],
+   "model_expected_goals": [
+    1.54,
+    1.5
+   ],
+   "rho": -0.0938,
+   "probabilities": {
+    "home": 0.2874,
+    "draw": 0.257,
+    "away": 0.4556,
+    "over25": 0.5848,
+    "under25": 0.4152,
+    "btts": 0.6117,
+    "btts_over25": 0.4926,
+    "dc_1x": 0.5444,
+    "dc_x2": 0.7126,
+    "dc_12": 0.743
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1191
+    ],
+    [
+     "1-2",
+     0.0932
+    ],
+    [
+     "2-1",
+     0.0721
+    ]
+   ],
+   "market": {
+    "home": 0.2787,
+    "draw": 0.2428,
+    "away": 0.4785,
+    "over25": null
+   },
+   "odds": {
+    "home": 3.21,
+    "draw": 3.64,
+    "away": 1.96,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    101,
+    102
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "ROU|2026-12-06|UTA Arad|FC Voluntari",
+   "league": "ROU",
+   "league_name": "Romania · Superliga",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T12:30:00+00:00",
+   "home": "UTA Arad",
+   "away": "FC Voluntari",
+   "expected_goals": [
+    1.77,
+    1.02
+   ],
+   "model_expected_goals": [
+    1.72,
+    1.07
+   ],
+   "rho": -0.0077,
+   "probabilities": {
+    "home": 0.548,
+    "draw": 0.2353,
+    "away": 0.2168,
+    "over25": 0.5295,
+    "under25": 0.4705,
+    "btts": 0.5328,
+    "btts_over25": 0.4212,
+    "dc_1x": 0.7832,
+    "dc_x2": 0.452,
+    "dc_12": 0.7647
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1117
+    ],
+    [
+     "1-0",
+     0.1073
+    ],
+    [
+     "2-1",
+     0.0981
+    ]
+   ],
+   "market": {
+    "home": 0.5487,
+    "draw": 0.2408,
+    "away": 0.2104,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.72,
+    "draw": 3.62,
+    "away": 4.09,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    116,
+    40
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "DNK|2026-12-06|Midtjylland|Silkeborg",
+   "league": "DNK",
+   "league_name": "Denmark · Superliga",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T13:00:00+00:00",
+   "home": "Midtjylland",
+   "away": "Silkeborg",
+   "expected_goals": [
+    2.59,
+    0.83
+   ],
+   "model_expected_goals": [
+    2.33,
+    1.1
+   ],
+   "rho": -0.0997,
+   "probabilities": {
+    "home": 0.7441,
+    "draw": 0.1656,
+    "away": 0.0903,
+    "over25": 0.6631,
+    "under25": 0.3369,
+    "btts": 0.5283,
+    "btts_over25": 0.4507,
+    "dc_1x": 0.9097,
+    "dc_x2": 0.2559,
+    "dc_12": 0.8344
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1099
+    ],
+    [
+     "3-0",
+     0.0947
+    ],
+    [
+     "2-1",
+     0.0912
+    ]
+   ],
+   "market": {
+    "home": 0.7701,
+    "draw": 0.1382,
+    "away": 0.0916,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.26,
+    "draw": 5.76,
+    "away": 8.29,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    95,
+    95
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "DNK|2026-12-06|Nordsjaelland|Lyngby",
+   "league": "DNK",
+   "league_name": "Denmark · Superliga",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T13:00:00+00:00",
+   "home": "Nordsjaelland",
+   "away": "Lyngby",
+   "expected_goals": [
+    2.3,
+    0.95
+   ],
+   "model_expected_goals": [
+    2.08,
+    1.18
+   ],
+   "rho": -0.0997,
+   "probabilities": {
+    "home": 0.6673,
+    "draw": 0.1999,
+    "away": 0.1328,
+    "over25": 0.6301,
+    "under25": 0.3699,
+    "btts": 0.5605,
+    "btts_over25": 0.4672,
+    "dc_1x": 0.8672,
+    "dc_x2": 0.3327,
+    "dc_12": 0.8001
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1025
+    ],
+    [
+     "2-1",
+     0.0975
+    ],
+    [
+     "1-1",
+     0.0933
+    ]
+   ],
+   "market": {
+    "home": 0.6942,
+    "draw": 0.1714,
+    "away": 0.1343,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.39,
+    "draw": 4.91,
+    "away": 6.12,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    95,
+    63
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "SWZ|2026-12-06|Basel|Servette",
+   "league": "SWZ",
+   "league_name": "Switzerland · Super League",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T13:00:00+00:00",
+   "home": "Basel",
+   "away": "Servette",
+   "expected_goals": [
+    1.61,
+    1.43
+   ],
+   "model_expected_goals": [
+    1.62,
+    1.42
+   ],
+   "rho": -0.0413,
+   "probabilities": {
+    "home": 0.4143,
+    "draw": 0.2496,
+    "away": 0.3362,
+    "over25": 0.5843,
+    "under25": 0.4157,
+    "btts": 0.6122,
+    "btts_over25": 0.4972,
+    "dc_1x": 0.6638,
+    "dc_x2": 0.5857,
+    "dc_12": 0.7504
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1149
+    ],
+    [
+     "2-1",
+     0.0886
+    ],
+    [
+     "1-2",
+     0.0788
+    ]
+   ],
+   "market": {
+    "home": 0.4113,
+    "draw": 0.2538,
+    "away": 0.3348,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.26,
+    "draw": 3.52,
+    "away": 2.73,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    113,
+    113
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "AUT|2026-12-06|Ried|Tirol",
+   "league": "AUT",
+   "league_name": "Austria · Bundesliga",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T13:30:00+00:00",
+   "home": "Ried",
+   "away": "Tirol",
+   "expected_goals": [
+    1.55,
+    1.22
+   ],
+   "model_expected_goals": [
+    1.63,
+    1.14
+   ],
+   "rho": -0.1017,
+   "probabilities": {
+    "home": 0.4384,
+    "draw": 0.2743,
+    "away": 0.2873,
+    "over25": 0.5241,
+    "under25": 0.4759,
+    "btts": 0.5677,
+    "btts_over25": 0.4373,
+    "dc_1x": 0.7127,
+    "dc_x2": 0.5616,
+    "dc_12": 0.7257
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1304
+    ],
+    [
+     "2-1",
+     0.0919
+    ],
+    [
+     "1-0",
+     0.085
+    ]
+   ],
+   "market": {
+    "home": 0.4428,
+    "draw": 0.2534,
+    "away": 0.3038,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.11,
+    "draw": 3.52,
+    "away": 2.98,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    46,
+    94
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "AUT|2026-12-06|Wolfsberger AC|A. Lustenau",
+   "league": "AUT",
+   "league_name": "Austria · Bundesliga",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T13:30:00+00:00",
+   "home": "Wolfsberger AC",
+   "away": "A. Lustenau",
+   "expected_goals": [
+    1.69,
+    1.33
+   ],
+   "model_expected_goals": [
+    1.74,
+    1.29
+   ],
+   "rho": -0.1017,
+   "probabilities": {
+    "home": 0.4487,
+    "draw": 0.2597,
+    "away": 0.2916,
+    "over25": 0.5834,
+    "under25": 0.4166,
+    "btts": 0.6126,
+    "btts_over25": 0.4921,
+    "dc_1x": 0.7084,
+    "dc_x2": 0.5513,
+    "dc_12": 0.7403
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1205
+    ],
+    [
+     "2-1",
+     0.0927
+    ],
+    [
+     "1-2",
+     0.073
+    ]
+   ],
+   "market": {
+    "home": 0.4516,
+    "draw": 0.2474,
+    "away": 0.301,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.07,
+    "draw": 3.59,
+    "away": 3.0,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    95,
+    30
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "NOR|2026-12-06|Sarpsborg 08|Brann",
+   "league": "NOR",
+   "league_name": "Norway · Eliteserien",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T13:30:00+00:00",
+   "home": "Sarpsborg 08",
+   "away": "Brann",
+   "expected_goals": [
+    1.71,
+    1.46
+   ],
+   "model_expected_goals": [
+    1.58,
+    1.59
+   ],
+   "rho": 0.0031,
+   "probabilities": {
+    "home": 0.4359,
+    "draw": 0.2329,
+    "away": 0.3313,
+    "over25": 0.6146,
+    "under25": 0.3854,
+    "btts": 0.6293,
+    "btts_over25": 0.5249,
+    "dc_1x": 0.6687,
+    "dc_x2": 0.5641,
+    "dc_12": 0.7671
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1044
+    ],
+    [
+     "2-1",
+     0.0895
+    ],
+    [
+     "1-2",
+     0.0767
+    ]
+   ],
+   "market": {
+    "home": 0.4466,
+    "draw": 0.2303,
+    "away": 0.3231,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.09,
+    "draw": 3.83,
+    "away": 2.81,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    88,
+    88
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "POL|2026-12-06|Pogon Szczecin|Gornik Zabrze",
+   "league": "POL",
+   "league_name": "Poland · Ekstraklasa",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T13:45:00+00:00",
+   "home": "Pogon Szczecin",
+   "away": "Gornik Zabrze",
+   "expected_goals": [
+    1.19,
+    1.43
+   ],
+   "model_expected_goals": [
+    1.46,
+    1.17
+   ],
+   "rho": -0.0938,
+   "probabilities": {
+    "home": 0.3037,
+    "draw": 0.2839,
+    "away": 0.4124,
+    "over25": 0.4864,
+    "under25": 0.5136,
+    "btts": 0.541,
+    "btts_over25": 0.4054,
+    "dc_1x": 0.5876,
+    "dc_x2": 0.6963,
+    "dc_12": 0.7161
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1356
+    ],
+    [
+     "0-1",
+     0.0923
+    ],
+    [
+     "1-2",
+     0.0884
+    ]
+   ],
+   "market": {
+    "home": 0.2861,
+    "draw": 0.2765,
+    "away": 0.4374,
+    "over25": null
+   },
+   "odds": {
+    "home": 3.14,
+    "draw": 3.24,
+    "away": 2.13,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    100,
+    101
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "DNK|2026-12-06|Brondby|Odense",
+   "league": "DNK",
+   "league_name": "Denmark · Superliga",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T15:00:00+00:00",
+   "home": "Brondby",
+   "away": "Odense",
+   "expected_goals": [
+    1.81,
+    1.07
+   ],
+   "model_expected_goals": [
+    1.68,
+    1.2
+   ],
+   "rho": -0.0997,
+   "probabilities": {
+    "home": 0.5356,
+    "draw": 0.2524,
+    "away": 0.212,
+    "over25": 0.548,
+    "under25": 0.452,
+    "btts": 0.5594,
+    "btts_over25": 0.4396,
+    "dc_1x": 0.788,
+    "dc_x2": 0.4644,
+    "dc_12": 0.7476
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1198
+    ],
+    [
+     "2-1",
+     0.0984
+    ],
+    [
+     "2-0",
+     0.0921
+    ]
+   ],
+   "market": {
+    "home": 0.5563,
+    "draw": 0.2298,
+    "away": 0.2139,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.71,
+    "draw": 3.84,
+    "away": 4.1,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    95,
+    63
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "ROU|2026-12-06|FC Botosani|U. Cluj",
+   "league": "ROU",
+   "league_name": "Romania · Superliga",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T15:00:00+00:00",
+   "home": "FC Botosani",
+   "away": "U. Cluj",
+   "expected_goals": [
+    1.21,
+    1.38
+   ],
+   "model_expected_goals": [
+    1.27,
+    1.32
+   ],
+   "rho": -0.0077,
+   "probabilities": {
+    "home": 0.3274,
+    "draw": 0.2652,
+    "away": 0.4074,
+    "over25": 0.4794,
+    "under25": 0.5206,
+    "btts": 0.5264,
+    "btts_over25": 0.4002,
+    "dc_1x": 0.5926,
+    "dc_x2": 0.6726,
+    "dc_12": 0.7348
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1262
+    ],
+    [
+     "0-1",
+     0.1025
+    ],
+    [
+     "1-0",
+     0.0897
+    ]
+   ],
+   "market": {
+    "home": 0.3237,
+    "draw": 0.2622,
+    "away": 0.4141,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.79,
+    "draw": 3.38,
+    "away": 2.23,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    119,
+    120
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "SWZ|2026-12-06|Lausanne|Sion",
+   "league": "SWZ",
+   "league_name": "Switzerland · Super League",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T15:30:00+00:00",
+   "home": "Lausanne",
+   "away": "Sion",
+   "expected_goals": [
+    1.11,
+    1.66
+   ],
+   "model_expected_goals": [
+    1.26,
+    1.51
+   ],
+   "rho": -0.0413,
+   "probabilities": {
+    "home": 0.2502,
+    "draw": 0.2534,
+    "away": 0.4964,
+    "over25": 0.5224,
+    "under25": 0.4776,
+    "btts": 0.5472,
+    "btts_over25": 0.4268,
+    "dc_1x": 0.5036,
+    "dc_x2": 0.7498,
+    "dc_12": 0.7466
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1204
+    ],
+    [
+     "0-1",
+     0.0994
+    ],
+    [
+     "1-2",
+     0.0958
+    ]
+   ],
+   "market": {
+    "home": 0.2495,
+    "draw": 0.2316,
+    "away": 0.5189,
+    "over25": null
+   },
+   "odds": {
+    "home": 3.55,
+    "draw": 3.8,
+    "away": 1.82,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    113,
+    91
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "SWZ|2026-12-06|St. Gallen|Grasshoppers",
+   "league": "SWZ",
+   "league_name": "Switzerland · Super League",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T15:30:00+00:00",
+   "home": "St. Gallen",
+   "away": "Grasshoppers",
+   "expected_goals": [
+    2.24,
+    0.8
+   ],
+   "model_expected_goals": [
+    1.92,
+    1.13
+   ],
+   "rho": -0.0413,
+   "probabilities": {
+    "home": 0.6962,
+    "draw": 0.1879,
+    "away": 0.1159,
+    "over25": 0.5861,
+    "under25": 0.4139,
+    "btts": 0.4967,
+    "btts_over25": 0.4073,
+    "dc_1x": 0.8841,
+    "dc_x2": 0.3038,
+    "dc_12": 0.8121
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1197
+    ],
+    [
+     "1-0",
+     0.1034
+    ],
+    [
+     "2-1",
+     0.0961
+    ]
+   ],
+   "market": {
+    "home": 0.7315,
+    "draw": 0.1525,
+    "away": 0.116,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.32,
+    "draw": 5.31,
+    "away": 6.77,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    113,
+    115
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "AUT|2026-12-06|Sturm Graz|Austria Vienna",
+   "league": "AUT",
+   "league_name": "Austria · Bundesliga",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T16:00:00+00:00",
+   "home": "Sturm Graz",
+   "away": "Austria Vienna",
+   "expected_goals": [
+    1.79,
+    1.1
+   ],
+   "model_expected_goals": [
+    1.78,
+    1.11
+   ],
+   "rho": -0.1017,
+   "probabilities": {
+    "home": 0.5246,
+    "draw": 0.2542,
+    "away": 0.2213,
+    "over25": 0.5529,
+    "under25": 0.4471,
+    "btts": 0.5677,
+    "btts_over25": 0.4473,
+    "dc_1x": 0.7787,
+    "dc_x2": 0.4754,
+    "dc_12": 0.7458
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1204
+    ],
+    [
+     "2-1",
+     0.098
+    ],
+    [
+     "2-0",
+     0.0889
+    ]
+   ],
+   "market": {
+    "home": 0.5312,
+    "draw": 0.2423,
+    "away": 0.2265,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.78,
+    "draw": 3.64,
+    "away": 3.87,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    94,
+    97
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "NOR|2026-12-06|KFUM Oslo|Fredrikstad",
+   "league": "NOR",
+   "league_name": "Norway · Eliteserien",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T16:00:00+00:00",
+   "home": "KFUM Oslo",
+   "away": "Fredrikstad",
+   "expected_goals": [
+    1.42,
+    1.35
+   ],
+   "model_expected_goals": [
+    1.52,
+    1.24
+   ],
+   "rho": 0.0031,
+   "probabilities": {
+    "home": 0.3897,
+    "draw": 0.2536,
+    "away": 0.3566,
+    "over25": 0.5224,
+    "under25": 0.4776,
+    "btts": 0.5606,
+    "btts_over25": 0.4407,
+    "dc_1x": 0.6434,
+    "dc_x2": 0.6103,
+    "dc_12": 0.7464
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1199
+    ],
+    [
+     "1-0",
+     0.0897
+    ],
+    [
+     "2-1",
+     0.0853
+    ]
+   ],
+   "market": {
+    "home": 0.3807,
+    "draw": 0.2551,
+    "away": 0.3642,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.42,
+    "draw": 3.49,
+    "away": 2.52,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    88,
+    88
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "NOR|2026-12-06|Kristiansund|Lillestrom",
+   "league": "NOR",
+   "league_name": "Norway · Eliteserien",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T16:00:00+00:00",
+   "home": "Kristiansund",
+   "away": "Lillestrom",
+   "expected_goals": [
+    1.43,
+    1.45
+   ],
+   "model_expected_goals": [
+    1.43,
+    1.45
+   ],
+   "rho": 0.0031,
+   "probabilities": {
+    "home": 0.3709,
+    "draw": 0.2482,
+    "away": 0.3809,
+    "over25": 0.5486,
+    "under25": 0.4514,
+    "btts": 0.5813,
+    "btts_over25": 0.4652,
+    "dc_1x": 0.6191,
+    "dc_x2": 0.6291,
+    "dc_12": 0.7518
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1161
+    ],
+    [
+     "1-2",
+     0.0844
+    ],
+    [
+     "2-1",
+     0.0831
+    ]
+   ],
+   "market": {
+    "home": 0.3763,
+    "draw": 0.2372,
+    "away": 0.3866,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.45,
+    "draw": 3.74,
+    "away": 2.39,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    89,
+    58
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "NOR|2026-12-06|Tromso|Start",
+   "league": "NOR",
+   "league_name": "Norway · Eliteserien",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T16:00:00+00:00",
+   "home": "Tromso",
+   "away": "Start",
+   "expected_goals": [
+    2.2,
+    1.06
+   ],
+   "model_expected_goals": [
+    2.24,
+    1.03
+   ],
+   "rho": 0.0031,
+   "probabilities": {
+    "home": 0.6333,
+    "draw": 0.1949,
+    "away": 0.1718,
+    "over25": 0.6337,
+    "under25": 0.3663,
+    "btts": 0.5815,
+    "btts_over25": 0.4925,
+    "dc_1x": 0.8282,
+    "dc_x2": 0.3667,
+    "dc_12": 0.8051
+   },
+   "top_scores": [
+    [
+     "2-1",
+     0.0984
+    ],
+    [
+     "2-0",
+     0.0928
+    ],
+    [
+     "1-1",
+     0.089
+    ]
+   ],
+   "market": {
+    "home": 0.6246,
+    "draw": 0.2081,
+    "away": 0.1673,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.53,
+    "draw": 4.13,
+    "away": 5.03,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    88,
+    28
+   ],
+   "flags": [
+    "Start new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "POL|2026-12-06|Piast Gliwice|Jagiellonia",
+   "league": "POL",
+   "league_name": "Poland · Ekstraklasa",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T16:30:00+00:00",
+   "home": "Piast Gliwice",
+   "away": "Jagiellonia",
+   "expected_goals": [
+    1.36,
+    1.38
+   ],
+   "model_expected_goals": [
+    1.5,
+    1.24
+   ],
+   "rho": -0.0938,
+   "probabilities": {
+    "home": 0.3563,
+    "draw": 0.2785,
+    "away": 0.3651,
+    "over25": 0.5168,
+    "under25": 0.4832,
+    "btts": 0.5682,
+    "btts_over25": 0.4358,
+    "dc_1x": 0.6349,
+    "dc_x2": 0.6437,
+    "dc_12": 0.7215
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1324
+    ],
+    [
+     "1-2",
+     0.0836
+    ],
+    [
+     "2-1",
+     0.0825
+    ]
+   ],
+   "market": {
+    "home": 0.3574,
+    "draw": 0.2538,
+    "away": 0.3889,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.56,
+    "draw": 3.5,
+    "away": 2.37,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    102,
+    100
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "DNK|2026-12-06|Horsens|FC Copenhagen",
+   "league": "DNK",
+   "league_name": "Denmark · Superliga",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T17:00:00+00:00",
+   "home": "Horsens",
+   "away": "FC Copenhagen",
+   "expected_goals": [
+    1.02,
+    2.1
+   ],
+   "model_expected_goals": [
+    1.3,
+    1.83
+   ],
+   "rho": -0.0997,
+   "probabilities": {
+    "home": 0.1652,
+    "draw": 0.2219,
+    "away": 0.6129,
+    "over25": 0.6033,
+    "under25": 0.3967,
+    "btts": 0.5703,
+    "btts_over25": 0.4663,
+    "dc_1x": 0.3871,
+    "dc_x2": 0.8348,
+    "dc_12": 0.7781
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1039
+    ],
+    [
+     "1-2",
+     0.0993
+    ],
+    [
+     "0-2",
+     0.0975
+    ]
+   ],
+   "market": {
+    "home": 0.1518,
+    "draw": 0.2134,
+    "away": 0.6349,
+    "over25": null
+   },
+   "odds": {
+    "home": 5.53,
+    "draw": 4.06,
+    "away": 1.51,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    16,
+    96
+   ],
+   "flags": [
+    "Horsens new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "USA|2026-12-06|Charlotte|FC Cincinnati",
+   "league": "USA",
+   "league_name": "USA · MLS",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T17:00:00+00:00",
+   "home": "Charlotte",
+   "away": "FC Cincinnati",
+   "expected_goals": [
+    1.84,
+    1.48
+   ],
+   "model_expected_goals": [
+    1.96,
+    1.36
+   ],
+   "rho": -0.0183,
+   "probabilities": {
+    "home": 0.4609,
+    "draw": 0.2293,
+    "away": 0.3097,
+    "over25": 0.6446,
+    "under25": 0.3554,
+    "btts": 0.6515,
+    "btts_over25": 0.5513,
+    "dc_1x": 0.6903,
+    "dc_x2": 0.5391,
+    "dc_12": 0.7707
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1002
+    ],
+    [
+     "2-1",
+     0.0906
+    ],
+    [
+     "1-2",
+     0.0728
+    ]
+   ],
+   "market": {
+    "home": 0.4483,
+    "draw": 0.2366,
+    "away": 0.3151,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.09,
+    "draw": 3.76,
+    "away": 2.89,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    110,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "ROU|2026-12-06|Petrolul|Univ. Craiova",
+   "league": "ROU",
+   "league_name": "Romania · Superliga",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T18:00:00+00:00",
+   "home": "Petrolul",
+   "away": "Univ. Craiova",
+   "expected_goals": [
+    0.73,
+    1.6
+   ],
+   "model_expected_goals": [
+    0.99,
+    1.35
+   ],
+   "rho": -0.0077,
+   "probabilities": {
+    "home": 0.1675,
+    "draw": 0.2505,
+    "away": 0.5821,
+    "over25": 0.4111,
+    "under25": 0.5889,
+    "btts": 0.4132,
+    "btts_over25": 0.2988,
+    "dc_1x": 0.4179,
+    "dc_x2": 0.8325,
+    "dc_12": 0.7495
+   },
+   "top_scores": [
+    [
+     "0-1",
+     0.1553
+    ],
+    [
+     "0-2",
+     0.1249
+    ],
+    [
+     "1-1",
+     0.1144
+    ]
+   ],
+   "market": {
+    "home": 0.165,
+    "draw": 0.2175,
+    "away": 0.6175,
+    "over25": null
+   },
+   "odds": {
+    "home": 5.02,
+    "draw": 3.92,
+    "away": 1.54,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    116,
+    120
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "NOR|2026-12-06|HamKam|Sandefjord",
+   "league": "NOR",
+   "league_name": "Norway · Eliteserien",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T18:15:00+00:00",
+   "home": "HamKam",
+   "away": "Sandefjord",
+   "expected_goals": [
+    1.51,
+    1.43
+   ],
+   "model_expected_goals": [
+    1.55,
+    1.38
+   ],
+   "rho": 0.0031,
+   "probabilities": {
+    "home": 0.3954,
+    "draw": 0.2451,
+    "away": 0.3595,
+    "over25": 0.5623,
+    "under25": 0.4377,
+    "btts": 0.5915,
+    "btts_over25": 0.4776,
+    "dc_1x": 0.6405,
+    "dc_x2": 0.6046,
+    "dc_12": 0.7549
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1139
+    ],
+    [
+     "2-1",
+     0.0862
+    ],
+    [
+     "1-2",
+     0.0816
+    ]
+   ],
+   "market": {
+    "home": 0.3827,
+    "draw": 0.2636,
+    "away": 0.3537,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.41,
+    "draw": 3.39,
+    "away": 2.59,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    88,
+    88
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "USA|2026-12-06|FC Dallas|St. Louis City",
+   "league": "USA",
+   "league_name": "USA · MLS",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T20:30:00+00:00",
+   "home": "FC Dallas",
+   "away": "St. Louis City",
+   "expected_goals": [
+    1.97,
+    1.37
+   ],
+   "model_expected_goals": [
+    1.92,
+    1.41
+   ],
+   "rho": -0.0183,
+   "probabilities": {
+    "home": 0.5123,
+    "draw": 0.2224,
+    "away": 0.2653,
+    "over25": 0.6474,
+    "under25": 0.3526,
+    "btts": 0.6429,
+    "btts_over25": 0.5452,
+    "dc_1x": 0.7347,
+    "dc_x2": 0.4877,
+    "dc_12": 0.7776
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.0976
+    ],
+    [
+     "2-1",
+     0.0942
+    ],
+    [
+     "2-0",
+     0.0688
+    ]
+   ],
+   "market": {
+    "home": 0.5006,
+    "draw": 0.2516,
+    "away": 0.2478,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.89,
+    "draw": 3.56,
+    "away": 3.61,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    106,
+    104
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "ARG|2026-12-06|River Plate|Independiente",
+   "league": "ARG",
+   "league_name": "Argentina · Liga Profesional",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T22:00:00+00:00",
+   "home": "River Plate",
+   "away": "Independiente",
+   "expected_goals": [
+    1.57,
+    0.55
+   ],
+   "model_expected_goals": [
+    1.31,
+    0.83
+   ],
+   "rho": -0.0813,
+   "probabilities": {
+    "home": 0.615,
+    "draw": 0.265,
+    "away": 0.1199,
+    "over25": 0.3574,
+    "under25": 0.6426,
+    "btts": 0.3454,
+    "btts_over25": 0.2331,
+    "dc_1x": 0.8801,
+    "dc_x2": 0.385,
+    "dc_12": 0.735
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1791
+    ],
+    [
+     "2-0",
+     0.1474
+    ],
+    [
+     "0-0",
+     0.1278
+    ]
+   ],
+   "market": {
+    "home": 0.659,
+    "draw": 0.2141,
+    "away": 0.1269,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.46,
+    "draw": 4.05,
+    "away": 6.51,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    116,
+    111
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  },
+  {
+   "id": "USA|2026-12-06|Vancouver Whitecaps|San Jose Earthquakes",
+   "league": "USA",
+   "league_name": "USA · MLS",
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T23:30:00+00:00",
+   "home": "Vancouver Whitecaps",
+   "away": "San Jose Earthquakes",
+   "expected_goals": [
+    2.41,
+    0.96
+   ],
+   "model_expected_goals": [
+    2.24,
+    1.13
+   ],
+   "rho": -0.0183,
+   "probabilities": {
+    "home": 0.6907,
+    "draw": 0.1772,
+    "away": 0.1321,
+    "over25": 0.6544,
+    "under25": 0.3456,
+    "btts": 0.5644,
+    "btts_over25": 0.4831,
+    "dc_1x": 0.8679,
+    "dc_x2": 0.3093,
+    "dc_12": 0.8228
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.0995
+    ],
+    [
+     "2-1",
+     0.096
+    ],
+    [
+     "1-0",
+     0.0813
+    ]
+   ],
+   "market": {
+    "home": 0.7039,
+    "draw": 0.1691,
+    "away": 0.127,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.37,
+    "draw": 4.92,
+    "away": 6.36,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    113,
+    104
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-04T10:48:12+00:00"
+  }
+ ],
  "picks": {
-  "btts_over25": [],
-  "over25": [],
-  "btts": [],
-  "double_chance": []
+  "btts_over25": [
+   {
+    "market": "btts_over25",
+    "match_id": "USA|2026-12-06|Charlotte|FC Cincinnati",
+    "league": "USA",
+    "kickoff": "2026-12-06T17:00:00+00:00",
+    "home": "Charlotte",
+    "away": "FC Cincinnati",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5513,
+    "fair_odds": 1.81,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "USA|2026-12-06|FC Dallas|St. Louis City",
+    "league": "USA",
+    "kickoff": "2026-12-06T20:30:00+00:00",
+    "home": "FC Dallas",
+    "away": "St. Louis City",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5452,
+    "fair_odds": 1.83,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "NOR|2026-12-06|Sarpsborg 08|Brann",
+    "league": "NOR",
+    "kickoff": "2026-12-06T13:30:00+00:00",
+    "home": "Sarpsborg 08",
+    "away": "Brann",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5249,
+    "fair_odds": 1.91,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SWZ|2026-12-06|Basel|Servette",
+    "league": "SWZ",
+    "kickoff": "2026-12-06T13:00:00+00:00",
+    "home": "Basel",
+    "away": "Servette",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4972,
+    "fair_odds": 2.01,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "POL|2026-12-06|Radomiak Radom|Rakow",
+    "league": "POL",
+    "kickoff": "2026-12-06T11:15:00+00:00",
+    "home": "Radomiak Radom",
+    "away": "Rakow",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4926,
+    "fair_odds": 2.03,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "NOR|2026-12-06|Tromso|Start",
+    "league": "NOR",
+    "kickoff": "2026-12-06T16:00:00+00:00",
+    "home": "Tromso",
+    "away": "Start",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4925,
+    "fair_odds": 2.03,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "AUT|2026-12-06|Wolfsberger AC|A. Lustenau",
+    "league": "AUT",
+    "kickoff": "2026-12-06T13:30:00+00:00",
+    "home": "Wolfsberger AC",
+    "away": "A. Lustenau",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4921,
+    "fair_odds": 2.03,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "USA|2026-12-06|New England Revolution|Columbus Crew",
+    "league": "USA",
+    "kickoff": "2026-12-06T00:30:00+00:00",
+    "home": "New England Revolution",
+    "away": "Columbus Crew",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4849,
+    "fair_odds": 2.06,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "USA|2026-12-06|Vancouver Whitecaps|San Jose Earthquakes",
+    "league": "USA",
+    "kickoff": "2026-12-06T23:30:00+00:00",
+    "home": "Vancouver Whitecaps",
+    "away": "San Jose Earthquakes",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4831,
+    "fair_odds": 2.07,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "NOR|2026-12-06|HamKam|Sandefjord",
+    "league": "NOR",
+    "kickoff": "2026-12-06T18:15:00+00:00",
+    "home": "HamKam",
+    "away": "Sandefjord",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4776,
+    "fair_odds": 2.09,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "DNK|2026-12-06|Nordsjaelland|Lyngby",
+    "league": "DNK",
+    "kickoff": "2026-12-06T13:00:00+00:00",
+    "home": "Nordsjaelland",
+    "away": "Lyngby",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4672,
+    "fair_odds": 2.14,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "DNK|2026-12-06|Horsens|FC Copenhagen",
+    "league": "DNK",
+    "kickoff": "2026-12-06T17:00:00+00:00",
+    "home": "Horsens",
+    "away": "FC Copenhagen",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4663,
+    "fair_odds": 2.14,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "NOR|2026-12-06|Kristiansund|Lillestrom",
+    "league": "NOR",
+    "kickoff": "2026-12-06T16:00:00+00:00",
+    "home": "Kristiansund",
+    "away": "Lillestrom",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4652,
+    "fair_odds": 2.15,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "DNK|2026-12-06|Midtjylland|Silkeborg",
+    "league": "DNK",
+    "kickoff": "2026-12-06T13:00:00+00:00",
+    "home": "Midtjylland",
+    "away": "Silkeborg",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4507,
+    "fair_odds": 2.22,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "MEX|2026-12-06|Cruz Azul|Toluca",
+    "league": "MEX",
+    "kickoff": "2026-12-06T03:00:00+00:00",
+    "home": "Cruz Azul",
+    "away": "Toluca",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4484,
+    "fair_odds": 2.23,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "over25": [
+   {
+    "market": "over25",
+    "match_id": "DNK|2026-12-06|Midtjylland|Silkeborg",
+    "league": "DNK",
+    "kickoff": "2026-12-06T13:00:00+00:00",
+    "home": "Midtjylland",
+    "away": "Silkeborg",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6631,
+    "fair_odds": 1.51,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "USA|2026-12-06|Vancouver Whitecaps|San Jose Earthquakes",
+    "league": "USA",
+    "kickoff": "2026-12-06T23:30:00+00:00",
+    "home": "Vancouver Whitecaps",
+    "away": "San Jose Earthquakes",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6544,
+    "fair_odds": 1.53,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "USA|2026-12-06|FC Dallas|St. Louis City",
+    "league": "USA",
+    "kickoff": "2026-12-06T20:30:00+00:00",
+    "home": "FC Dallas",
+    "away": "St. Louis City",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6474,
+    "fair_odds": 1.54,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "USA|2026-12-06|Charlotte|FC Cincinnati",
+    "league": "USA",
+    "kickoff": "2026-12-06T17:00:00+00:00",
+    "home": "Charlotte",
+    "away": "FC Cincinnati",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6446,
+    "fair_odds": 1.55,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "NOR|2026-12-06|Tromso|Start",
+    "league": "NOR",
+    "kickoff": "2026-12-06T16:00:00+00:00",
+    "home": "Tromso",
+    "away": "Start",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6337,
+    "fair_odds": 1.58,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "DNK|2026-12-06|Nordsjaelland|Lyngby",
+    "league": "DNK",
+    "kickoff": "2026-12-06T13:00:00+00:00",
+    "home": "Nordsjaelland",
+    "away": "Lyngby",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6301,
+    "fair_odds": 1.59,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "NOR|2026-12-06|Sarpsborg 08|Brann",
+    "league": "NOR",
+    "kickoff": "2026-12-06T13:30:00+00:00",
+    "home": "Sarpsborg 08",
+    "away": "Brann",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.6146,
+    "fair_odds": 1.63,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "DNK|2026-12-06|Horsens|FC Copenhagen",
+    "league": "DNK",
+    "kickoff": "2026-12-06T17:00:00+00:00",
+    "home": "Horsens",
+    "away": "FC Copenhagen",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.6033,
+    "fair_odds": 1.66,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "MEX|2026-12-06|Cruz Azul|Toluca",
+    "league": "MEX",
+    "kickoff": "2026-12-06T03:00:00+00:00",
+    "home": "Cruz Azul",
+    "away": "Toluca",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5958,
+    "fair_odds": 1.68,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SWZ|2026-12-06|St. Gallen|Grasshoppers",
+    "league": "SWZ",
+    "kickoff": "2026-12-06T15:30:00+00:00",
+    "home": "St. Gallen",
+    "away": "Grasshoppers",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5861,
+    "fair_odds": 1.71,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "POL|2026-12-06|Radomiak Radom|Rakow",
+    "league": "POL",
+    "kickoff": "2026-12-06T11:15:00+00:00",
+    "home": "Radomiak Radom",
+    "away": "Rakow",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5848,
+    "fair_odds": 1.71,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SWZ|2026-12-06|Basel|Servette",
+    "league": "SWZ",
+    "kickoff": "2026-12-06T13:00:00+00:00",
+    "home": "Basel",
+    "away": "Servette",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5843,
+    "fair_odds": 1.71,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "AUT|2026-12-06|Wolfsberger AC|A. Lustenau",
+    "league": "AUT",
+    "kickoff": "2026-12-06T13:30:00+00:00",
+    "home": "Wolfsberger AC",
+    "away": "A. Lustenau",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5834,
+    "fair_odds": 1.71,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "USA|2026-12-06|New England Revolution|Columbus Crew",
+    "league": "USA",
+    "kickoff": "2026-12-06T00:30:00+00:00",
+    "home": "New England Revolution",
+    "away": "Columbus Crew",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5704,
+    "fair_odds": 1.75,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "NOR|2026-12-06|HamKam|Sandefjord",
+    "league": "NOR",
+    "kickoff": "2026-12-06T18:15:00+00:00",
+    "home": "HamKam",
+    "away": "Sandefjord",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5623,
+    "fair_odds": 1.78,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "btts": [
+   {
+    "market": "btts",
+    "match_id": "USA|2026-12-06|Charlotte|FC Cincinnati",
+    "league": "USA",
+    "kickoff": "2026-12-06T17:00:00+00:00",
+    "home": "Charlotte",
+    "away": "FC Cincinnati",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6515,
+    "fair_odds": 1.53,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "USA|2026-12-06|FC Dallas|St. Louis City",
+    "league": "USA",
+    "kickoff": "2026-12-06T20:30:00+00:00",
+    "home": "FC Dallas",
+    "away": "St. Louis City",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6429,
+    "fair_odds": 1.56,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "NOR|2026-12-06|Sarpsborg 08|Brann",
+    "league": "NOR",
+    "kickoff": "2026-12-06T13:30:00+00:00",
+    "home": "Sarpsborg 08",
+    "away": "Brann",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6293,
+    "fair_odds": 1.59,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "AUT|2026-12-06|Wolfsberger AC|A. Lustenau",
+    "league": "AUT",
+    "kickoff": "2026-12-06T13:30:00+00:00",
+    "home": "Wolfsberger AC",
+    "away": "A. Lustenau",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6126,
+    "fair_odds": 1.63,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SWZ|2026-12-06|Basel|Servette",
+    "league": "SWZ",
+    "kickoff": "2026-12-06T13:00:00+00:00",
+    "home": "Basel",
+    "away": "Servette",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6122,
+    "fair_odds": 1.63,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "POL|2026-12-06|Radomiak Radom|Rakow",
+    "league": "POL",
+    "kickoff": "2026-12-06T11:15:00+00:00",
+    "home": "Radomiak Radom",
+    "away": "Rakow",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6117,
+    "fair_odds": 1.63,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "USA|2026-12-06|New England Revolution|Columbus Crew",
+    "league": "USA",
+    "kickoff": "2026-12-06T00:30:00+00:00",
+    "home": "New England Revolution",
+    "away": "Columbus Crew",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5999,
+    "fair_odds": 1.67,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "NOR|2026-12-06|HamKam|Sandefjord",
+    "league": "NOR",
+    "kickoff": "2026-12-06T18:15:00+00:00",
+    "home": "HamKam",
+    "away": "Sandefjord",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5915,
+    "fair_odds": 1.69,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "NOR|2026-12-06|Tromso|Start",
+    "league": "NOR",
+    "kickoff": "2026-12-06T16:00:00+00:00",
+    "home": "Tromso",
+    "away": "Start",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5815,
+    "fair_odds": 1.72,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "NOR|2026-12-06|Kristiansund|Lillestrom",
+    "league": "NOR",
+    "kickoff": "2026-12-06T16:00:00+00:00",
+    "home": "Kristiansund",
+    "away": "Lillestrom",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5813,
+    "fair_odds": 1.72,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "DNK|2026-12-06|Horsens|FC Copenhagen",
+    "league": "DNK",
+    "kickoff": "2026-12-06T17:00:00+00:00",
+    "home": "Horsens",
+    "away": "FC Copenhagen",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5703,
+    "fair_odds": 1.75,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "POL|2026-12-06|Piast Gliwice|Jagiellonia",
+    "league": "POL",
+    "kickoff": "2026-12-06T16:30:00+00:00",
+    "home": "Piast Gliwice",
+    "away": "Jagiellonia",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5682,
+    "fair_odds": 1.76,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "AUT|2026-12-06|Ried|Tirol",
+    "league": "AUT",
+    "kickoff": "2026-12-06T13:30:00+00:00",
+    "home": "Ried",
+    "away": "Tirol",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5677,
+    "fair_odds": 1.76,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "AUT|2026-12-06|Sturm Graz|Austria Vienna",
+    "league": "AUT",
+    "kickoff": "2026-12-06T16:00:00+00:00",
+    "home": "Sturm Graz",
+    "away": "Austria Vienna",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5677,
+    "fair_odds": 1.76,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "USA|2026-12-06|Vancouver Whitecaps|San Jose Earthquakes",
+    "league": "USA",
+    "kickoff": "2026-12-06T23:30:00+00:00",
+    "home": "Vancouver Whitecaps",
+    "away": "San Jose Earthquakes",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5644,
+    "fair_odds": 1.77,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "double_chance": [
+   {
+    "market": "double_chance",
+    "match_id": "DNK|2026-12-06|Midtjylland|Silkeborg",
+    "league": "DNK",
+    "kickoff": "2026-12-06T13:00:00+00:00",
+    "home": "Midtjylland",
+    "away": "Silkeborg",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.9097,
+    "fair_odds": 1.1,
+    "market_odds": 1.03,
+    "edge": -0.0595,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SWZ|2026-12-06|St. Gallen|Grasshoppers",
+    "league": "SWZ",
+    "kickoff": "2026-12-06T15:30:00+00:00",
+    "home": "St. Gallen",
+    "away": "Grasshoppers",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.8841,
+    "fair_odds": 1.13,
+    "market_odds": 1.06,
+    "edge": -0.0654,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "ARG|2026-12-06|River Plate|Independiente",
+    "league": "ARG",
+    "kickoff": "2026-12-06T22:00:00+00:00",
+    "home": "River Plate",
+    "away": "Independiente",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.8801,
+    "fair_odds": 1.14,
+    "market_odds": 1.07,
+    "edge": -0.0556,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "USA|2026-12-06|Vancouver Whitecaps|San Jose Earthquakes",
+    "league": "USA",
+    "kickoff": "2026-12-06T23:30:00+00:00",
+    "home": "Vancouver Whitecaps",
+    "away": "San Jose Earthquakes",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8679,
+    "fair_odds": 1.15,
+    "market_odds": 1.07,
+    "edge": -0.0699,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "DNK|2026-12-06|Nordsjaelland|Lyngby",
+    "league": "DNK",
+    "kickoff": "2026-12-06T13:00:00+00:00",
+    "home": "Nordsjaelland",
+    "away": "Lyngby",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8672,
+    "fair_odds": 1.15,
+    "market_odds": 1.08,
+    "edge": -0.0605,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "JPN|2026-12-06|Kashiwa Reysol|Avispa Fukuoka",
+    "league": "JPN",
+    "kickoff": "2026-12-06T07:00:00+00:00",
+    "home": "Kashiwa Reysol",
+    "away": "Avispa Fukuoka",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8543,
+    "fair_odds": 1.17,
+    "market_odds": 1.08,
+    "edge": -0.0731,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "MEX|2026-12-06|Cruz Azul|Toluca",
+    "league": "MEX",
+    "kickoff": "2026-12-06T03:00:00+00:00",
+    "home": "Cruz Azul",
+    "away": "Toluca",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8468,
+    "fair_odds": 1.18,
+    "market_odds": 1.09,
+    "edge": -0.0798,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "DNK|2026-12-06|Horsens|FC Copenhagen",
+    "league": "DNK",
+    "kickoff": "2026-12-06T17:00:00+00:00",
+    "home": "Horsens",
+    "away": "FC Copenhagen",
+    "selection": "X2",
+    "tier": "strong",
+    "probability": 0.8348,
+    "fair_odds": 1.2,
+    "market_odds": 1.1,
+    "edge": -0.0812,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "ROU|2026-12-06|Petrolul|Univ. Craiova",
+    "league": "ROU",
+    "kickoff": "2026-12-06T18:00:00+00:00",
+    "home": "Petrolul",
+    "away": "Univ. Craiova",
+    "selection": "X2",
+    "tier": "strong",
+    "probability": 0.8325,
+    "fair_odds": 1.2,
+    "market_odds": 1.11,
+    "edge": -0.0795,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "NOR|2026-12-06|Tromso|Start",
+    "league": "NOR",
+    "kickoff": "2026-12-06T16:00:00+00:00",
+    "home": "Tromso",
+    "away": "Start",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8282,
+    "fair_odds": 1.21,
+    "market_odds": 1.12,
+    "edge": -0.0754,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "DNK|2026-12-06|Brondby|Odense",
+    "league": "DNK",
+    "kickoff": "2026-12-06T15:00:00+00:00",
+    "home": "Brondby",
+    "away": "Odense",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.788,
+    "fair_odds": 1.27,
+    "market_odds": 1.18,
+    "edge": -0.0677,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "ROU|2026-12-06|UTA Arad|FC Voluntari",
+    "league": "ROU",
+    "kickoff": "2026-12-06T12:30:00+00:00",
+    "home": "UTA Arad",
+    "away": "FC Voluntari",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7832,
+    "fair_odds": 1.28,
+    "market_odds": 1.17,
+    "edge": -0.0868,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "JPN|2026-12-06|Machida|Okayama",
+    "league": "JPN",
+    "kickoff": "2026-12-06T07:00:00+00:00",
+    "home": "Machida",
+    "away": "Okayama",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7792,
+    "fair_odds": 1.28,
+    "market_odds": 1.19,
+    "edge": -0.0701,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "AUT|2026-12-06|Sturm Graz|Austria Vienna",
+    "league": "AUT",
+    "kickoff": "2026-12-06T16:00:00+00:00",
+    "home": "Sturm Graz",
+    "away": "Austria Vienna",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7787,
+    "fair_odds": 1.28,
+    "market_odds": 1.2,
+    "edge": -0.0691,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "USA|2026-12-06|FC Dallas|St. Louis City",
+    "league": "USA",
+    "kickoff": "2026-12-06T20:30:00+00:00",
+    "home": "FC Dallas",
+    "away": "St. Louis City",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7776,
+    "fair_odds": 1.29,
+    "market_odds": 1.24,
+    "edge": -0.0354,
+    "published_at": "2026-12-04T10:48:12+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ]
  },
  "notified": []
 }
