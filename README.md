@@ -1,84 +1,10 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-04 23:55 UTC · kick-off times in UTC_
+_Generated 2026-12-05 03:04 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
 _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below the usual confidence bar_
-
-## Thursday 03 December 2026
-
-15 matches analysed across 4 leagues.
-
-**Results:** ✅ 30 won · ❌ 11 lost
-
-### 🔒 Bankers: the day's safest tips
-
-| Kick-off | Match | Market | Tip | Probability | Fair odds | Result |
-|---|---|---|---|---|---|---|
-| 00:30 | Flamengo RJ vs Chapecoense-SC | Double Chance | 1X | 98% | 1.02 | ✅ 0-0 |
-
-### 🔥 BTTS & Over 2.5
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 02:00 | Mexico · Liga MX | Toluca vs Cruz Azul | BTTS & Over 2.5 | 50% ★ | 1.98 | - | ✅ 2-1 |
-| 01:30 | USA · MLS | St. Louis City vs Los Angeles FC | BTTS & Over 2.5 | 50% ★ | 1.99 | - | ❌ 1-0 |
-| 00:00 | USA · MLS | New England Revolution vs Philadelphia Union | BTTS & Over 2.5 | 50% ☆ | 2.01 | - | ✅ 2-1 |
-| 03:00 | USA · MLS | San Jose Earthquakes vs Houston Dynamo | BTTS & Over 2.5 | 46% ☆ | 2.17 | - | ✅ 3-1 |
-| 20:00 | England · Premier League | Tottenham vs Fulham | BTTS & Over 2.5 | 43% ☆ | 2.34 | - | ❌ 1-1 |
-| 00:30 | Brazil · Serie A | Cruzeiro vs Internacional | BTTS & Over 2.5 | 42% ☆ | 2.37 | - | ✅ 3-2 |
-| 00:30 | Brazil · Serie A | Palmeiras vs Coritiba | BTTS & Over 2.5 | 42% ☆ | 2.37 | - | ❌ 1-1 |
-| 00:30 | Brazil · Serie A | Santos vs Botafogo RJ | BTTS & Over 2.5 | 41% ☆ | 2.47 | - | ❌ 4-0 |
-
-### ⚽ Over 2.5 Goals
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 00:30 | Brazil · Serie A | Flamengo RJ vs Chapecoense-SC | Over 2.5 | 69% ★★ | 1.44 | - | ❌ 0-0 |
-| 02:00 | Mexico · Liga MX | Toluca vs Cruz Azul | Over 2.5 | 60% ☆ | 1.68 | - | ✅ 2-1 |
-| 01:30 | USA · MLS | St. Louis City vs Los Angeles FC | Over 2.5 | 59% ☆ | 1.70 | - | ❌ 1-0 |
-| 00:00 | USA · MLS | New England Revolution vs Philadelphia Union | Over 2.5 | 58% ☆ | 1.71 | - | ✅ 2-1 |
-| 03:00 | USA · MLS | San Jose Earthquakes vs Houston Dynamo | Over 2.5 | 55% ☆ | 1.81 | - | ✅ 3-1 |
-| 20:00 | England · Premier League | Tottenham vs Fulham | Over 2.5 | 54% ☆ | 1.87 | 1.73 | ❌ 1-1 |
-| 00:30 | Brazil · Serie A | Vasco vs Vitoria | Over 2.5 | 51% ☆ | 1.96 | - | ✅ 3-0 |
-| 00:30 | Brazil · Serie A | Palmeiras vs Coritiba | Over 2.5 | 51% ☆ | 1.97 | - | ❌ 1-1 |
-| 00:30 | Brazil · Serie A | Santos vs Botafogo RJ | Over 2.5 | 50% ☆ | 1.98 | - | ✅ 4-0 |
-| 00:30 | Brazil · Serie A | Cruzeiro vs Internacional | Over 2.5 | 50% ☆ | 1.98 | - | ✅ 3-2 |
-
-### 🎯 Both Teams To Score
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 02:00 | Mexico · Liga MX | Toluca vs Cruz Azul | BTTS Yes | 62% ★ | 1.62 | - | ✅ 2-1 |
-| 01:30 | USA · MLS | St. Louis City vs Los Angeles FC | BTTS Yes | 62% ★ | 1.62 | - | ❌ 1-0 |
-| 00:00 | USA · MLS | New England Revolution vs Philadelphia Union | BTTS Yes | 61% ★ | 1.64 | - | ✅ 2-1 |
-| 03:00 | USA · MLS | San Jose Earthquakes vs Houston Dynamo | BTTS Yes | 58% ☆ | 1.73 | - | ✅ 3-1 |
-| 00:30 | Brazil · Serie A | Cruzeiro vs Internacional | BTTS Yes | 55% ☆ | 1.82 | - | ✅ 3-2 |
-| 00:30 | Brazil · Serie A | Palmeiras vs Coritiba | BTTS Yes | 55% ☆ | 1.83 | - | ✅ 1-1 |
-| 20:00 | England · Premier League | Tottenham vs Fulham | BTTS Yes | 55% ☆ | 1.83 | - | ✅ 1-1 |
-| 00:30 | Brazil · Serie A | Santos vs Botafogo RJ | BTTS Yes | 53% ☆ | 1.90 | - | ❌ 4-0 |
-
-### 🛡️ Double Chance
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 00:30 | Brazil · Serie A | Flamengo RJ vs Chapecoense-SC | 1X | 98% 🔒 | 1.02 | 0.98 | ✅ 0-0 |
-| 00:30 | Brazil · Serie A | Vasco vs Vitoria | 1X | 86% ★★ | 1.16 | 1.09 | ✅ 3-0 |
-| 00:30 | Brazil · Serie A | Athletico-PR vs Sao Paulo | 1X | 85% ★ | 1.18 | 1.11 | ✅ 1-1 |
-| 00:30 | Brazil · Serie A | Remo vs Corinthians | X2 | 83% ★ | 1.21 | 1.12 | ✅ 0-3 |
-| 20:00 | England · Premier League | Tottenham vs Fulham | 1X | 79% ☆ | 1.27 | 1.18 | ✅ 1-1 |
-| 00:30 | Brazil · Serie A | Bragantino vs Fluminense | 1X | 78% ☆ | 1.28 | 1.19 | ✅ 2-1 |
-| 00:30 | Brazil · Serie A | Gremio vs Mirassol | 1X | 78% ☆ | 1.29 | 1.21 | ✅ 1-0 |
-| 00:30 | Brazil · Serie A | Santos vs Botafogo RJ | 1X | 77% ☆ | 1.30 | 1.22 | ✅ 4-0 |
-| 02:00 | Mexico · Liga MX | Toluca vs Cruz Azul | 12 | 76% ☆ | 1.32 | 1.23 | ✅ 2-1 |
-| 01:30 | USA · MLS | St. Louis City vs Los Angeles FC | 12 | 75% ☆ | 1.33 | 1.26 | ✅ 1-0 |
-| 00:00 | USA · MLS | New England Revolution vs Philadelphia Union | 12 | 75% ☆ | 1.33 | 1.25 | ✅ 2-1 |
-| 03:00 | USA · MLS | San Jose Earthquakes vs Houston Dynamo | 12 | 75% ☆ | 1.33 | 1.25 | ✅ 3-1 |
-| 00:30 | Brazil · Serie A | Bahia vs Atletico-MG | 1X | 75% ☆ | 1.34 | 1.27 | ✅ 2-1 |
-| 00:30 | Brazil · Serie A | Palmeiras vs Coritiba | 12 | 74% ☆ | 1.36 | 1.42 | ❌ 1-1 |
-| 00:30 | Brazil · Serie A | Cruzeiro vs Internacional | 12 | 73% ☆ | 1.36 | 1.26 | ✅ 3-2 |
-
 
 ## Friday 04 December 2026
 
@@ -436,15 +362,81 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 16:00 | Austria · Bundesliga | Sturm Graz vs Austria Vienna | 1X | 78% ☆ | 1.28 | 1.20 |  |
 | 20:30 | USA · MLS | FC Dallas vs St. Louis City | 12 | 78% ☆ | 1.29 | 1.24 |  |
 
+
+## Monday 07 December 2026
+
+16 matches analysed across 13 leagues.
+
+### 🔥 BTTS & Over 2.5
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 17:30 | Spain · Segunda División | Cordoba vs Las Palmas | BTTS & Over 2.5 | 52% ★ | 1.91 | - |  |
+| 19:45 | France · Ligue 2 | Rodez vs Reims | BTTS & Over 2.5 | 50% ★ | 1.99 | - |  |
+| 20:00 | Scotland · Premiership | Hibernian vs Rangers | BTTS & Over 2.5 | 48% ☆ | 2.08 | - |  |
+| 18:00 | Denmark · Superliga | Viborg vs Sonderjyske | BTTS & Over 2.5 | 46% ☆ | 2.19 | - |  |
+| 17:30 | Italy · Serie A | Venezia vs Sassuolo | BTTS & Over 2.5 | 45% ☆ | 2.21 | - |  |
+| 17:00 | Turkey · Süper Lig | Kasimpasa vs Goztep | BTTS & Over 2.5 | 45% ☆ | 2.21 | - |  |
+| 02:07 | Mexico · Liga MX | Guadalajara Chivas vs Monterrey | BTTS & Over 2.5 | 43% ☆ | 2.31 | - |  |
+| 19:45 | Italy · Serie A | Fiorentina vs Cagliari | BTTS & Over 2.5 | 43% ☆ | 2.32 | - |  |
+
+### ⚽ Over 2.5 Goals
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 17:30 | Spain · Segunda División | Cordoba vs Las Palmas | Over 2.5 | 63% ★ | 1.58 | 1.46 |  |
+| 18:00 | Denmark · Superliga | Viborg vs Sonderjyske | Over 2.5 | 61% ☆ | 1.64 | - |  |
+| 20:00 | Scotland · Premiership | Hibernian vs Rangers | Over 2.5 | 60% ☆ | 1.67 | 1.57 |  |
+| 19:45 | France · Ligue 2 | Rodez vs Reims | Over 2.5 | 59% ☆ | 1.69 | 1.57 |  |
+| 19:45 | Italy · Serie A | Fiorentina vs Cagliari | Over 2.5 | 55% ☆ | 1.83 | 1.68 |  |
+| 17:30 | Italy · Serie A | Venezia vs Sassuolo | Over 2.5 | 54% ☆ | 1.86 | 1.73 |  |
+| 20:00 | Spain · La Liga | Sevilla vs Malaga | Over 2.5 | 54% ☆ | 1.87 | 1.75 |  |
+| 17:00 | Turkey · Süper Lig | Kasimpasa vs Goztep | Over 2.5 | 53% ☆ | 1.87 | 1.74 |  |
+| 02:07 | Mexico · Liga MX | Guadalajara Chivas vs Monterrey | Over 2.5 | 52% ☆ | 1.92 | - |  |
+
+### 🎯 Both Teams To Score
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 17:30 | Spain · Segunda División | Cordoba vs Las Palmas | BTTS Yes | 62% ★ | 1.61 | - |  |
+| 19:45 | France · Ligue 2 | Rodez vs Reims | BTTS Yes | 61% ★ | 1.64 | - |  |
+| 20:00 | Scotland · Premiership | Hibernian vs Rangers | BTTS Yes | 58% ☆ | 1.72 | - |  |
+| 17:00 | Turkey · Süper Lig | Kasimpasa vs Goztep | BTTS Yes | 58% ☆ | 1.73 | - |  |
+| 17:30 | Italy · Serie A | Venezia vs Sassuolo | BTTS Yes | 57% ☆ | 1.76 | - |  |
+| 02:07 | Mexico · Liga MX | Guadalajara Chivas vs Monterrey | BTTS Yes | 56% ☆ | 1.79 | - |  |
+| 18:00 | Denmark · Superliga | Viborg vs Sonderjyske | BTTS Yes | 56% ☆ | 1.80 | - |  |
+| 19:45 | Italy · Serie A | Fiorentina vs Cagliari | BTTS Yes | 54% ☆ | 1.86 | - |  |
+| 18:00 | Poland · Ekstraklasa | Wisla Plock vs Slask Wroclaw | BTTS Yes | 52% ☆ | 1.93 | - |  |
+
+### 🛡️ Double Chance
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 20:00 | Spain · La Liga | Sevilla vs Malaga | 1X | 87% ★★ | 1.15 | 1.08 |  |
+| 18:00 | Denmark · Superliga | Viborg vs Sonderjyske | 1X | 86% ★★ | 1.17 | 1.09 |  |
+| 18:00 | Romania · Superliga | Dinamo Bucuresti vs Otelul | 1X | 85% ★★ | 1.17 | 1.08 |  |
+| 19:45 | Italy · Serie A | Fiorentina vs Cagliari | 1X | 80% ☆ | 1.25 | 1.16 |  |
+| 15:15 | Spain · Segunda División | Burgos vs Cadiz | 1X | 79% ☆ | 1.27 | 1.17 |  |
+| 20:00 | Scotland · Premiership | Hibernian vs Rangers | X2 | 79% ☆ | 1.27 | 1.16 |  |
+| 17:30 | Spain · Segunda División | Cordoba vs Las Palmas | 12 | 78% ☆ | 1.28 | 1.19 |  |
+| 19:45 | France · Ligue 2 | Rodez vs Reims | 12 | 77% ☆ | 1.30 | 1.24 |  |
+| 18:00 | Poland · Ekstraklasa | Wisla Plock vs Slask Wroclaw | 1X | 76% ☆ | 1.31 | 1.22 |  |
+| 20:15 | Portugal · Primeira Liga | Alverca vs Moreirense | 12 | 75% ☆ | 1.33 | 1.28 |  |
+| 17:30 | Italy · Serie A | Venezia vs Sassuolo | 12 | 75% ☆ | 1.33 | 1.29 |  |
+| 02:07 | Mexico · Liga MX | Guadalajara Chivas vs Monterrey | 12 | 74% ☆ | 1.36 | 1.27 |  |
+| 17:00 | Turkey · Süper Lig | Kasimpasa vs Goztep | 12 | 73% ☆ | 1.36 | 1.27 |  |
+| 17:00 | Greece · Super League | Panetolikos vs Atromitos | X2 | 73% ☆ | 1.37 | 1.26 |  |
+| 15:00 | Romania · Superliga | Sepsi Sf. Gheorghe vs Corvinul | 12 | 72% ☆ | 1.39 | 1.26 |  |
+
 ## 📊 Track record
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
-| 🔒 Bankers | 26/28 (93%), ROI -0% | 92/100 (92%), ROI -3% | 201/223 (90%), ROI -5% |
-| BTTS & Over 2.5 | 40/71 (56%) | 144/256 (56%) | 364/658 (55%) |
-| Over 2.5 Goals | 51/76 (67%), ROI -2% | 184/264 (70%), ROI +1% | 451/667 (68%), ROI -3% |
-| Both Teams To Score | 47/74 (64%) | 171/272 (63%) | 429/687 (62%) |
-| Double Chance | 73/86 (85%), ROI -4% | 251/300 (84%), ROI -6% | 644/762 (85%), ROI -5% |
+| 🔒 Bankers | 14/15 (93%), ROI +1% | 90/98 (92%), ROI -3% | 201/223 (90%), ROI -5% |
+| BTTS & Over 2.5 | 30/52 (58%) | 144/256 (56%) | 364/658 (55%) |
+| Over 2.5 Goals | 36/56 (64%), ROI -2% | 183/263 (70%), ROI +1% | 451/667 (68%), ROI -3% |
+| Both Teams To Score | 37/54 (69%) | 171/271 (63%) | 429/687 (62%) |
+| Double Chance | 57/66 (86%), ROI -1% | 247/296 (83%), ROI -6% | 644/762 (85%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
