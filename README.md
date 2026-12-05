@@ -1,6 +1,6 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-05 14:26 UTC · kick-off times in UTC_
+_Generated 2026-12-05 23:15 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
@@ -57,24 +57,26 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 106 matches analysed across 27 leagues.
 
+**Results:** ✅ 33 won · ❌ 16 lost · 72 pending
+
 ### 🔒 Bankers: the day's safest tips
 
 | Kick-off | Match | Market | Tip | Probability | Fair odds | Result |
 |---|---|---|---|---|---|---|
-| 20:00 | Barcelona vs Celta | Double Chance | 1X | 94% | 1.06 |  |
-| 15:30 | Nacional vs Benfica | Double Chance | X2 | 94% | 1.06 |  |
+| 20:00 | Barcelona vs Celta | Double Chance | 1X | 94% | 1.06 | ✅ 4-1 |
+| 15:30 | Nacional vs Benfica | Double Chance | X2 | 94% | 1.06 | ✅ 0-4 |
 | 15:00 | Ross County vs East Fife | Double Chance | 1X | 94% | 1.07 |  |
 | 15:00 | Celtic vs St Johnstone | Double Chance | 1X | 93% | 1.08 |  |
-| 15:30 | Willem II vs Feyenoord | Double Chance | X2 | 93% | 1.08 |  |
-| 12:30 | Middlesbrough vs Derby | Double Chance | 1X | 91% | 1.10 |  |
-| 19:45 | Monaco vs Angers | Double Chance | 1X | 91% | 1.10 |  |
+| 15:30 | Willem II vs Feyenoord | Double Chance | X2 | 93% | 1.08 | ❌ 1-0 |
+| 12:30 | Middlesbrough vs Derby | Double Chance | 1X | 91% | 1.10 | ✅ 1-1 |
+| 19:45 | Monaco vs Angers | Double Chance | 1X | 91% | 1.10 | ✅ 2-1 |
 | 15:00 | Aalesund vs Bodo/Glimt | Double Chance | X2 | 90% | 1.11 |  |
-| 19:45 | Lens vs Le Havre | Double Chance | 1X | 89% | 1.12 |  |
-| 14:30 | Leverkusen vs M'gladbach | Double Chance | 1X | 89% | 1.12 |  |
-| 19:45 | Napoli vs Lecce | Double Chance | 1X | 89% | 1.13 |  |
+| 19:45 | Lens vs Le Havre | Double Chance | 1X | 89% | 1.12 | ❌ 0-1 |
+| 14:30 | Leverkusen vs M'gladbach | Double Chance | 1X | 89% | 1.12 | ✅ 3-1 |
+| 19:45 | Napoli vs Lecce | Double Chance | 1X | 89% | 1.13 | ❌ 0-1 |
 | 14:00 | Modena vs Arezzo | Double Chance | 1X | 89% | 1.13 |  |
-| 20:00 | Barcelona vs Celta | Over 2.5 Goals | Over 2.5 | 78% | 1.28 |  |
-| 17:00 | Frosinone vs Inter | Over 2.5 Goals | Over 2.5 | 77% | 1.30 |  |
+| 20:00 | Barcelona vs Celta | Over 2.5 Goals | Over 2.5 | 78% | 1.28 | ✅ 4-1 |
+| 17:00 | Frosinone vs Inter | Over 2.5 Goals | Over 2.5 | 77% | 1.30 | ✅ 4-4 |
 | 15:00 | Aalesund vs Bodo/Glimt | Over 2.5 Goals | Over 2.5 | 76% | 1.32 |  |
 | 17:00 | Vaduz vs Young Boys | Over 2.5 Goals | Over 2.5 | 76% | 1.32 |  |
 | 17:00 | Thun vs Luzern | Over 2.5 Goals | Over 2.5 | 76% | 1.32 |  |
@@ -85,24 +87,24 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 |---|---|---|---|---|---|---|---|
 | 17:00 | Switzerland · Super League | Thun vs Luzern | BTTS & Over 2.5 | 67% ★★★ | 1.50 | - |  |
 | 17:00 | Switzerland · Super League | Vaduz vs Young Boys | BTTS & Over 2.5 | 64% ★★★ | 1.56 | - |  |
-| 17:00 | Italy · Serie A | Frosinone vs Inter | BTTS & Over 2.5 | 64% ★★★ | 1.57 | - |  |
-| 19:00 | Netherlands · Eredivisie | AZ Alkmaar vs PSV Eindhoven | BTTS & Over 2.5 | 62% ★★★ | 1.62 | - |  |
-| 14:30 | Germany · Bundesliga | RB Leipzig vs Mainz | BTTS & Over 2.5 | 60% ★★ | 1.68 | - |  |
-| 17:45 | Netherlands · Eredivisie | Sparta Rotterdam vs Nijmegen | BTTS & Over 2.5 | 59% ★★ | 1.70 | - |  |
-| 17:30 | Germany · Bundesliga | Ein Frankfurt vs Werder Bremen | BTTS & Over 2.5 | 58% ★★ | 1.72 | - |  |
-| 17:30 | Spain · La Liga | Villarreal vs Sociedad | BTTS & Over 2.5 | 58% ★★ | 1.74 | - |  |
-| 14:30 | Germany · Bundesliga | Augsburg vs FC Koln | BTTS & Over 2.5 | 57% ★★ | 1.75 | - |  |
+| 17:00 | Italy · Serie A | Frosinone vs Inter | BTTS & Over 2.5 | 64% ★★★ | 1.57 | - | ✅ 4-4 |
+| 19:00 | Netherlands · Eredivisie | AZ Alkmaar vs PSV Eindhoven | BTTS & Over 2.5 | 62% ★★★ | 1.62 | - | ✅ 1-2 |
+| 14:30 | Germany · Bundesliga | RB Leipzig vs Mainz | BTTS & Over 2.5 | 60% ★★ | 1.68 | - | ✅ 1-3 |
+| 17:45 | Netherlands · Eredivisie | Sparta Rotterdam vs Nijmegen | BTTS & Over 2.5 | 59% ★★ | 1.70 | - | ❌ 0-3 |
+| 17:30 | Germany · Bundesliga | Ein Frankfurt vs Werder Bremen | BTTS & Over 2.5 | 58% ★★ | 1.72 | - | ✅ 2-1 |
+| 17:30 | Spain · La Liga | Villarreal vs Sociedad | BTTS & Over 2.5 | 58% ★★ | 1.74 | - | ✅ 3-1 |
+| 14:30 | Germany · Bundesliga | Augsburg vs FC Koln | BTTS & Over 2.5 | 57% ★★ | 1.75 | - | ❌ 2-0 |
 | 16:00 | Turkey · Süper Lig | Buyuksehyr vs Fenerbahce | BTTS & Over 2.5 | 56% ★★ | 1.80 | - |  |
 | 15:00 | England · National League | Worthing vs Boston Utd | BTTS & Over 2.5 | 55% ★★ | 1.81 | - |  |
 | 15:00 | Norway · Eliteserien | Aalesund vs Bodo/Glimt | BTTS & Over 2.5 | 55% ★★ | 1.82 | - |  |
-| 14:30 | Germany · Bundesliga | Leverkusen vs M'gladbach | BTTS & Over 2.5 | 55% ★ | 1.83 | - |  |
+| 14:30 | Germany · Bundesliga | Leverkusen vs M'gladbach | BTTS & Over 2.5 | 55% ★ | 1.83 | - | ✅ 3-1 |
 | 15:00 | England · National League | Aldershot vs Forest Green | BTTS & Over 2.5 | 55% ★ | 1.83 | - |  |
-| 12:30 | England · Premier League | Chelsea vs Liverpool | BTTS & Over 2.5 | 55% ★ | 1.83 | - |  |
+| 12:30 | England · Premier League | Chelsea vs Liverpool | BTTS & Over 2.5 | 55% ★ | 1.83 | - | ❌ 3-0 |
 | 17:00 | Norway · Eliteserien | Valerenga vs Rosenborg | BTTS & Over 2.5 | 54% ★ | 1.84 | - |  |
-| 13:00 | Spain · La Liga | Santander vs La Coruna | BTTS & Over 2.5 | 54% ★ | 1.84 | - |  |
+| 13:00 | Spain · La Liga | Santander vs La Coruna | BTTS & Over 2.5 | 54% ★ | 1.84 | - | ✅ 1-2 |
 | 15:00 | England · National League | Southend vs Harrogate | BTTS & Over 2.5 | 54% ★ | 1.86 | - |  |
-| 14:30 | Germany · Bundesliga | Freiburg vs Hoffenheim | BTTS & Over 2.5 | 53% ★ | 1.88 | - |  |
-| 20:00 | England · Premier League | Brentford vs Man City | BTTS & Over 2.5 | 53% ★ | 1.88 | - |  |
+| 14:30 | Germany · Bundesliga | Freiburg vs Hoffenheim | BTTS & Over 2.5 | 53% ★ | 1.88 | - | ❌ 1-1 |
+| 20:00 | England · Premier League | Brentford vs Man City | BTTS & Over 2.5 | 53% ★ | 1.88 | - | ❌ 1-1 |
 | 16:30 | Poland · Ekstraklasa | Motor Lublin vs Lech Poznan | BTTS & Over 2.5 | 53% ★ | 1.90 | - |  |
 | 19:30 | Switzerland · Super League | Zurich vs Lugano | BTTS & Over 2.5 | 50% ★ | 1.98 | - |  |
 | 18:30 | Austria · Bundesliga | SK Rapid vs LASK | BTTS & Over 2.5 | 50% ☆ | 2.00 | - |  |
@@ -117,25 +119,25 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 20:00 | Spain · La Liga | Barcelona vs Celta | Over 2.5 | 78% 🔒 | 1.28 | 1.22 |  |
-| 17:00 | Italy · Serie A | Frosinone vs Inter | Over 2.5 | 77% 🔒 | 1.30 | 1.24 |  |
+| 20:00 | Spain · La Liga | Barcelona vs Celta | Over 2.5 | 78% 🔒 | 1.28 | 1.22 | ✅ 4-1 |
+| 17:00 | Italy · Serie A | Frosinone vs Inter | Over 2.5 | 77% 🔒 | 1.30 | 1.24 | ✅ 4-4 |
 | 15:00 | Norway · Eliteserien | Aalesund vs Bodo/Glimt | Over 2.5 | 76% 🔒 | 1.32 | - |  |
 | 17:00 | Switzerland · Super League | Vaduz vs Young Boys | Over 2.5 | 76% 🔒 | 1.32 | - |  |
 | 17:00 | Switzerland · Super League | Thun vs Luzern | Over 2.5 | 76% 🔒 | 1.32 | - |  |
 | 15:00 | Scotland · Premiership | Celtic vs St Johnstone | Over 2.5 | 74% ★★★ | 1.35 | 1.28 |  |
-| 14:30 | Germany · Bundesliga | Leverkusen vs M'gladbach | Over 2.5 | 74% ★★★ | 1.35 | 1.29 |  |
-| 14:30 | Germany · Bundesliga | RB Leipzig vs Mainz | Over 2.5 | 73% ★★★ | 1.37 | 1.30 |  |
-| 15:30 | Netherlands · Eredivisie | Willem II vs Feyenoord | Over 2.5 | 73% ★★★ | 1.37 | 1.30 |  |
-| 19:00 | Netherlands · Eredivisie | AZ Alkmaar vs PSV Eindhoven | Over 2.5 | 71% ★★ | 1.41 | 1.36 |  |
+| 14:30 | Germany · Bundesliga | Leverkusen vs M'gladbach | Over 2.5 | 74% ★★★ | 1.35 | 1.29 | ✅ 3-1 |
+| 14:30 | Germany · Bundesliga | RB Leipzig vs Mainz | Over 2.5 | 73% ★★★ | 1.37 | 1.30 | ✅ 1-3 |
+| 15:30 | Netherlands · Eredivisie | Willem II vs Feyenoord | Over 2.5 | 73% ★★★ | 1.37 | 1.30 | ❌ 1-0 |
+| 19:00 | Netherlands · Eredivisie | AZ Alkmaar vs PSV Eindhoven | Over 2.5 | 71% ★★ | 1.41 | 1.36 | ✅ 1-2 |
 | 15:00 | Scotland · League One | Ross County vs East Fife | Over 2.5 | 69% ★★ | 1.45 | 1.38 |  |
-| 17:30 | Spain · La Liga | Villarreal vs Sociedad | Over 2.5 | 69% ★★ | 1.45 | 1.38 |  |
-| 15:30 | Portugal · Primeira Liga | Nacional vs Benfica | Over 2.5 | 68% ★★ | 1.46 | 1.35 |  |
-| 17:45 | Netherlands · Eredivisie | Sparta Rotterdam vs Nijmegen | Over 2.5 | 68% ★★ | 1.46 | 1.39 |  |
-| 17:30 | Germany · Bundesliga | Ein Frankfurt vs Werder Bremen | Over 2.5 | 68% ★★ | 1.48 | 1.41 |  |
-| 14:30 | Germany · Bundesliga | Augsburg vs FC Koln | Over 2.5 | 67% ★ | 1.50 | 1.42 |  |
+| 17:30 | Spain · La Liga | Villarreal vs Sociedad | Over 2.5 | 69% ★★ | 1.45 | 1.38 | ✅ 3-1 |
+| 15:30 | Portugal · Primeira Liga | Nacional vs Benfica | Over 2.5 | 68% ★★ | 1.46 | 1.35 | ✅ 0-4 |
+| 17:45 | Netherlands · Eredivisie | Sparta Rotterdam vs Nijmegen | Over 2.5 | 68% ★★ | 1.46 | 1.39 | ✅ 0-3 |
+| 17:30 | Germany · Bundesliga | Ein Frankfurt vs Werder Bremen | Over 2.5 | 68% ★★ | 1.48 | 1.41 | ✅ 2-1 |
+| 14:30 | Germany · Bundesliga | Augsburg vs FC Koln | Over 2.5 | 67% ★ | 1.50 | 1.42 | ❌ 2-0 |
 | 15:00 | England · National League | Worthing vs Boston Utd | Over 2.5 | 66% ★ | 1.52 | 1.42 |  |
 | 16:00 | Turkey · Süper Lig | Buyuksehyr vs Fenerbahce | Over 2.5 | 65% ★ | 1.53 | 1.45 |  |
-| 12:30 | England · Championship | Middlesbrough vs Derby | Over 2.5 | 65% ★ | 1.54 | 1.42 |  |
+| 12:30 | England · Championship | Middlesbrough vs Derby | Over 2.5 | 65% ★ | 1.54 | 1.42 | ❌ 1-1 |
 | 17:00 | Norway · Eliteserien | Valerenga vs Rosenborg | Over 2.5 | 65% ★ | 1.54 | - |  |
 | 16:30 | Poland · Ekstraklasa | Motor Lublin vs Lech Poznan | Over 2.5 | 62% ☆ | 1.62 | - |  |
 | 19:30 | Switzerland · Super League | Zurich vs Lugano | Over 2.5 | 60% ☆ | 1.66 | - |  |
@@ -152,24 +154,24 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 |---|---|---|---|---|---|---|---|
 | 17:00 | Switzerland · Super League | Thun vs Luzern | BTTS Yes | 75% ★★★ | 1.34 | - |  |
 | 17:00 | Switzerland · Super League | Vaduz vs Young Boys | BTTS Yes | 71% ★★★ | 1.41 | - |  |
-| 19:00 | Netherlands · Eredivisie | AZ Alkmaar vs PSV Eindhoven | BTTS Yes | 71% ★★★ | 1.41 | - |  |
-| 17:00 | Italy · Serie A | Frosinone vs Inter | BTTS Yes | 70% ★★ | 1.43 | - |  |
-| 17:45 | Netherlands · Eredivisie | Sparta Rotterdam vs Nijmegen | BTTS Yes | 68% ★★ | 1.46 | - |  |
-| 17:30 | Germany · Bundesliga | Ein Frankfurt vs Werder Bremen | BTTS Yes | 68% ★★ | 1.47 | - |  |
-| 14:30 | Germany · Bundesliga | RB Leipzig vs Mainz | BTTS Yes | 67% ★★ | 1.48 | - |  |
-| 14:30 | Germany · Bundesliga | Augsburg vs FC Koln | BTTS Yes | 67% ★★ | 1.49 | - |  |
-| 17:30 | Spain · La Liga | Villarreal vs Sociedad | BTTS Yes | 66% ★★ | 1.51 | - |  |
+| 19:00 | Netherlands · Eredivisie | AZ Alkmaar vs PSV Eindhoven | BTTS Yes | 71% ★★★ | 1.41 | - | ✅ 1-2 |
+| 17:00 | Italy · Serie A | Frosinone vs Inter | BTTS Yes | 70% ★★ | 1.43 | - | ✅ 4-4 |
+| 17:45 | Netherlands · Eredivisie | Sparta Rotterdam vs Nijmegen | BTTS Yes | 68% ★★ | 1.46 | - | ❌ 0-3 |
+| 17:30 | Germany · Bundesliga | Ein Frankfurt vs Werder Bremen | BTTS Yes | 68% ★★ | 1.47 | - | ✅ 2-1 |
+| 14:30 | Germany · Bundesliga | RB Leipzig vs Mainz | BTTS Yes | 67% ★★ | 1.48 | - | ✅ 1-3 |
+| 14:30 | Germany · Bundesliga | Augsburg vs FC Koln | BTTS Yes | 67% ★★ | 1.49 | - | ❌ 2-0 |
+| 17:30 | Spain · La Liga | Villarreal vs Sociedad | BTTS Yes | 66% ★★ | 1.51 | - | ✅ 3-1 |
 | 16:00 | Turkey · Süper Lig | Buyuksehyr vs Fenerbahce | BTTS Yes | 66% ★★ | 1.52 | - |  |
-| 12:30 | England · Premier League | Chelsea vs Liverpool | BTTS Yes | 65% ★★ | 1.53 | - |  |
-| 13:00 | Spain · La Liga | Santander vs La Coruna | BTTS Yes | 65% ★ | 1.55 | - |  |
+| 12:30 | England · Premier League | Chelsea vs Liverpool | BTTS Yes | 65% ★★ | 1.53 | - | ❌ 3-0 |
+| 13:00 | Spain · La Liga | Santander vs La Coruna | BTTS Yes | 65% ★ | 1.55 | - | ✅ 1-2 |
 | 15:00 | England · National League | Worthing vs Boston Utd | BTTS Yes | 64% ★ | 1.55 | - |  |
 | 15:00 | England · National League | Aldershot vs Forest Green | BTTS Yes | 64% ★ | 1.56 | - |  |
 | 16:30 | Poland · Ekstraklasa | Motor Lublin vs Lech Poznan | BTTS Yes | 64% ★ | 1.56 | - |  |
-| 20:00 | England · Premier League | Brentford vs Man City | BTTS Yes | 64% ★ | 1.56 | - |  |
+| 20:00 | England · Premier League | Brentford vs Man City | BTTS Yes | 64% ★ | 1.56 | - | ✅ 1-1 |
 | 15:00 | England · National League | Southend vs Harrogate | BTTS Yes | 64% ★ | 1.57 | - |  |
 | 17:00 | Norway · Eliteserien | Valerenga vs Rosenborg | BTTS Yes | 64% ★ | 1.57 | - |  |
 | 15:00 | Scotland · League Two | Stirling vs Edinburgh City | BTTS Yes | 64% ★ | 1.57 | - |  |
-| 14:30 | Germany · Bundesliga | Freiburg vs Hoffenheim | BTTS Yes | 64% ★ | 1.57 | - |  |
+| 14:30 | Germany · Bundesliga | Freiburg vs Hoffenheim | BTTS Yes | 64% ★ | 1.57 | - | ✅ 1-1 |
 | 18:30 | Austria · Bundesliga | SK Rapid vs LASK | BTTS Yes | 62% ★ | 1.61 | - |  |
 | 19:30 | Switzerland · Super League | Zurich vs Lugano | BTTS Yes | 61% ★ | 1.63 | - |  |
 | 15:00 | Norway · Eliteserien | Aalesund vs Bodo/Glimt | BTTS Yes | 61% ★ | 1.65 | - |  |
@@ -186,24 +188,24 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 20:00 | Spain · La Liga | Barcelona vs Celta | 1X | 94% 🔒 | 1.06 | 1.01 |  |
-| 15:30 | Portugal · Primeira Liga | Nacional vs Benfica | X2 | 94% 🔒 | 1.06 | 0.99 |  |
+| 20:00 | Spain · La Liga | Barcelona vs Celta | 1X | 94% 🔒 | 1.06 | 1.01 | ✅ 4-1 |
+| 15:30 | Portugal · Primeira Liga | Nacional vs Benfica | X2 | 94% 🔒 | 1.06 | 0.99 | ✅ 0-4 |
 | 15:00 | Scotland · League One | Ross County vs East Fife | 1X | 94% 🔒 | 1.07 | 0.99 |  |
 | 15:00 | Scotland · Premiership | Celtic vs St Johnstone | 1X | 93% 🔒 | 1.08 | 1.01 |  |
-| 15:30 | Netherlands · Eredivisie | Willem II vs Feyenoord | X2 | 93% 🔒 | 1.08 | 1.01 |  |
-| 12:30 | England · Championship | Middlesbrough vs Derby | 1X | 91% 🔒 | 1.10 | 1.03 |  |
-| 19:45 | France · Ligue 1 | Monaco vs Angers | 1X | 91% 🔒 | 1.10 | 1.03 |  |
+| 15:30 | Netherlands · Eredivisie | Willem II vs Feyenoord | X2 | 93% 🔒 | 1.08 | 1.01 | ❌ 1-0 |
+| 12:30 | England · Championship | Middlesbrough vs Derby | 1X | 91% 🔒 | 1.10 | 1.03 | ✅ 1-1 |
+| 19:45 | France · Ligue 1 | Monaco vs Angers | 1X | 91% 🔒 | 1.10 | 1.03 | ✅ 2-1 |
 | 15:00 | Norway · Eliteserien | Aalesund vs Bodo/Glimt | X2 | 90% 🔒 | 1.11 | 1.03 |  |
-| 19:45 | France · Ligue 1 | Lens vs Le Havre | 1X | 89% 🔒 | 1.12 | 1.06 |  |
-| 14:30 | Germany · Bundesliga | Leverkusen vs M'gladbach | 1X | 89% 🔒 | 1.12 | 1.07 |  |
-| 19:45 | Italy · Serie A | Napoli vs Lecce | 1X | 89% 🔒 | 1.13 | 1.06 |  |
+| 19:45 | France · Ligue 1 | Lens vs Le Havre | 1X | 89% 🔒 | 1.12 | 1.06 | ❌ 0-1 |
+| 14:30 | Germany · Bundesliga | Leverkusen vs M'gladbach | 1X | 89% 🔒 | 1.12 | 1.07 | ✅ 3-1 |
+| 19:45 | Italy · Serie A | Napoli vs Lecce | 1X | 89% 🔒 | 1.13 | 1.06 | ❌ 0-1 |
 | 14:00 | Italy · Serie B | Modena vs Arezzo | 1X | 89% 🔒 | 1.13 | 1.05 |  |
-| 15:00 | England · Premier League | Bournemouth vs Hull | 1X | 88% ★★ | 1.14 | 1.08 |  |
-| 15:00 | England · Premier League | Leeds vs Ipswich | 1X | 86% ★★ | 1.16 | 1.10 |  |
-| 18:00 | Portugal · Primeira Liga | Santa Clara vs Porto | X2 | 86% ★★ | 1.16 | 1.06 |  |
-| 14:00 | Italy · Serie A | Monza vs Como | X2 | 86% ★★ | 1.16 | 1.08 |  |
-| 16:15 | France · Ligue 1 | Lille vs Auxerre | 1X | 86% ★★ | 1.16 | 1.09 |  |
-| 19:45 | France · Ligue 1 | Paris FC vs Le Mans | 1X | 85% ★★ | 1.17 | 1.10 |  |
+| 15:00 | England · Premier League | Bournemouth vs Hull | 1X | 88% ★★ | 1.14 | 1.08 | ❌ 0-2 |
+| 15:00 | England · Premier League | Leeds vs Ipswich | 1X | 86% ★★ | 1.16 | 1.10 | ✅ 2-1 |
+| 18:00 | Portugal · Primeira Liga | Santa Clara vs Porto | X2 | 86% ★★ | 1.16 | 1.06 | ✅ 2-2 |
+| 14:00 | Italy · Serie A | Monza vs Como | X2 | 86% ★★ | 1.16 | 1.08 | ❌ 2-0 |
+| 16:15 | France · Ligue 1 | Lille vs Auxerre | 1X | 86% ★★ | 1.16 | 1.09 | ✅ 1-1 |
+| 19:45 | France · Ligue 1 | Paris FC vs Le Mans | 1X | 85% ★★ | 1.17 | 1.10 | ✅ 0-0 |
 | 16:00 | Denmark · Superliga | Aarhus vs Randers FC | 1X | 84% ★ | 1.19 | 1.11 |  |
 | 13:00 | Turkey · Süper Lig | Amedspor vs Alanyaspor | 1X | 84% ★ | 1.19 | 1.10 |  |
 | 17:00 | Switzerland · Super League | Vaduz vs Young Boys | 12 | 81% ★ | 1.23 | 1.14 |  |
@@ -432,11 +434,11 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
-| 🔒 Bankers | 14/15 (93%), ROI +1% | 90/98 (92%), ROI -3% | 201/223 (90%), ROI -5% |
-| BTTS & Over 2.5 | 30/52 (58%) | 144/256 (56%) | 364/658 (55%) |
-| Over 2.5 Goals | 36/56 (64%), ROI -2% | 183/263 (70%), ROI +1% | 451/667 (68%), ROI -3% |
-| Both Teams To Score | 37/54 (69%) | 171/271 (63%) | 429/687 (62%) |
-| Double Chance | 57/66 (86%), ROI -1% | 247/296 (83%), ROI -6% | 644/762 (85%), ROI -5% |
+| 🔒 Bankers | 21/25 (84%), ROI -9% | 97/108 (90%), ROI -5% | 208/233 (89%), ROI -6% |
+| BTTS & Over 2.5 | 37/64 (58%) | 151/268 (56%) | 371/670 (55%) |
+| Over 2.5 Goals | 45/68 (66%), ROI -1% | 192/275 (70%), ROI +1% | 460/679 (68%), ROI -3% |
+| Both Teams To Score | 45/65 (69%) | 179/282 (63%) | 437/698 (63%) |
+| Double Chance | 66/80 (82%), ROI -7% | 256/310 (83%), ROI -7% | 653/776 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
