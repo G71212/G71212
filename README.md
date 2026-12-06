@@ -1,57 +1,10 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-05 23:15 UTC · kick-off times in UTC_
+_Generated 2026-12-06 02:45 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
 _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below the usual confidence bar_
-
-## Friday 04 December 2026
-
-6 matches analysed across 5 leagues.
-
-**Results:** ✅ 0 won · ❌ 4 lost · 16 pending
-
-### 🔥 BTTS & Over 2.5
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 18:00 | Norway · Eliteserien | Molde vs Viking | BTTS & Over 2.5 | 64% ★★★ | 1.55 | - |  |
-| 03:00 | Mexico · Liga MX | Monterrey vs Guadalajara Chivas | BTTS & Over 2.5 | 44% ☆ | 2.25 | - | ❌ 0-0 |
-| 18:00 | Romania · Superliga | Farul Constanta vs FCSB | BTTS & Over 2.5 | 41% ☆ | 2.44 | - |  |
-| 17:00 | Poland · Ekstraklasa | Wieczysta Krakow vs Korona Kielce | BTTS & Over 2.5 | 40% ☆ | 2.48 | - |  |
-| 18:30 | Austria · Bundesliga | Altach vs Salzburg | BTTS & Over 2.5 | 40% ☆ | 2.49 | - |  |
-
-### ⚽ Over 2.5 Goals
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 18:00 | Norway · Eliteserien | Molde vs Viking | Over 2.5 | 74% ★★★ | 1.35 | - |  |
-| 03:00 | Mexico · Liga MX | Monterrey vs Guadalajara Chivas | Over 2.5 | 53% ☆ | 1.89 | - | ❌ 0-0 |
-| 18:30 | Austria · Bundesliga | Altach vs Salzburg | Over 2.5 | 51% ☆ | 1.97 | - |  |
-
-### 🎯 Both Teams To Score
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 18:00 | Norway · Eliteserien | Molde vs Viking | BTTS Yes | 72% ★★★ | 1.39 | - |  |
-| 03:00 | Mexico · Liga MX | Monterrey vs Guadalajara Chivas | BTTS Yes | 57% ☆ | 1.76 | - | ❌ 0-0 |
-| 17:00 | Poland · Ekstraklasa | Wieczysta Krakow vs Korona Kielce | BTTS Yes | 54% ☆ | 1.85 | - |  |
-| 18:00 | Romania · Superliga | Farul Constanta vs FCSB | BTTS Yes | 53% ☆ | 1.88 | - |  |
-| 18:30 | Austria · Bundesliga | Altach vs Salzburg | BTTS Yes | 53% ☆ | 1.90 | - |  |
-| 19:30 | Poland · Ekstraklasa | Zaglebie vs Wisla | BTTS Yes | 52% ☆ | 1.94 | - |  |
-
-### 🛡️ Double Chance
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 18:00 | Norway · Eliteserien | Molde vs Viking | 12 | 80% ☆ | 1.25 | 1.15 |  |
-| 18:30 | Austria · Bundesliga | Altach vs Salzburg | X2 | 79% ☆ | 1.26 | 1.18 |  |
-| 18:00 | Romania · Superliga | Farul Constanta vs FCSB | 12 | 74% ☆ | 1.35 | 1.24 |  |
-| 03:00 | Mexico · Liga MX | Monterrey vs Guadalajara Chivas | 12 | 74% ☆ | 1.36 | 1.28 | ❌ 0-0 |
-| 17:00 | Poland · Ekstraklasa | Wieczysta Krakow vs Korona Kielce | 12 | 71% ☆ | 1.40 | 1.24 |  |
-| 19:30 | Poland · Ekstraklasa | Zaglebie vs Wisla | 12 | 71% ☆ | 1.42 | 1.28 |  |
-
 
 ## Saturday 05 December 2026
 
@@ -430,15 +383,20 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 17:00 | Greece · Super League | Panetolikos vs Atromitos | X2 | 73% ☆ | 1.37 | 1.26 |  |
 | 15:00 | Romania · Superliga | Sepsi Sf. Gheorghe vs Corvinul | 12 | 72% ☆ | 1.39 | 1.26 |  |
 
+
+## Tuesday 08 December 2026
+
+_No upcoming matches in the published fixtures for this day._
+
 ## 📊 Track record
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
-| 🔒 Bankers | 21/25 (84%), ROI -9% | 97/108 (90%), ROI -5% | 208/233 (89%), ROI -6% |
-| BTTS & Over 2.5 | 37/64 (58%) | 151/268 (56%) | 371/670 (55%) |
-| Over 2.5 Goals | 45/68 (66%), ROI -1% | 192/275 (70%), ROI +1% | 460/679 (68%), ROI -3% |
-| Both Teams To Score | 45/65 (69%) | 179/282 (63%) | 437/698 (63%) |
-| Double Chance | 66/80 (82%), ROI -7% | 256/310 (83%), ROI -7% | 653/776 (84%), ROI -5% |
+| 🔒 Bankers | 14/17 (82%), ROI -11% | 95/106 (90%), ROI -5% | 208/233 (89%), ROI -6% |
+| BTTS & Over 2.5 | 25/44 (57%) | 145/253 (57%) | 371/670 (55%) |
+| Over 2.5 Goals | 32/48 (67%), ROI -2% | 182/260 (70%), ROI +0% | 460/679 (68%), ROI -3% |
+| Both Teams To Score | 31/45 (69%) | 170/266 (64%) | 437/698 (63%) |
+| Double Chance | 49/60 (82%), ROI -6% | 242/293 (83%), ROI -7% | 653/776 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
