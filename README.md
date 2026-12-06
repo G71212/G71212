@@ -1,6 +1,6 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-06 02:45 UTC · kick-off times in UTC_
+_Generated 2026-12-06 14:28 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
@@ -180,6 +180,8 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 77 matches analysed across 23 leagues.
 
+**Results:** ✅ 4 won · ❌ 0 lost · 101 pending
+
 ### 🔒 Bankers: the day's safest tips
 
 | Kick-off | Match | Market | Tip | Probability | Fair odds | Result |
@@ -197,7 +199,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 16:30 | Germany · Bundesliga | Elversberg vs Stuttgart | BTTS & Over 2.5 | 61% ★★★ | 1.65 | - |  |
-| 11:15 | Netherlands · Eredivisie | Heerenveen vs Cambuur | BTTS & Over 2.5 | 59% ★★ | 1.69 | - |  |
+| 11:15 | Netherlands · Eredivisie | Heerenveen vs Cambuur | BTTS & Over 2.5 | 59% ★★ | 1.69 | - | ✅ 2-1 |
 | 13:30 | Netherlands · Eredivisie | Go Ahead Eagles vs Twente | BTTS & Over 2.5 | 58% ★★ | 1.73 | - |  |
 | 12:30 | Germany · 2. Bundesliga | Wolfsburg vs Magdeburg | BTTS & Over 2.5 | 56% ★★ | 1.77 | - |  |
 | 17:00 | USA · MLS | Charlotte vs FC Cincinnati | BTTS & Over 2.5 | 55% ★★ | 1.81 | - |  |
@@ -229,7 +231,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 13:30 | Netherlands · Eredivisie | Ajax vs Utrecht | Over 2.5 | 73% ★★★ | 1.38 | 1.30 |  |
-| 11:15 | Netherlands · Eredivisie | Heerenveen vs Cambuur | Over 2.5 | 72% ★★★ | 1.38 | 1.32 |  |
+| 11:15 | Netherlands · Eredivisie | Heerenveen vs Cambuur | Over 2.5 | 72% ★★★ | 1.38 | 1.32 | ✅ 2-1 |
 | 16:30 | Germany · Bundesliga | Elversberg vs Stuttgart | Over 2.5 | 71% ★★ | 1.41 | 1.35 |  |
 | 13:30 | Netherlands · Eredivisie | Go Ahead Eagles vs Twente | Over 2.5 | 70% ★★ | 1.43 | 1.34 |  |
 | 12:30 | Germany · 2. Bundesliga | Wolfsburg vs Magdeburg | Over 2.5 | 68% ★★ | 1.48 | 1.40 |  |
@@ -261,7 +263,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 16:30 | Germany · Bundesliga | Elversberg vs Stuttgart | BTTS Yes | 70% ★★ | 1.44 | - |  |
-| 11:15 | Netherlands · Eredivisie | Heerenveen vs Cambuur | BTTS Yes | 67% ★★ | 1.49 | - |  |
+| 11:15 | Netherlands · Eredivisie | Heerenveen vs Cambuur | BTTS Yes | 67% ★★ | 1.49 | - | ✅ 2-1 |
 | 13:30 | Netherlands · Eredivisie | Go Ahead Eagles vs Twente | BTTS Yes | 66% ★★ | 1.51 | - |  |
 | 12:30 | Germany · 2. Bundesliga | Wolfsburg vs Magdeburg | BTTS Yes | 66% ★★ | 1.52 | - |  |
 | 17:00 | USA · MLS | Charlotte vs FC Cincinnati | BTTS Yes | 65% ★★ | 1.53 | - |  |
@@ -310,7 +312,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 18:00 | Romania · Superliga | Petrolul vs Univ. Craiova | X2 | 83% ★ | 1.20 | 1.11 |  |
 | 16:00 | Norway · Eliteserien | Tromso vs Start | 1X | 83% ★ | 1.21 | 1.12 |  |
 | 14:30 | Germany · Bundesliga | Schalke 04 vs Dortmund | X2 | 81% ★ | 1.23 | 1.16 |  |
-| 11:15 | Netherlands · Eredivisie | Heerenveen vs Cambuur | 1X | 81% ★ | 1.24 | 1.15 |  |
+| 11:15 | Netherlands · Eredivisie | Heerenveen vs Cambuur | 1X | 81% ★ | 1.24 | 1.15 | ✅ 2-1 |
 | 15:00 | Denmark · Superliga | Brondby vs Odense | 1X | 79% ☆ | 1.27 | 1.18 |  |
 | 12:30 | Romania · Superliga | UTA Arad vs FC Voluntari | 1X | 78% ☆ | 1.28 | 1.17 |  |
 | 07:00 | Japan · J1 League | Machida vs Okayama | 1X | 78% ☆ | 1.28 | 1.19 |  |
@@ -393,10 +395,10 @@ _No upcoming matches in the published fixtures for this day._
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
 | 🔒 Bankers | 14/17 (82%), ROI -11% | 95/106 (90%), ROI -5% | 208/233 (89%), ROI -6% |
-| BTTS & Over 2.5 | 25/44 (57%) | 145/253 (57%) | 371/670 (55%) |
-| Over 2.5 Goals | 32/48 (67%), ROI -2% | 182/260 (70%), ROI +0% | 460/679 (68%), ROI -3% |
-| Both Teams To Score | 31/45 (69%) | 170/266 (64%) | 437/698 (63%) |
-| Double Chance | 49/60 (82%), ROI -6% | 242/293 (83%), ROI -7% | 653/776 (84%), ROI -5% |
+| BTTS & Over 2.5 | 26/45 (58%) | 146/254 (57%) | 372/671 (55%) |
+| Over 2.5 Goals | 33/49 (67%), ROI -1% | 183/261 (70%), ROI +1% | 461/680 (68%), ROI -3% |
+| Both Teams To Score | 32/46 (70%) | 171/267 (64%) | 438/699 (63%) |
+| Double Chance | 50/61 (82%), ROI -6% | 243/294 (83%), ROI -7% | 654/777 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
