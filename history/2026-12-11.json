@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-11",
+ "created_at": "2026-12-09T02:37:28+00:00",
+ "updated_at": "2026-12-09T02:37:28+00:00",
+ "fixtures": [
+  {
+   "id": "MEX|2026-12-11|Cruz Azul|Guadalajara Chivas",
+   "league": "MEX",
+   "league_name": "Mexico · Liga MX",
+   "date": "2026-12-11",
+   "kickoff": "2026-12-11T02:00:00+00:00",
+   "home": "Cruz Azul",
+   "away": "Guadalajara Chivas",
+   "expected_goals": [
+    1.57,
+    1.21
+   ],
+   "model_expected_goals": [
+    1.62,
+    1.16
+   ],
+   "rho": -0.0566,
+   "probabilities": {
+    "home": 0.4494,
+    "draw": 0.2625,
+    "away": 0.2881,
+    "over25": 0.5265,
+    "under25": 0.4735,
+    "btts": 0.5632,
+    "btts_over25": 0.4388,
+    "dc_1x": 0.7119,
+    "dc_x2": 0.5506,
+    "dc_12": 0.7375
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1245
+    ],
+    [
+     "2-1",
+     0.0925
+    ],
+    [
+     "1-0",
+     0.0904
+    ]
+   ],
+   "market": {
+    "home": 0.4363,
+    "draw": 0.2804,
+    "away": 0.2833,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.14,
+    "draw": 3.21,
+    "away": 3.18,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    130,
+    117
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-09T02:37:28+00:00"
+  }
+ ],
+ "picks": {
+  "btts_over25": [
+   {
+    "market": "btts_over25",
+    "match_id": "MEX|2026-12-11|Cruz Azul|Guadalajara Chivas",
+    "league": "MEX",
+    "kickoff": "2026-12-11T02:00:00+00:00",
+    "home": "Cruz Azul",
+    "away": "Guadalajara Chivas",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4388,
+    "fair_odds": 2.28,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-09T02:37:28+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "over25": [
+   {
+    "market": "over25",
+    "match_id": "MEX|2026-12-11|Cruz Azul|Guadalajara Chivas",
+    "league": "MEX",
+    "kickoff": "2026-12-11T02:00:00+00:00",
+    "home": "Cruz Azul",
+    "away": "Guadalajara Chivas",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5265,
+    "fair_odds": 1.9,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-09T02:37:28+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "btts": [
+   {
+    "market": "btts",
+    "match_id": "MEX|2026-12-11|Cruz Azul|Guadalajara Chivas",
+    "league": "MEX",
+    "kickoff": "2026-12-11T02:00:00+00:00",
+    "home": "Cruz Azul",
+    "away": "Guadalajara Chivas",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5632,
+    "fair_odds": 1.78,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-09T02:37:28+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "double_chance": [
+   {
+    "market": "double_chance",
+    "match_id": "MEX|2026-12-11|Cruz Azul|Guadalajara Chivas",
+    "league": "MEX",
+    "kickoff": "2026-12-11T02:00:00+00:00",
+    "home": "Cruz Azul",
+    "away": "Guadalajara Chivas",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7375,
+    "fair_odds": 1.36,
+    "market_odds": 1.28,
+    "edge": -0.0566,
+    "published_at": "2026-12-09T02:37:28+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ]
+ },
+ "notified": []
+}
