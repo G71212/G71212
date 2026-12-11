@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
  "created_at": "2026-12-09T02:37:28+00:00",
- "updated_at": "2026-12-11T08:31:52+00:00",
+ "updated_at": "2026-12-11T11:08:40+00:00",
  "fixtures": [
   {
    "id": "MEX|2026-12-11|Cruz Azul|Guadalajara Chivas",
@@ -66,10 +66,283 @@
    "flags": [],
    "result": null,
    "predicted_at": "2026-12-09T02:37:28+00:00"
+  },
+  {
+   "id": "POL|2026-12-11|Wisla Plock|Rakow",
+   "league": "POL",
+   "league_name": "Poland · Ekstraklasa",
+   "date": "2026-12-11",
+   "kickoff": "2026-12-11T17:00:00+00:00",
+   "home": "Wisla Plock",
+   "away": "Rakow",
+   "expected_goals": [
+    1.11,
+    1.52
+   ],
+   "model_expected_goals": [
+    1.3,
+    1.34
+   ],
+   "rho": -0.0822,
+   "probabilities": {
+    "home": 0.268,
+    "draw": 0.2754,
+    "away": 0.4566,
+    "over25": 0.4907,
+    "under25": 0.5093,
+    "btts": 0.5353,
+    "btts_over25": 0.4038,
+    "dc_1x": 0.5434,
+    "dc_x2": 0.732,
+    "dc_12": 0.7246
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1314
+    ],
+    [
+     "0-1",
+     0.099
+    ],
+    [
+     "1-2",
+     0.0924
+    ]
+   ],
+   "market": {
+    "home": 0.264,
+    "draw": 0.2542,
+    "away": 0.4818,
+    "over25": null
+   },
+   "odds": {
+    "home": 3.38,
+    "draw": 3.5,
+    "away": 1.95,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    50,
+    102
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-11T11:08:40+00:00"
+  },
+  {
+   "id": "ROU|2026-12-11|U. Cluj|CFR Cluj",
+   "league": "ROU",
+   "league_name": "Romania · Superliga",
+   "date": "2026-12-11",
+   "kickoff": "2026-12-11T18:00:00+00:00",
+   "home": "U. Cluj",
+   "away": "CFR Cluj",
+   "expected_goals": [
+    1.88,
+    0.8
+   ],
+   "model_expected_goals": [
+    1.59,
+    1.11
+   ],
+   "rho": 0.0014,
+   "probabilities": {
+    "home": 0.6312,
+    "draw": 0.2166,
+    "away": 0.1522,
+    "over25": 0.5019,
+    "under25": 0.4981,
+    "btts": 0.4656,
+    "btts_over25": 0.363,
+    "dc_1x": 0.8478,
+    "dc_x2": 0.3688,
+    "dc_12": 0.7834
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1292
+    ],
+    [
+     "2-0",
+     0.1216
+    ],
+    [
+     "1-1",
+     0.1026
+    ]
+   ],
+   "market": {
+    "home": 0.6607,
+    "draw": 0.197,
+    "away": 0.1424,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.45,
+    "draw": 4.29,
+    "away": 5.74,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    120,
+    119
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-11T11:08:40+00:00"
+  },
+  {
+   "id": "AUT|2026-12-11|A. Lustenau|Hartberg",
+   "league": "AUT",
+   "league_name": "Austria · Bundesliga",
+   "date": "2026-12-11",
+   "kickoff": "2026-12-11T18:30:00+00:00",
+   "home": "A. Lustenau",
+   "away": "Hartberg",
+   "expected_goals": [
+    1.27,
+    1.77
+   ],
+   "model_expected_goals": [
+    1.43,
+    1.62
+   ],
+   "rho": -0.0836,
+   "probabilities": {
+    "home": 0.2648,
+    "draw": 0.2509,
+    "away": 0.4842,
+    "over25": 0.5857,
+    "under25": 0.4143,
+    "btts": 0.6053,
+    "btts_over25": 0.4888,
+    "dc_1x": 0.5158,
+    "dc_x2": 0.7352,
+    "dc_12": 0.7491
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1164
+    ],
+    [
+     "1-2",
+     0.0953
+    ],
+    [
+     "0-1",
+     0.0759
+    ]
+   ],
+   "market": {
+    "home": 0.2572,
+    "draw": 0.2428,
+    "away": 0.5,
+    "over25": null
+   },
+   "odds": {
+    "home": 3.48,
+    "draw": 3.67,
+    "away": 1.89,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    30,
+    96
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-11T11:08:40+00:00"
+  },
+  {
+   "id": "POL|2026-12-11|Legia|Pogon Szczecin",
+   "league": "POL",
+   "league_name": "Poland · Ekstraklasa",
+   "date": "2026-12-11",
+   "kickoff": "2026-12-11T19:30:00+00:00",
+   "home": "Legia",
+   "away": "Pogon Szczecin",
+   "expected_goals": [
+    1.6,
+    1.04
+   ],
+   "model_expected_goals": [
+    1.55,
+    1.1
+   ],
+   "rho": -0.0822,
+   "probabilities": {
+    "home": 0.494,
+    "draw": 0.2687,
+    "away": 0.2373,
+    "over25": 0.4939,
+    "under25": 0.5061,
+    "btts": 0.5277,
+    "btts_over25": 0.3994,
+    "dc_1x": 0.7627,
+    "dc_x2": 0.506,
+    "dc_12": 0.7313
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1283
+    ],
+    [
+     "1-0",
+     0.1037
+    ],
+    [
+     "2-1",
+     0.0951
+    ]
+   ],
+   "market": {
+    "home": 0.4992,
+    "draw": 0.2665,
+    "away": 0.2343,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.89,
+    "draw": 3.36,
+    "away": 3.78,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    102,
+    100
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-11T11:08:40+00:00"
   }
  ],
  "picks": {
   "btts_over25": [
+   {
+    "market": "btts_over25",
+    "match_id": "AUT|2026-12-11|A. Lustenau|Hartberg",
+    "league": "AUT",
+    "kickoff": "2026-12-11T18:30:00+00:00",
+    "home": "A. Lustenau",
+    "away": "Hartberg",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4888,
+    "fair_odds": 2.05,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-11T11:08:40+00:00",
+    "status": "pending",
+    "result": null
+   },
    {
     "market": "btts_over25",
     "match_id": "MEX|2026-12-11|Cruz Azul|Guadalajara Chivas",
@@ -86,9 +359,43 @@
     "published_at": "2026-12-09T02:37:28+00:00",
     "status": "pending",
     "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "POL|2026-12-11|Wisla Plock|Rakow",
+    "league": "POL",
+    "kickoff": "2026-12-11T17:00:00+00:00",
+    "home": "Wisla Plock",
+    "away": "Rakow",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4038,
+    "fair_odds": 2.48,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-11T11:08:40+00:00",
+    "status": "pending",
+    "result": null
    }
   ],
   "over25": [
+   {
+    "market": "over25",
+    "match_id": "AUT|2026-12-11|A. Lustenau|Hartberg",
+    "league": "AUT",
+    "kickoff": "2026-12-11T18:30:00+00:00",
+    "home": "A. Lustenau",
+    "away": "Hartberg",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5857,
+    "fair_odds": 1.71,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-11T11:08:40+00:00",
+    "status": "pending",
+    "result": null
+   },
    {
     "market": "over25",
     "match_id": "MEX|2026-12-11|Cruz Azul|Guadalajara Chivas",
@@ -105,9 +412,43 @@
     "published_at": "2026-12-09T02:37:28+00:00",
     "status": "pending",
     "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "ROU|2026-12-11|U. Cluj|CFR Cluj",
+    "league": "ROU",
+    "kickoff": "2026-12-11T18:00:00+00:00",
+    "home": "U. Cluj",
+    "away": "CFR Cluj",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5019,
+    "fair_odds": 1.99,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-11T11:08:40+00:00",
+    "status": "pending",
+    "result": null
    }
   ],
   "btts": [
+   {
+    "market": "btts",
+    "match_id": "AUT|2026-12-11|A. Lustenau|Hartberg",
+    "league": "AUT",
+    "kickoff": "2026-12-11T18:30:00+00:00",
+    "home": "A. Lustenau",
+    "away": "Hartberg",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6053,
+    "fair_odds": 1.65,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-11T11:08:40+00:00",
+    "status": "pending",
+    "result": null
+   },
    {
     "market": "btts",
     "match_id": "MEX|2026-12-11|Cruz Azul|Guadalajara Chivas",
@@ -124,9 +465,94 @@
     "published_at": "2026-12-09T02:37:28+00:00",
     "status": "pending",
     "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "POL|2026-12-11|Wisla Plock|Rakow",
+    "league": "POL",
+    "kickoff": "2026-12-11T17:00:00+00:00",
+    "home": "Wisla Plock",
+    "away": "Rakow",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5353,
+    "fair_odds": 1.87,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-11T11:08:40+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "POL|2026-12-11|Legia|Pogon Szczecin",
+    "league": "POL",
+    "kickoff": "2026-12-11T19:30:00+00:00",
+    "home": "Legia",
+    "away": "Pogon Szczecin",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5277,
+    "fair_odds": 1.9,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-11T11:08:40+00:00",
+    "status": "pending",
+    "result": null
    }
   ],
   "double_chance": [
+   {
+    "market": "double_chance",
+    "match_id": "ROU|2026-12-11|U. Cluj|CFR Cluj",
+    "league": "ROU",
+    "kickoff": "2026-12-11T18:00:00+00:00",
+    "home": "U. Cluj",
+    "away": "CFR Cluj",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8478,
+    "fair_odds": 1.18,
+    "market_odds": 1.08,
+    "edge": -0.0812,
+    "published_at": "2026-12-11T11:08:40+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "POL|2026-12-11|Legia|Pogon Szczecin",
+    "league": "POL",
+    "kickoff": "2026-12-11T19:30:00+00:00",
+    "home": "Legia",
+    "away": "Pogon Szczecin",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7627,
+    "fair_odds": 1.31,
+    "market_odds": 1.21,
+    "edge": -0.0774,
+    "published_at": "2026-12-11T11:08:40+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "AUT|2026-12-11|A. Lustenau|Hartberg",
+    "league": "AUT",
+    "kickoff": "2026-12-11T18:30:00+00:00",
+    "home": "A. Lustenau",
+    "away": "Hartberg",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7491,
+    "fair_odds": 1.34,
+    "market_odds": 1.22,
+    "edge": -0.0826,
+    "published_at": "2026-12-11T11:08:40+00:00",
+    "status": "pending",
+    "result": null
+   },
    {
     "market": "double_chance",
     "match_id": "MEX|2026-12-11|Cruz Azul|Guadalajara Chivas",
@@ -141,6 +567,23 @@
     "market_odds": 1.28,
     "edge": -0.0566,
     "published_at": "2026-12-09T02:37:28+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "POL|2026-12-11|Wisla Plock|Rakow",
+    "league": "POL",
+    "kickoff": "2026-12-11T17:00:00+00:00",
+    "home": "Wisla Plock",
+    "away": "Rakow",
+    "selection": "X2",
+    "tier": "extra",
+    "probability": 0.732,
+    "fair_odds": 1.37,
+    "market_odds": 1.25,
+    "edge": -0.0833,
+    "published_at": "2026-12-11T11:08:40+00:00",
     "status": "pending",
     "result": null
    }
