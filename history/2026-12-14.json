@@ -1,0 +1,1317 @@
+{
+ "date": "2026-12-14",
+ "created_at": "2026-12-12T08:45:12+00:00",
+ "updated_at": "2026-12-12T08:45:12+00:00",
+ "fixtures": [
+  {
+   "id": "MEX|2026-12-14|Guadalajara Chivas|Cruz Azul",
+   "league": "MEX",
+   "league_name": "Mexico · Liga MX",
+   "date": "2026-12-14",
+   "kickoff": "2026-12-14T02:07:00+00:00",
+   "home": "Guadalajara Chivas",
+   "away": "Cruz Azul",
+   "expected_goals": [
+    1.54,
+    1.22
+   ],
+   "model_expected_goals": [
+    1.48,
+    1.28
+   ],
+   "rho": -0.0566,
+   "probabilities": {
+    "home": 0.4396,
+    "draw": 0.2649,
+    "away": 0.2955,
+    "over25": 0.5202,
+    "under25": 0.4798,
+    "btts": 0.5599,
+    "btts_over25": 0.4342,
+    "dc_1x": 0.7045,
+    "dc_x2": 0.5604,
+    "dc_12": 0.7351
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1258
+    ],
+    [
+     "2-1",
+     0.0915
+    ],
+    [
+     "1-0",
+     0.0908
+    ]
+   ],
+   "market": {
+    "home": 0.4325,
+    "draw": 0.2887,
+    "away": 0.2788,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.15,
+    "draw": 3.11,
+    "away": 3.21,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    118,
+    131
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-12T08:45:12+00:00"
+  },
+  {
+   "id": "G1|2026-12-14|Kifisia|OFI Crete",
+   "league": "G1",
+   "league_name": "Greece · Super League",
+   "date": "2026-12-14",
+   "kickoff": "2026-12-14T17:00:00+00:00",
+   "home": "Kifisia",
+   "away": "OFI Crete",
+   "expected_goals": [
+    1.42,
+    1.15
+   ],
+   "model_expected_goals": [
+    1.52,
+    1.23
+   ],
+   "rho": -0.1334,
+   "probabilities": {
+    "home": 0.4164,
+    "draw": 0.2959,
+    "away": 0.2877,
+    "over25": 0.4746,
+    "under25": 0.5254,
+    "btts": 0.5352,
+    "btts_over25": 0.3936,
+    "dc_1x": 0.7123,
+    "dc_x2": 0.5836,
+    "dc_12": 0.7041
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1415
+    ],
+    [
+     "0-0",
+     0.093
+    ],
+    [
+     "1-0",
+     0.092
+    ]
+   ],
+   "market": {
+    "home": 0.425,
+    "draw": 0.2779,
+    "away": 0.2971,
+    "over25": 0.4668
+   },
+   "odds": {
+    "home": 2.18,
+    "draw": 3.21,
+    "away": 3.02,
+    "over25": 1.97,
+    "under25": 1.75
+   },
+   "team_matches": [
+    69,
+    97
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-12T08:45:12+00:00"
+  },
+  {
+   "id": "T1|2026-12-14|Gaziantep|Besiktas",
+   "league": "T1",
+   "league_name": "Turkey · Süper Lig",
+   "date": "2026-12-14",
+   "kickoff": "2026-12-14T17:00:00+00:00",
+   "home": "Gaziantep",
+   "away": "Besiktas",
+   "expected_goals": [
+    1.05,
+    2.17
+   ],
+   "model_expected_goals": [
+    1.21,
+    1.59
+   ],
+   "rho": -0.0759,
+   "probabilities": {
+    "home": 0.1672,
+    "draw": 0.2123,
+    "away": 0.6205,
+    "over25": 0.624,
+    "under25": 0.376,
+    "btts": 0.5833,
+    "btts_over25": 0.4852,
+    "dc_1x": 0.3795,
+    "dc_x2": 0.8328,
+    "dc_12": 0.7877
+   },
+   "top_scores": [
+    [
+     "1-2",
+     0.0988
+    ],
+    [
+     "1-1",
+     0.0981
+    ],
+    [
+     "0-2",
+     0.0939
+    ]
+   ],
+   "market": {
+    "home": 0.1533,
+    "draw": 0.1928,
+    "away": 0.6539,
+    "over25": 0.6433
+   },
+   "odds": {
+    "home": 5.48,
+    "draw": 4.45,
+    "away": 1.47,
+    "over25": 1.48,
+    "under25": 2.5
+   },
+   "team_matches": [
+    107,
+    107
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-12T08:45:12+00:00"
+  },
+  {
+   "id": "I1|2026-12-14|Atalanta|Genoa",
+   "league": "I1",
+   "league_name": "Italy · Serie A",
+   "date": "2026-12-14",
+   "kickoff": "2026-12-14T17:30:00+00:00",
+   "home": "Atalanta",
+   "away": "Genoa",
+   "expected_goals": [
+    1.82,
+    1.11
+   ],
+   "model_expected_goals": [
+    1.62,
+    1.03
+   ],
+   "rho": 0.0136,
+   "probabilities": {
+    "home": 0.5407,
+    "draw": 0.2266,
+    "away": 0.2327,
+    "over25": 0.5622,
+    "under25": 0.4378,
+    "btts": 0.5616,
+    "btts_over25": 0.4553,
+    "dc_1x": 0.7673,
+    "dc_x2": 0.4593,
+    "dc_12": 0.7734
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1063
+    ],
+    [
+     "1-0",
+     0.0982
+    ],
+    [
+     "2-1",
+     0.0981
+    ]
+   ],
+   "market": {
+    "home": 0.5374,
+    "draw": 0.2401,
+    "away": 0.2226,
+    "over25": 0.5741
+   },
+   "odds": {
+    "home": 1.79,
+    "draw": 3.81,
+    "away": 4.09,
+    "over25": 1.65,
+    "under25": 2.16
+   },
+   "team_matches": [
+    113,
+    113
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-12T08:45:12+00:00"
+  },
+  {
+   "id": "ROU|2026-12-14|Otelul|Petrolul",
+   "league": "ROU",
+   "league_name": "Romania · Superliga",
+   "date": "2026-12-14",
+   "kickoff": "2026-12-14T17:30:00+00:00",
+   "home": "Otelul",
+   "away": "Petrolul",
+   "expected_goals": [
+    1.3,
+    0.95
+   ],
+   "model_expected_goals": [
+    1.31,
+    0.94
+   ],
+   "rho": 0.0015,
+   "probabilities": {
+    "home": 0.446,
+    "draw": 0.2813,
+    "away": 0.2726,
+    "over25": 0.3908,
+    "under25": 0.6092,
+    "btts": 0.446,
+    "btts_over25": 0.3161,
+    "dc_1x": 0.7274,
+    "dc_x2": 0.554,
+    "dc_12": 0.7187
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1372
+    ],
+    [
+     "1-1",
+     0.13
+    ],
+    [
+     "0-0",
+     0.1052
+    ]
+   ],
+   "market": {
+    "home": 0.4508,
+    "draw": 0.2699,
+    "away": 0.2793,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.06,
+    "draw": 3.28,
+    "away": 3.18,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    117,
+    116
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-12T08:45:12+00:00"
+  },
+  {
+   "id": "POL|2026-12-14|Piast Gliwice|Zaglebie",
+   "league": "POL",
+   "league_name": "Poland · Ekstraklasa",
+   "date": "2026-12-14",
+   "kickoff": "2026-12-14T18:00:00+00:00",
+   "home": "Piast Gliwice",
+   "away": "Zaglebie",
+   "expected_goals": [
+    1.4,
+    1.03
+   ],
+   "model_expected_goals": [
+    1.39,
+    1.04
+   ],
+   "rho": -0.0822,
+   "probabilities": {
+    "home": 0.4415,
+    "draw": 0.2899,
+    "away": 0.2685,
+    "over25": 0.4382,
+    "under25": 0.5618,
+    "btts": 0.4955,
+    "btts_over25": 0.3579,
+    "dc_1x": 0.7315,
+    "dc_x2": 0.5585,
+    "dc_12": 0.7101
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1375
+    ],
+    [
+     "1-0",
+     0.1124
+    ],
+    [
+     "0-0",
+     0.0985
+    ]
+   ],
+   "market": {
+    "home": 0.4553,
+    "draw": 0.2632,
+    "away": 0.2814,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.05,
+    "draw": 3.38,
+    "away": 3.18,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    102,
+    101
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-12T08:45:12+00:00"
+  },
+  {
+   "id": "SP2|2026-12-14|Eldense|Andorra",
+   "league": "SP2",
+   "league_name": "Spain · Segunda División",
+   "date": "2026-12-14",
+   "kickoff": "2026-12-14T19:30:00+00:00",
+   "home": "Eldense",
+   "away": "Andorra",
+   "expected_goals": [
+    1.4,
+    1.24
+   ],
+   "model_expected_goals": [
+    1.41,
+    1.19
+   ],
+   "rho": -0.0124,
+   "probabilities": {
+    "home": 0.4068,
+    "draw": 0.2637,
+    "away": 0.3295,
+    "over25": 0.491,
+    "under25": 0.509,
+    "btts": 0.5363,
+    "btts_over25": 0.4109,
+    "dc_1x": 0.6705,
+    "dc_x2": 0.5932,
+    "dc_12": 0.7363
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1255
+    ],
+    [
+     "1-0",
+     0.0987
+    ],
+    [
+     "2-1",
+     0.0869
+    ]
+   ],
+   "market": {
+    "home": 0.3954,
+    "draw": 0.282,
+    "away": 0.3226,
+    "over25": 0.4924
+   },
+   "odds": {
+    "home": 2.34,
+    "draw": 3.19,
+    "away": 2.82,
+    "over25": 1.88,
+    "under25": 1.83
+   },
+   "team_matches": [
+    82,
+    82
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-12T08:45:12+00:00"
+  },
+  {
+   "id": "F2|2026-12-14|Sochaux|Montpellier",
+   "league": "F2",
+   "league_name": "France · Ligue 2",
+   "date": "2026-12-14",
+   "kickoff": "2026-12-14T19:45:00+00:00",
+   "home": "Sochaux",
+   "away": "Montpellier",
+   "expected_goals": [
+    1.04,
+    1.5
+   ],
+   "model_expected_goals": [
+    0.96,
+    1.33
+   ],
+   "rho": 0.0116,
+   "probabilities": {
+    "home": 0.2646,
+    "draw": 0.2559,
+    "away": 0.4795,
+    "over25": 0.4681,
+    "under25": 0.5319,
+    "btts": 0.5023,
+    "btts_over25": 0.3808,
+    "dc_1x": 0.5205,
+    "dc_x2": 0.7354,
+    "dc_12": 0.7441
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1215
+    ],
+    [
+     "0-1",
+     0.1192
+    ],
+    [
+     "1-2",
+     0.0923
+    ]
+   ],
+   "market": {
+    "home": 0.2538,
+    "draw": 0.2718,
+    "away": 0.4745,
+    "over25": 0.4803
+   },
+   "odds": {
+    "home": 3.48,
+    "draw": 3.27,
+    "away": 1.97,
+    "over25": 1.92,
+    "under25": 1.79
+   },
+   "team_matches": [
+    14,
+    48
+   ],
+   "flags": [
+    "Sochaux new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-12T08:45:12+00:00"
+  },
+  {
+   "id": "I1|2026-12-14|Juventus|Monza",
+   "league": "I1",
+   "league_name": "Italy · Serie A",
+   "date": "2026-12-14",
+   "kickoff": "2026-12-14T19:45:00+00:00",
+   "home": "Juventus",
+   "away": "Monza",
+   "expected_goals": [
+    2.11,
+    0.8
+   ],
+   "model_expected_goals": [
+    1.84,
+    0.94
+   ],
+   "rho": 0.0136,
+   "probabilities": {
+    "home": 0.6771,
+    "draw": 0.191,
+    "away": 0.1319,
+    "over25": 0.5562,
+    "under25": 0.4438,
+    "btts": 0.4829,
+    "btts_over25": 0.3921,
+    "dc_1x": 0.8681,
+    "dc_x2": 0.3229,
+    "dc_12": 0.809
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1212
+    ],
+    [
+     "1-0",
+     0.1162
+    ],
+    [
+     "2-1",
+     0.097
+    ]
+   ],
+   "market": {
+    "home": 0.6908,
+    "draw": 0.1877,
+    "away": 0.1214,
+    "over25": 0.5628
+   },
+   "odds": {
+    "home": 1.41,
+    "draw": 4.73,
+    "away": 7.09,
+    "over25": 1.68,
+    "under25": 2.11
+   },
+   "team_matches": [
+    113,
+    75
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-12T08:45:12+00:00"
+  },
+  {
+   "id": "E0|2026-12-14|Hull|Tottenham",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-14",
+   "kickoff": "2026-12-14T20:00:00+00:00",
+   "home": "Hull",
+   "away": "Tottenham",
+   "expected_goals": [
+    0.99,
+    1.65
+   ],
+   "model_expected_goals": [
+    1.31,
+    1.29
+   ],
+   "rho": -0.0901,
+   "probabilities": {
+    "home": 0.2162,
+    "draw": 0.266,
+    "away": 0.5178,
+    "over25": 0.492,
+    "under25": 0.508,
+    "btts": 0.5186,
+    "btts_over25": 0.3916,
+    "dc_1x": 0.4822,
+    "dc_x2": 0.7838,
+    "dc_12": 0.734
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.127
+    ],
+    [
+     "0-1",
+     0.1071
+    ],
+    [
+     "0-2",
+     0.0971
+    ]
+   ],
+   "market": {
+    "home": 0.1996,
+    "draw": 0.2474,
+    "away": 0.5529,
+    "over25": 0.4985
+   },
+   "odds": {
+    "home": 4.51,
+    "draw": 3.69,
+    "away": 1.74,
+    "over25": 1.87,
+    "under25": 1.86
+   },
+   "team_matches": [
+    14,
+    112
+   ],
+   "flags": [
+    "Hull new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-12T08:45:12+00:00"
+  },
+  {
+   "id": "SP1|2026-12-14|Espanol|Celta",
+   "league": "SP1",
+   "league_name": "Spain · La Liga",
+   "date": "2026-12-14",
+   "kickoff": "2026-12-14T20:00:00+00:00",
+   "home": "Espanol",
+   "away": "Celta",
+   "expected_goals": [
+    1.27,
+    1.19
+   ],
+   "model_expected_goals": [
+    1.3,
+    1.15
+   ],
+   "rho": -0.0251,
+   "probabilities": {
+    "home": 0.3808,
+    "draw": 0.2789,
+    "away": 0.3402,
+    "over25": 0.4453,
+    "under25": 0.5547,
+    "btts": 0.5031,
+    "btts_over25": 0.3707,
+    "dc_1x": 0.6598,
+    "dc_x2": 0.6192,
+    "dc_12": 0.7211
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1324
+    ],
+    [
+     "1-0",
+     0.1056
+    ],
+    [
+     "0-1",
+     0.0984
+    ]
+   ],
+   "market": {
+    "home": 0.3698,
+    "draw": 0.2954,
+    "away": 0.3348,
+    "over25": 0.4455
+   },
+   "odds": {
+    "home": 2.55,
+    "draw": 3.15,
+    "away": 2.8,
+    "over25": 2.07,
+    "under25": 1.7
+   },
+   "team_matches": [
+    91,
+    113
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-12T08:45:12+00:00"
+  },
+  {
+   "id": "P1|2026-12-14|Benfica|Sp Braga",
+   "league": "P1",
+   "league_name": "Portugal · Primeira Liga",
+   "date": "2026-12-14",
+   "kickoff": "2026-12-14T20:15:00+00:00",
+   "home": "Benfica",
+   "away": "Sp Braga",
+   "expected_goals": [
+    2.19,
+    0.94
+   ],
+   "model_expected_goals": [
+    1.92,
+    1.09
+   ],
+   "rho": 0.0506,
+   "probabilities": {
+    "home": 0.6633,
+    "draw": 0.1827,
+    "away": 0.1539,
+    "over25": 0.6063,
+    "under25": 0.3937,
+    "btts": 0.5372,
+    "btts_over25": 0.452,
+    "dc_1x": 0.8461,
+    "dc_x2": 0.3367,
+    "dc_12": 0.8173
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1047
+    ],
+    [
+     "1-0",
+     0.1
+    ],
+    [
+     "2-1",
+     0.0985
+    ]
+   ],
+   "market": {
+    "home": 0.6706,
+    "draw": 0.1933,
+    "away": 0.1361,
+    "over25": 0.6122
+   },
+   "odds": {
+    "home": 1.44,
+    "draw": 4.48,
+    "away": 6.17,
+    "over25": 1.55,
+    "under25": 2.33
+   },
+   "team_matches": [
+    102,
+    102
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-12T08:45:12+00:00"
+  }
+ ],
+ "picks": {
+  "btts_over25": [
+   {
+    "market": "btts_over25",
+    "match_id": "T1|2026-12-14|Gaziantep|Besiktas",
+    "league": "T1",
+    "kickoff": "2026-12-14T17:00:00+00:00",
+    "home": "Gaziantep",
+    "away": "Besiktas",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4852,
+    "fair_odds": 2.06,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "I1|2026-12-14|Atalanta|Genoa",
+    "league": "I1",
+    "kickoff": "2026-12-14T17:30:00+00:00",
+    "home": "Atalanta",
+    "away": "Genoa",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4553,
+    "fair_odds": 2.2,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "P1|2026-12-14|Benfica|Sp Braga",
+    "league": "P1",
+    "kickoff": "2026-12-14T20:15:00+00:00",
+    "home": "Benfica",
+    "away": "Sp Braga",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.452,
+    "fair_odds": 2.21,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "MEX|2026-12-14|Guadalajara Chivas|Cruz Azul",
+    "league": "MEX",
+    "kickoff": "2026-12-14T02:07:00+00:00",
+    "home": "Guadalajara Chivas",
+    "away": "Cruz Azul",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4342,
+    "fair_odds": 2.3,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SP2|2026-12-14|Eldense|Andorra",
+    "league": "SP2",
+    "kickoff": "2026-12-14T19:30:00+00:00",
+    "home": "Eldense",
+    "away": "Andorra",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4109,
+    "fair_odds": 2.43,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "over25": [
+   {
+    "market": "over25",
+    "match_id": "T1|2026-12-14|Gaziantep|Besiktas",
+    "league": "T1",
+    "kickoff": "2026-12-14T17:00:00+00:00",
+    "home": "Gaziantep",
+    "away": "Besiktas",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.624,
+    "fair_odds": 1.6,
+    "market_odds": 1.48,
+    "edge": -0.0765,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "P1|2026-12-14|Benfica|Sp Braga",
+    "league": "P1",
+    "kickoff": "2026-12-14T20:15:00+00:00",
+    "home": "Benfica",
+    "away": "Sp Braga",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.6063,
+    "fair_odds": 1.65,
+    "market_odds": 1.55,
+    "edge": -0.0602,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "I1|2026-12-14|Atalanta|Genoa",
+    "league": "I1",
+    "kickoff": "2026-12-14T17:30:00+00:00",
+    "home": "Atalanta",
+    "away": "Genoa",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5622,
+    "fair_odds": 1.78,
+    "market_odds": 1.65,
+    "edge": -0.0724,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "I1|2026-12-14|Juventus|Monza",
+    "league": "I1",
+    "kickoff": "2026-12-14T19:45:00+00:00",
+    "home": "Juventus",
+    "away": "Monza",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5562,
+    "fair_odds": 1.8,
+    "market_odds": 1.68,
+    "edge": -0.0655,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "MEX|2026-12-14|Guadalajara Chivas|Cruz Azul",
+    "league": "MEX",
+    "kickoff": "2026-12-14T02:07:00+00:00",
+    "home": "Guadalajara Chivas",
+    "away": "Cruz Azul",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5202,
+    "fair_odds": 1.92,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "btts": [
+   {
+    "market": "btts",
+    "match_id": "T1|2026-12-14|Gaziantep|Besiktas",
+    "league": "T1",
+    "kickoff": "2026-12-14T17:00:00+00:00",
+    "home": "Gaziantep",
+    "away": "Besiktas",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5833,
+    "fair_odds": 1.71,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "I1|2026-12-14|Atalanta|Genoa",
+    "league": "I1",
+    "kickoff": "2026-12-14T17:30:00+00:00",
+    "home": "Atalanta",
+    "away": "Genoa",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5616,
+    "fair_odds": 1.78,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "MEX|2026-12-14|Guadalajara Chivas|Cruz Azul",
+    "league": "MEX",
+    "kickoff": "2026-12-14T02:07:00+00:00",
+    "home": "Guadalajara Chivas",
+    "away": "Cruz Azul",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5599,
+    "fair_odds": 1.79,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "P1|2026-12-14|Benfica|Sp Braga",
+    "league": "P1",
+    "kickoff": "2026-12-14T20:15:00+00:00",
+    "home": "Benfica",
+    "away": "Sp Braga",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5372,
+    "fair_odds": 1.86,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SP2|2026-12-14|Eldense|Andorra",
+    "league": "SP2",
+    "kickoff": "2026-12-14T19:30:00+00:00",
+    "home": "Eldense",
+    "away": "Andorra",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5363,
+    "fair_odds": 1.86,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "G1|2026-12-14|Kifisia|OFI Crete",
+    "league": "G1",
+    "kickoff": "2026-12-14T17:00:00+00:00",
+    "home": "Kifisia",
+    "away": "OFI Crete",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5352,
+    "fair_odds": 1.87,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E0|2026-12-14|Hull|Tottenham",
+    "league": "E0",
+    "kickoff": "2026-12-14T20:00:00+00:00",
+    "home": "Hull",
+    "away": "Tottenham",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5186,
+    "fair_odds": 1.93,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SP1|2026-12-14|Espanol|Celta",
+    "league": "SP1",
+    "kickoff": "2026-12-14T20:00:00+00:00",
+    "home": "Espanol",
+    "away": "Celta",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5031,
+    "fair_odds": 1.99,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "F2|2026-12-14|Sochaux|Montpellier",
+    "league": "F2",
+    "kickoff": "2026-12-14T19:45:00+00:00",
+    "home": "Sochaux",
+    "away": "Montpellier",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5023,
+    "fair_odds": 1.99,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "double_chance": [
+   {
+    "market": "double_chance",
+    "match_id": "I1|2026-12-14|Juventus|Monza",
+    "league": "I1",
+    "kickoff": "2026-12-14T19:45:00+00:00",
+    "home": "Juventus",
+    "away": "Monza",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8681,
+    "fair_odds": 1.15,
+    "market_odds": 1.09,
+    "edge": -0.0571,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "P1|2026-12-14|Benfica|Sp Braga",
+    "league": "P1",
+    "kickoff": "2026-12-14T20:15:00+00:00",
+    "home": "Benfica",
+    "away": "Sp Braga",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8461,
+    "fair_odds": 1.18,
+    "market_odds": 1.09,
+    "edge": -0.078,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "T1|2026-12-14|Gaziantep|Besiktas",
+    "league": "T1",
+    "kickoff": "2026-12-14T17:00:00+00:00",
+    "home": "Gaziantep",
+    "away": "Besiktas",
+    "selection": "X2",
+    "tier": "strong",
+    "probability": 0.8328,
+    "fair_odds": 1.2,
+    "market_odds": 1.1,
+    "edge": -0.0798,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E0|2026-12-14|Hull|Tottenham",
+    "league": "E0",
+    "kickoff": "2026-12-14T20:00:00+00:00",
+    "home": "Hull",
+    "away": "Tottenham",
+    "selection": "X2",
+    "tier": "extra",
+    "probability": 0.7838,
+    "fair_odds": 1.28,
+    "market_odds": 1.18,
+    "edge": -0.0732,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "I1|2026-12-14|Atalanta|Genoa",
+    "league": "I1",
+    "kickoff": "2026-12-14T17:30:00+00:00",
+    "home": "Atalanta",
+    "away": "Genoa",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7734,
+    "fair_odds": 1.29,
+    "market_odds": 1.25,
+    "edge": -0.0371,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "F2|2026-12-14|Sochaux|Montpellier",
+    "league": "F2",
+    "kickoff": "2026-12-14T19:45:00+00:00",
+    "home": "Sochaux",
+    "away": "Montpellier",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7441,
+    "fair_odds": 1.34,
+    "market_odds": 1.26,
+    "edge": -0.064,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SP2|2026-12-14|Eldense|Andorra",
+    "league": "SP2",
+    "kickoff": "2026-12-14T19:30:00+00:00",
+    "home": "Eldense",
+    "away": "Andorra",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7363,
+    "fair_odds": 1.36,
+    "market_odds": 1.28,
+    "edge": -0.0584,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "MEX|2026-12-14|Guadalajara Chivas|Cruz Azul",
+    "league": "MEX",
+    "kickoff": "2026-12-14T02:07:00+00:00",
+    "home": "Guadalajara Chivas",
+    "away": "Cruz Azul",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7351,
+    "fair_odds": 1.36,
+    "market_odds": 1.29,
+    "edge": -0.0535,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "POL|2026-12-14|Piast Gliwice|Zaglebie",
+    "league": "POL",
+    "kickoff": "2026-12-14T18:00:00+00:00",
+    "home": "Piast Gliwice",
+    "away": "Zaglebie",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7315,
+    "fair_odds": 1.37,
+    "market_odds": 1.28,
+    "edge": -0.0666,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "ROU|2026-12-14|Otelul|Petrolul",
+    "league": "ROU",
+    "kickoff": "2026-12-14T17:30:00+00:00",
+    "home": "Otelul",
+    "away": "Petrolul",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7274,
+    "fair_odds": 1.37,
+    "market_odds": 1.27,
+    "edge": -0.0797,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SP1|2026-12-14|Espanol|Celta",
+    "league": "SP1",
+    "kickoff": "2026-12-14T20:00:00+00:00",
+    "home": "Espanol",
+    "away": "Celta",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7211,
+    "fair_odds": 1.39,
+    "market_odds": 1.33,
+    "edge": -0.0377,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "G1|2026-12-14|Kifisia|OFI Crete",
+    "league": "G1",
+    "kickoff": "2026-12-14T17:00:00+00:00",
+    "home": "Kifisia",
+    "away": "OFI Crete",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7123,
+    "fair_odds": 1.4,
+    "market_odds": 1.3,
+    "edge": -0.0752,
+    "published_at": "2026-12-12T08:45:12+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ]
+ },
+ "notified": []
+}

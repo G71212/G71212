@@ -1,39 +1,10 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-11 22:01 UTC · kick-off times in UTC_
+_Generated 2026-12-12 08:45 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
 _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below the usual confidence bar_
-
-## Thursday 10 December 2026
-
-1 matches analysed across 1 leagues.
-
-### 🔥 BTTS & Over 2.5
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 20:00 | England · League One | Leicester vs Sheffield Weds | BTTS & Over 2.5 | 51% ★ | 1.96 | - |  |
-
-### ⚽ Over 2.5 Goals
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 20:00 | England · League One | Leicester vs Sheffield Weds | Over 2.5 | 62% ★ | 1.60 | 1.49 |  |
-
-### 🎯 Both Teams To Score
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 20:00 | England · League One | Leicester vs Sheffield Weds | BTTS Yes | 61% ★ | 1.64 | - |  |
-
-### 🛡️ Double Chance
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 20:00 | England · League One | Leicester vs Sheffield Weds | 12 | 78% ☆ | 1.28 | 1.20 |  |
-
 
 ## Friday 11 December 2026
 
@@ -388,15 +359,71 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 04:00 | Japan · J1 League | Yokohama F. Marinos vs V-Varen Nagasaki | 1X | 80% ☆ | 1.26 | 1.17 |  |
 | 16:00 | Norway · Eliteserien | Sandefjord vs Valerenga | 12 | 80% ☆ | 1.26 | 1.15 |  |
 
+
+## Monday 14 December 2026
+
+12 matches analysed across 11 leagues.
+
+### 🔥 BTTS & Over 2.5
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 17:00 | Turkey · Süper Lig | Gaziantep vs Besiktas | BTTS & Over 2.5 | 49% ☆ | 2.06 | - |  |
+| 17:30 | Italy · Serie A | Atalanta vs Genoa | BTTS & Over 2.5 | 46% ☆ | 2.20 | - |  |
+| 20:15 | Portugal · Primeira Liga | Benfica vs Sp Braga | BTTS & Over 2.5 | 45% ☆ | 2.21 | - |  |
+| 02:07 | Mexico · Liga MX | Guadalajara Chivas vs Cruz Azul | BTTS & Over 2.5 | 43% ☆ | 2.30 | - |  |
+| 19:30 | Spain · Segunda División | Eldense vs Andorra | BTTS & Over 2.5 | 41% ☆ | 2.43 | - |  |
+
+### ⚽ Over 2.5 Goals
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 17:00 | Turkey · Süper Lig | Gaziantep vs Besiktas | Over 2.5 | 62% ★ | 1.60 | 1.48 |  |
+| 20:15 | Portugal · Primeira Liga | Benfica vs Sp Braga | Over 2.5 | 61% ☆ | 1.65 | 1.55 |  |
+| 17:30 | Italy · Serie A | Atalanta vs Genoa | Over 2.5 | 56% ☆ | 1.78 | 1.65 |  |
+| 19:45 | Italy · Serie A | Juventus vs Monza | Over 2.5 | 56% ☆ | 1.80 | 1.68 |  |
+| 02:07 | Mexico · Liga MX | Guadalajara Chivas vs Cruz Azul | Over 2.5 | 52% ☆ | 1.92 | - |  |
+
+### 🎯 Both Teams To Score
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 17:00 | Turkey · Süper Lig | Gaziantep vs Besiktas | BTTS Yes | 58% ☆ | 1.71 | - |  |
+| 17:30 | Italy · Serie A | Atalanta vs Genoa | BTTS Yes | 56% ☆ | 1.78 | - |  |
+| 02:07 | Mexico · Liga MX | Guadalajara Chivas vs Cruz Azul | BTTS Yes | 56% ☆ | 1.79 | - |  |
+| 20:15 | Portugal · Primeira Liga | Benfica vs Sp Braga | BTTS Yes | 54% ☆ | 1.86 | - |  |
+| 19:30 | Spain · Segunda División | Eldense vs Andorra | BTTS Yes | 54% ☆ | 1.86 | - |  |
+| 17:00 | Greece · Super League | Kifisia vs OFI Crete | BTTS Yes | 54% ☆ | 1.87 | - |  |
+| 20:00 | England · Premier League | Hull vs Tottenham | BTTS Yes | 52% ☆ | 1.93 | - |  |
+| 20:00 | Spain · La Liga | Espanol vs Celta | BTTS Yes | 50% ☆ | 1.99 | - |  |
+| 19:45 | France · Ligue 2 | Sochaux vs Montpellier | BTTS Yes | 50% ☆ | 1.99 | - |  |
+
+### 🛡️ Double Chance
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 19:45 | Italy · Serie A | Juventus vs Monza | 1X | 87% ★★ | 1.15 | 1.09 |  |
+| 20:15 | Portugal · Primeira Liga | Benfica vs Sp Braga | 1X | 85% ★ | 1.18 | 1.09 |  |
+| 17:00 | Turkey · Süper Lig | Gaziantep vs Besiktas | X2 | 83% ★ | 1.20 | 1.10 |  |
+| 20:00 | England · Premier League | Hull vs Tottenham | X2 | 78% ☆ | 1.28 | 1.18 |  |
+| 17:30 | Italy · Serie A | Atalanta vs Genoa | 12 | 77% ☆ | 1.29 | 1.25 |  |
+| 19:45 | France · Ligue 2 | Sochaux vs Montpellier | 12 | 74% ☆ | 1.34 | 1.26 |  |
+| 19:30 | Spain · Segunda División | Eldense vs Andorra | 12 | 74% ☆ | 1.36 | 1.28 |  |
+| 02:07 | Mexico · Liga MX | Guadalajara Chivas vs Cruz Azul | 12 | 74% ☆ | 1.36 | 1.29 |  |
+| 18:00 | Poland · Ekstraklasa | Piast Gliwice vs Zaglebie | 1X | 73% ☆ | 1.37 | 1.28 |  |
+| 17:30 | Romania · Superliga | Otelul vs Petrolul | 1X | 73% ☆ | 1.37 | 1.27 |  |
+| 20:00 | Spain · La Liga | Espanol vs Celta | 12 | 72% ☆ | 1.39 | 1.33 |  |
+| 17:00 | Greece · Super League | Kifisia vs OFI Crete | 1X | 71% ☆ | 1.40 | 1.30 |  |
+
 ## 📊 Track record
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
-| 🔒 Bankers | 21/25 (84%), ROI -9% | 83/92 (90%), ROI -4% | 222/248 (90%), ROI -5% |
-| BTTS & Over 2.5 | 45/87 (52%) | 160/292 (55%) | 412/749 (55%) |
-| Over 2.5 Goals | 55/87 (63%), ROI -8% | 197/296 (67%), ROI -3% | 508/756 (67%), ROI -4% |
-| Both Teams To Score | 61/94 (65%) | 197/313 (63%) | 493/786 (63%) |
-| Double Chance | 80/102 (78%), ROI -11% | 280/342 (82%), ROI -7% | 729/869 (84%), ROI -5% |
+| 🔒 Bankers | 8/8 (100%), ROI +3% | 83/92 (90%), ROI -4% | 222/248 (90%), ROI -5% |
+| BTTS & Over 2.5 | 29/58 (50%) | 160/292 (55%) | 412/749 (55%) |
+| Over 2.5 Goals | 37/59 (63%), ROI -8% | 197/296 (67%), ROI -3% | 508/756 (67%), ROI -4% |
+| Both Teams To Score | 38/63 (60%) | 197/313 (63%) | 493/786 (63%) |
+| Double Chance | 60/69 (87%), ROI +0% | 280/342 (82%), ROI -7% | 729/869 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
