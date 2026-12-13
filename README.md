@@ -1,58 +1,16 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-12 20:48 UTC · kick-off times in UTC_
+_Generated 2026-12-13 06:51 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
 _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below the usual confidence bar_
 
-## Friday 11 December 2026
-
-5 matches analysed across 4 leagues.
-
-**Results:** ✅ 4 won · ❌ 0 lost · 11 pending
-
-### 🔥 BTTS & Over 2.5
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 18:30 | Austria · Bundesliga | A. Lustenau vs Hartberg | BTTS & Over 2.5 | 49% ☆ | 2.05 | - |  |
-| 02:00 | Mexico · Liga MX | Cruz Azul vs Guadalajara Chivas | BTTS & Over 2.5 | 44% ☆ | 2.28 | - | ✅ 2-1 |
-| 17:00 | Poland · Ekstraklasa | Wisla Plock vs Rakow | BTTS & Over 2.5 | 40% ☆ | 2.48 | - |  |
-
-### ⚽ Over 2.5 Goals
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 18:30 | Austria · Bundesliga | A. Lustenau vs Hartberg | Over 2.5 | 59% ☆ | 1.71 | - |  |
-| 02:00 | Mexico · Liga MX | Cruz Azul vs Guadalajara Chivas | Over 2.5 | 53% ☆ | 1.90 | - | ✅ 2-1 |
-| 18:00 | Romania · Superliga | U. Cluj vs CFR Cluj | Over 2.5 | 50% ☆ | 1.99 | - |  |
-
-### 🎯 Both Teams To Score
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 18:30 | Austria · Bundesliga | A. Lustenau vs Hartberg | BTTS Yes | 61% ★ | 1.65 | - |  |
-| 02:00 | Mexico · Liga MX | Cruz Azul vs Guadalajara Chivas | BTTS Yes | 56% ☆ | 1.78 | - | ✅ 2-1 |
-| 17:00 | Poland · Ekstraklasa | Wisla Plock vs Rakow | BTTS Yes | 54% ☆ | 1.87 | - |  |
-| 19:30 | Poland · Ekstraklasa | Legia vs Pogon Szczecin | BTTS Yes | 53% ☆ | 1.90 | - |  |
-
-### 🛡️ Double Chance
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 18:00 | Romania · Superliga | U. Cluj vs CFR Cluj | 1X | 85% ★ | 1.18 | 1.08 |  |
-| 19:30 | Poland · Ekstraklasa | Legia vs Pogon Szczecin | 1X | 76% ☆ | 1.31 | 1.21 |  |
-| 18:30 | Austria · Bundesliga | A. Lustenau vs Hartberg | 12 | 75% ☆ | 1.34 | 1.22 |  |
-| 02:00 | Mexico · Liga MX | Cruz Azul vs Guadalajara Chivas | 12 | 74% ☆ | 1.36 | 1.28 | ✅ 2-1 |
-| 17:00 | Poland · Ekstraklasa | Wisla Plock vs Rakow | X2 | 73% ☆ | 1.37 | 1.25 |  |
-
-
 ## Saturday 12 December 2026
 
 119 matches analysed across 28 leagues.
 
-**Results:** ✅ 29 won · ❌ 4 lost · 77 pending
+**Results:** ✅ 33 won · ❌ 6 lost · 71 pending
 
 ### 🔒 Bankers: the day's safest tips
 
@@ -67,7 +25,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 15:00 | Alloa vs Ross County | Double Chance | X2 | 89% | 1.12 |  |
 | 12:00 | Hertha vs Darmstadt | Double Chance | 1X | 88% | 1.13 |  |
 | 17:30 | Malaga vs Barcelona | Over 2.5 Goals | Over 2.5 | 80% | 1.25 | ✅ 0-6 |
-| 20:00 | Betis vs Santander | Over 2.5 Goals | Over 2.5 | 76% | 1.32 |  |
+| 20:00 | Betis vs Santander | Over 2.5 Goals | Over 2.5 | 76% | 1.32 | ❌ 1-1 |
 
 ### 🔥 BTTS & Over 2.5
 
@@ -75,7 +33,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 |---|---|---|---|---|---|---|---|
 | 15:00 | England · Championship | Cardiff vs Southampton | BTTS & Over 2.5 | 61% ★★★ | 1.64 | - | ✅ 4-1 |
 | 17:30 | Germany · Bundesliga | M'gladbach vs Ein Frankfurt | BTTS & Over 2.5 | 61% ★★★ | 1.65 | - | ✅ 2-2 |
-| 20:00 | Spain · La Liga | Betis vs Santander | BTTS & Over 2.5 | 60% ★★★ | 1.66 | - |  |
+| 20:00 | Spain · La Liga | Betis vs Santander | BTTS & Over 2.5 | 60% ★★★ | 1.66 | - | ❌ 1-1 |
 | 14:30 | Germany · Bundesliga | FC Koln vs RB Leipzig | BTTS & Over 2.5 | 59% ★★ | 1.69 | - | ✅ 4-1 |
 | 15:00 | Scotland · League Two | Spartans vs Stirling | BTTS & Over 2.5 | 58% ★★ | 1.72 | - |  |
 | 17:45 | Netherlands · Eredivisie | Heerenveen vs Go Ahead Eagles | BTTS & Over 2.5 | 58% ★★ | 1.74 | - | ❌ 3-0 |
@@ -92,7 +50,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 12:00 | Germany · 2. Bundesliga | Braunschweig vs Karlsruhe | BTTS & Over 2.5 | 50% ★ | 1.99 | - |  |
 | 15:30 | Netherlands · Eredivisie | Utrecht vs For Sittard | BTTS & Over 2.5 | 50% ★ | 1.99 | - | ❌ 1-0 |
 | 19:30 | Switzerland · Super League | Young Boys vs Lausanne | BTTS & Over 2.5 | 50% ★ | 1.99 | - |  |
-| 19:45 | France · Ligue 1 | Nice vs Lens | BTTS & Over 2.5 | 50% ★ | 1.99 | - |  |
+| 19:45 | France · Ligue 1 | Nice vs Lens | BTTS & Over 2.5 | 50% ★ | 1.99 | - | ✅ 1-2 |
 | 17:00 | Switzerland · Super League | Zurich vs Grasshoppers | BTTS & Over 2.5 | 50% ☆ | 2.00 | - |  |
 | 23:30 | USA · MLS | New England Revolution vs Charlotte | BTTS & Over 2.5 | 47% ☆ | 2.11 | - |  |
 | 16:30 | Poland · Ekstraklasa | Motor Lublin vs Widzew Lodz | BTTS & Over 2.5 | 45% ☆ | 2.22 | - |  |
@@ -104,7 +62,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 17:30 | Spain · La Liga | Malaga vs Barcelona | Over 2.5 | 80% 🔒 | 1.25 | 1.20 | ✅ 0-6 |
-| 20:00 | Spain · La Liga | Betis vs Santander | Over 2.5 | 76% 🔒 | 1.32 | 1.26 |  |
+| 20:00 | Spain · La Liga | Betis vs Santander | Over 2.5 | 76% 🔒 | 1.32 | 1.26 | ❌ 1-1 |
 | 15:00 | Scotland · League Two | Spartans vs Stirling | Over 2.5 | 70% ★★ | 1.43 | 1.34 |  |
 | 15:00 | England · Championship | Cardiff vs Southampton | Over 2.5 | 70% ★★ | 1.43 | 1.35 | ✅ 4-1 |
 | 14:30 | Germany · Bundesliga | Stuttgart vs Union Berlin | Over 2.5 | 70% ★★ | 1.43 | 1.36 | ✅ 2-1 |
@@ -137,7 +95,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 17:30 | Germany · Bundesliga | M'gladbach vs Ein Frankfurt | BTTS Yes | 70% ★★★ | 1.43 | - | ✅ 2-2 |
 | 15:00 | England · Championship | Cardiff vs Southampton | BTTS Yes | 70% ★★ | 1.43 | - | ✅ 4-1 |
 | 14:30 | Germany · Bundesliga | FC Koln vs RB Leipzig | BTTS Yes | 68% ★★ | 1.46 | - | ✅ 4-1 |
-| 20:00 | Spain · La Liga | Betis vs Santander | BTTS Yes | 67% ★★ | 1.50 | - |  |
+| 20:00 | Spain · La Liga | Betis vs Santander | BTTS Yes | 67% ★★ | 1.50 | - | ✅ 1-1 |
 | 15:00 | Scotland · League Two | Spartans vs Stirling | BTTS Yes | 67% ★★ | 1.50 | - |  |
 | 17:45 | Netherlands · Eredivisie | Heerenveen vs Go Ahead Eagles | BTTS Yes | 66% ★★ | 1.50 | - | ❌ 3-0 |
 | 15:00 | England · League One | Peterboro vs Barnsley | BTTS Yes | 66% ★★ | 1.52 | - |  |
@@ -151,7 +109,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 13:45 | Poland · Ekstraklasa | Wieczysta Krakow vs Radomiak Radom | BTTS Yes | 62% ★ | 1.62 | - |  |
 | 12:00 | Germany · 2. Bundesliga | Braunschweig vs Karlsruhe | BTTS Yes | 62% ★ | 1.63 | - |  |
 | 15:00 | Scotland · League One | Cove Rangers vs Queen of Sth | BTTS Yes | 61% ★ | 1.63 | - |  |
-| 19:45 | France · Ligue 1 | Nice vs Lens | BTTS Yes | 61% ★ | 1.63 | - |  |
+| 19:45 | France · Ligue 1 | Nice vs Lens | BTTS Yes | 61% ★ | 1.63 | - | ✅ 1-2 |
 | 15:00 | Scotland · League One | Montrose vs Airdrie Utd | BTTS Yes | 61% ★ | 1.63 | - |  |
 | 14:30 | Germany · Bundesliga | Stuttgart vs Union Berlin | BTTS Yes | 61% ★ | 1.64 | - | ✅ 2-1 |
 | 17:00 | Switzerland · Super League | Zurich vs Grasshoppers | BTTS Yes | 61% ★ | 1.65 | - |  |
@@ -183,7 +141,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 15:00 | England · League One | Bradford vs AFC Wimbledon | 1X | 86% ★★ | 1.16 | 1.08 |  |
 | 16:15 | France · Ligue 1 | Paris SG vs Paris FC | 1X | 86% ★★ | 1.17 | 1.10 | ✅ 2-0 |
 | 15:00 | England · Championship | Wolves vs Millwall | 1X | 85% ★★ | 1.17 | 1.09 | ✅ 1-1 |
-| 20:00 | Spain · La Liga | Betis vs Santander | 1X | 85% ★ | 1.18 | 1.11 |  |
+| 20:00 | Spain · La Liga | Betis vs Santander | 1X | 85% ★ | 1.18 | 1.11 | ✅ 1-1 |
 | 15:00 | England · League One | Luton vs Wigan | 1X | 84% ★ | 1.18 | 1.10 |  |
 | 12:30 | England · Championship | Preston vs Middlesbrough | X2 | 84% ★ | 1.19 | 1.10 | ✅ 1-3 |
 | 17:00 | Switzerland · Super League | St. Gallen vs Vaduz | 1X | 83% ★ | 1.21 | 1.13 |  |
@@ -417,15 +375,20 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 20:00 | Spain · La Liga | Espanol vs Celta | 12 | 72% ☆ | 1.39 | 1.33 |  |
 | 17:00 | Greece · Super League | Kifisia vs OFI Crete | 1X | 71% ☆ | 1.40 | 1.30 |  |
 
+
+## Tuesday 15 December 2026
+
+_No upcoming matches in the published fixtures for this day._
+
 ## 📊 Track record
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
-| 🔒 Bankers | 10/10 (100%), ROI +5% | 85/94 (90%), ROI -3% | 224/250 (90%), ROI -5% |
-| BTTS & Over 2.5 | 36/67 (54%) | 167/301 (55%) | 419/758 (55%) |
-| Over 2.5 Goals | 46/69 (67%), ROI -2% | 206/306 (67%), ROI -2% | 517/766 (67%), ROI -3% |
-| Both Teams To Score | 45/71 (63%) | 204/321 (64%) | 500/794 (63%) |
-| Double Chance | 66/75 (88%), ROI +1% | 286/348 (82%), ROI -6% | 735/875 (84%), ROI -5% |
+| 🔒 Bankers | 3/4 (75%), ROI -19% | 85/95 (89%), ROI -4% | 224/251 (89%), ROI -6% |
+| BTTS & Over 2.5 | 23/43 (53%) | 168/303 (55%) | 420/760 (55%) |
+| Over 2.5 Goals | 26/43 (60%), ROI -6% | 206/307 (67%), ROI -2% | 517/767 (67%), ROI -4% |
+| Both Teams To Score | 32/48 (67%) | 206/323 (64%) | 502/796 (63%) |
+| Double Chance | 42/51 (82%), ROI -3% | 287/349 (82%), ROI -6% | 736/876 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 

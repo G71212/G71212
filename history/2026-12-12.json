@@ -7152,8 +7152,12 @@
     100
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    1,
+    0
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "F1|2026-12-12|Brest|Troyes",
@@ -7218,8 +7222,12 @@
    "flags": [
     "Troyes new to league"
    ],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    0,
+    1
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "F1|2026-12-12|Le Havre|Le Mans",
@@ -7284,8 +7292,12 @@
    "flags": [
     "Le Mans new to league"
    ],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    2,
+    0
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "F1|2026-12-12|Nice|Lens",
@@ -7348,8 +7360,12 @@
     100
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    1,
+    2
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "I1|2026-12-12|Como|Bologna",
@@ -7412,8 +7428,12 @@
     113
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    2,
+    1
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "N1|2026-12-12|Zwolle|Excelsior",
@@ -7476,8 +7496,12 @@
     67
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    0,
+    2
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "SP1|2026-12-12|Betis|Santander",
@@ -7542,8 +7566,12 @@
    "flags": [
     "Santander new to league"
    ],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    1,
+    1
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "SP2|2026-12-12|Las Palmas|Celta B",
@@ -7672,8 +7700,12 @@
     102
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    0,
+    4
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "ARG|2026-12-12|Rosario Central|River Plate",
@@ -7862,8 +7894,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     1,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "btts_over25",
@@ -8179,8 +8215,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     1,
+     2
+    ],
+    "provisional": true
    },
    {
     "market": "btts_over25",
@@ -8304,8 +8344,12 @@
     "market_odds": 1.26,
     "edge": -0.0476,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     1,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "over25",
@@ -8830,8 +8874,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     1,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "btts",
@@ -9084,8 +9132,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     1,
+     2
+    ],
+    "provisional": true
    },
    {
     "market": "btts",
@@ -9569,8 +9621,12 @@
     "market_odds": 1.11,
     "edge": -0.0562,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     1,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "double_chance",
