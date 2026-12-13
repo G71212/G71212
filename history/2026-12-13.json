@@ -1,7 +1,7 @@
 {
  "date": "2026-12-13",
  "created_at": "2026-12-11T08:31:52+00:00",
- "updated_at": "2026-12-13T09:16:54+00:00",
+ "updated_at": "2026-12-13T19:59:09+00:00",
  "fixtures": [
   {
    "id": "USA|2026-12-13|Vancouver Whitecaps|St. Louis City",
@@ -646,8 +646,12 @@
     49
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    4,
+    1
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "POL|2026-12-13|Korona Kielce|Jagiellonia",
@@ -774,8 +778,12 @@
     113
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    2,
+    1
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "B1|2026-12-13|Anderlecht|Charleroi",
@@ -1098,8 +1106,12 @@
     113
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    2,
+    2
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "SP2|2026-12-13|Eibar|Sp Gijon",
@@ -1546,8 +1558,12 @@
     102
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    6,
+    5
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "N1|2026-12-13|Willem II|Den Haag",
@@ -1612,8 +1628,12 @@
    "flags": [
     "Den Haag new to league"
    ],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    0,
+    0
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "POL|2026-12-13|Cracovia|Lech Poznan",
@@ -1740,8 +1760,12 @@
     112
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    4,
+    1
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "E0|2026-12-13|Brighton|Everton",
@@ -1804,8 +1828,12 @@
     112
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    2,
+    1
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "E0|2026-12-13|Sunderland|Nott'm Forest",
@@ -1868,8 +1896,12 @@
     112
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    2,
+    2
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-12-13|Lincoln|Norwich",
@@ -1934,8 +1966,12 @@
    "flags": [
     "Lincoln new to league"
    ],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    2,
+    2
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "F1|2026-12-13|Lorient|Lille",
@@ -1998,8 +2034,12 @@
     100
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    2,
+    0
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "I1|2026-12-13|Inter|Torino",
@@ -2062,8 +2102,12 @@
     113
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    3,
+    3
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "I2|2026-12-13|Cremonese|Carrarese",
@@ -2322,8 +2366,12 @@
     100
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    1,
+    4
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "B1|2026-12-13|Club Brugge|Westerlo",
@@ -2580,8 +2628,12 @@
    "flags": [
     "La Coruna new to league"
    ],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    1,
+    1
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "SP2|2026-12-13|Granada|Girona",
@@ -2710,8 +2762,12 @@
     81
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    0,
+    1
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "P1|2026-12-13|Moreirense|Famalicao",
@@ -2774,8 +2830,12 @@
     102
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    2,
+    2
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "SWZ|2026-12-13|Lugano|Thun",
@@ -2966,8 +3026,12 @@
     102
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    0,
+    1
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "ROU|2026-12-13|FC Voluntari|Dinamo Bucuresti",
@@ -3738,8 +3802,12 @@
     100
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    4,
+    2
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "I2|2026-12-13|Avellino|Empoli",
@@ -3866,8 +3934,12 @@
     101
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    3,
+    1
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "E0|2026-12-13|Coventry|Aston Villa",
@@ -3932,8 +4004,12 @@
    "flags": [
     "Coventry new to league"
    ],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    0,
+    6
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "POL|2026-12-13|GKS Katowice|Wisla",
@@ -4126,8 +4202,12 @@
     113
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    1,
+    0
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "B1|2026-12-13|Mechelen|St. Gilloise",
@@ -4318,8 +4398,12 @@
     113
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-11T22:01:14+00:00"
+   "result": [
+    2,
+    0
+   ],
+   "predicted_at": "2026-12-11T22:01:14+00:00",
+   "provisional": true
   },
   {
    "id": "SP2|2026-12-13|Cordoba|Castellon",
@@ -5238,8 +5322,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     3,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "btts_over25",
@@ -5306,8 +5394,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     6,
+     5
+    ],
+    "provisional": true
    },
    {
     "market": "btts_over25",
@@ -5323,8 +5415,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     0,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "btts_over25",
@@ -5527,8 +5623,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     4,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "btts_over25",
@@ -5544,8 +5644,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     4,
+     2
+    ],
+    "provisional": true
    },
    {
     "market": "btts_over25",
@@ -5733,8 +5837,12 @@
     "market_odds": 1.17,
     "edge": -0.0365,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     4,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "over25",
@@ -5801,8 +5909,12 @@
     "market_odds": 1.28,
     "edge": -0.0338,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     3,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "over25",
@@ -5852,8 +5964,12 @@
     "market_odds": 1.34,
     "edge": -0.0527,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     0,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "over25",
@@ -5920,8 +6036,12 @@
     "market_odds": 1.37,
     "edge": -0.0506,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     3,
+     3
+    ],
+    "provisional": true
    },
    {
     "market": "over25",
@@ -5937,8 +6057,12 @@
     "market_odds": 1.39,
     "edge": -0.0473,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     6,
+     5
+    ],
+    "provisional": true
    },
    {
     "market": "over25",
@@ -6228,8 +6352,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     3,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "btts",
@@ -6279,8 +6407,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     6,
+     5
+    ],
+    "provisional": true
    },
    {
     "market": "btts",
@@ -6313,8 +6445,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     0,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "btts",
@@ -6483,8 +6619,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     4,
+     2
+    ],
+    "provisional": true
    },
    {
     "market": "btts",
@@ -6551,8 +6691,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     0,
+     0
+    ],
+    "provisional": true
    },
    {
     "market": "btts",
@@ -6757,8 +6901,12 @@
     "market_odds": 0.99,
     "edge": -0.0526,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     4,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "double_chance",
@@ -6876,8 +7024,12 @@
     "market_odds": 1.04,
     "edge": -0.0527,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     3,
+     3
+    ],
+    "provisional": true
    },
    {
     "market": "double_chance",
@@ -6893,8 +7045,12 @@
     "market_odds": 1.05,
     "edge": -0.0573,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     2,
+     2
+    ],
+    "provisional": true
    },
    {
     "market": "double_chance",
@@ -7012,8 +7168,12 @@
     "market_odds": 1.14,
     "edge": -0.0523,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     4,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "double_chance",
@@ -7029,8 +7189,12 @@
     "market_odds": 1.12,
     "edge": -0.0661,
     "published_at": "2026-12-11T22:01:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     2,
+     0
+    ],
+    "provisional": true
    },
    {
     "market": "double_chance",
