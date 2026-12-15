@@ -1,13 +1,529 @@
 {
  "date": "2026-12-16",
  "created_at": "2026-12-14T07:02:28+00:00",
- "updated_at": "2026-12-14T22:47:22+00:00",
- "fixtures": [],
+ "updated_at": "2026-12-15T13:18:05+00:00",
+ "fixtures": [
+  {
+   "id": "JPN|2026-12-16|Gamba Osaka|Kashiwa Reysol",
+   "league": "JPN",
+   "league_name": "Japan · J1 League",
+   "date": "2026-12-16",
+   "kickoff": "2026-12-16T10:00:00+00:00",
+   "home": "Gamba Osaka",
+   "away": "Kashiwa Reysol",
+   "expected_goals": [
+    1.08,
+    1.56
+   ],
+   "model_expected_goals": [
+    1.26,
+    1.38
+   ],
+   "rho": 0.0027,
+   "probabilities": {
+    "home": 0.2647,
+    "draw": 0.2525,
+    "away": 0.4828,
+    "over25": 0.491,
+    "under25": 0.509,
+    "btts": 0.5213,
+    "btts_over25": 0.4013,
+    "dc_1x": 0.5172,
+    "dc_x2": 0.7353,
+    "dc_12": 0.7475
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1201
+    ],
+    [
+     "0-1",
+     0.1115
+    ],
+    [
+     "1-2",
+     0.0936
+    ]
+   ],
+   "market": {
+    "home": 0.2551,
+    "draw": 0.2445,
+    "away": 0.5003,
+    "over25": null
+   },
+   "odds": {
+    "home": 3.51,
+    "draw": 3.65,
+    "away": 1.89,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    94,
+    94
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-15T13:18:05+00:00"
+  },
+  {
+   "id": "JPN|2026-12-16|Kashima Antlers|Machida",
+   "league": "JPN",
+   "league_name": "Japan · J1 League",
+   "date": "2026-12-16",
+   "kickoff": "2026-12-16T10:00:00+00:00",
+   "home": "Kashima Antlers",
+   "away": "Machida",
+   "expected_goals": [
+    1.39,
+    1.3
+   ],
+   "model_expected_goals": [
+    1.34,
+    1.35
+   ],
+   "rho": 0.0027,
+   "probabilities": {
+    "home": 0.3925,
+    "draw": 0.2577,
+    "away": 0.3499,
+    "over25": 0.5043,
+    "under25": 0.4957,
+    "btts": 0.5462,
+    "btts_over25": 0.4239,
+    "dc_1x": 0.6501,
+    "dc_x2": 0.6075,
+    "dc_12": 0.7423
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1223
+    ],
+    [
+     "1-0",
+     0.0947
+    ],
+    [
+     "0-1",
+     0.0884
+    ]
+   ],
+   "market": {
+    "home": 0.3834,
+    "draw": 0.2841,
+    "away": 0.3325,
+    "over25": null
+   },
+   "odds": {
+    "home": 2.42,
+    "draw": 3.19,
+    "away": 2.76,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    94,
+    94
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-15T13:18:05+00:00"
+  },
+  {
+   "id": "G1|2026-12-16|Atromitos|AEK",
+   "league": "G1",
+   "league_name": "Greece · Super League",
+   "date": "2026-12-16",
+   "kickoff": "2026-12-16T17:00:00+00:00",
+   "home": "Atromitos",
+   "away": "AEK",
+   "expected_goals": [
+    0.88,
+    1.98
+   ],
+   "model_expected_goals": [
+    1.04,
+    1.51
+   ],
+   "rho": -0.1383,
+   "probabilities": {
+    "home": 0.1451,
+    "draw": 0.2371,
+    "away": 0.6178,
+    "over25": 0.545,
+    "under25": 0.455,
+    "btts": 0.5178,
+    "btts_over25": 0.4044,
+    "dc_1x": 0.3822,
+    "dc_x2": 0.8549,
+    "dc_12": 0.7629
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1134
+    ],
+    [
+     "0-2",
+     0.1125
+    ],
+    [
+     "0-1",
+     0.0996
+    ]
+   ],
+   "market": {
+    "home": 0.1425,
+    "draw": 0.2003,
+    "away": 0.6572,
+    "over25": 0.5615
+   },
+   "odds": {
+    "home": 5.79,
+    "draw": 4.26,
+    "away": 1.46,
+    "over25": 1.67,
+    "under25": 2.08
+   },
+   "team_matches": [
+    101,
+    99
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-15T13:18:05+00:00"
+  },
+  {
+   "id": "POL|2026-12-16|Jagiellonia|Pogon Szczecin",
+   "league": "POL",
+   "league_name": "Poland · Ekstraklasa",
+   "date": "2026-12-16",
+   "kickoff": "2026-12-16T19:00:00+00:00",
+   "home": "Jagiellonia",
+   "away": "Pogon Szczecin",
+   "expected_goals": [
+    1.61,
+    1.17
+   ],
+   "model_expected_goals": [
+    1.58,
+    1.2
+   ],
+   "rho": -0.0886,
+   "probabilities": {
+    "home": 0.4654,
+    "draw": 0.2675,
+    "away": 0.267,
+    "over25": 0.5262,
+    "under25": 0.4738,
+    "btts": 0.5625,
+    "btts_over25": 0.4354,
+    "dc_1x": 0.733,
+    "dc_x2": 0.5346,
+    "dc_12": 0.7325
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1272
+    ],
+    [
+     "2-1",
+     0.0941
+    ],
+    [
+     "1-0",
+     0.0894
+    ]
+   ],
+   "market": {
+    "home": 0.4774,
+    "draw": 0.2489,
+    "away": 0.2738,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.97,
+    "draw": 3.58,
+    "away": 3.28,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    100,
+    100
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-15T13:18:05+00:00"
+  }
+ ],
  "picks": {
-  "btts_over25": [],
-  "over25": [],
-  "btts": [],
-  "double_chance": []
+  "btts_over25": [
+   {
+    "market": "btts_over25",
+    "match_id": "POL|2026-12-16|Jagiellonia|Pogon Szczecin",
+    "league": "POL",
+    "kickoff": "2026-12-16T19:00:00+00:00",
+    "home": "Jagiellonia",
+    "away": "Pogon Szczecin",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4354,
+    "fair_odds": 2.3,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "JPN|2026-12-16|Kashima Antlers|Machida",
+    "league": "JPN",
+    "kickoff": "2026-12-16T10:00:00+00:00",
+    "home": "Kashima Antlers",
+    "away": "Machida",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4239,
+    "fair_odds": 2.36,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "G1|2026-12-16|Atromitos|AEK",
+    "league": "G1",
+    "kickoff": "2026-12-16T17:00:00+00:00",
+    "home": "Atromitos",
+    "away": "AEK",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4044,
+    "fair_odds": 2.47,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "JPN|2026-12-16|Gamba Osaka|Kashiwa Reysol",
+    "league": "JPN",
+    "kickoff": "2026-12-16T10:00:00+00:00",
+    "home": "Gamba Osaka",
+    "away": "Kashiwa Reysol",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4013,
+    "fair_odds": 2.49,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "over25": [
+   {
+    "market": "over25",
+    "match_id": "G1|2026-12-16|Atromitos|AEK",
+    "league": "G1",
+    "kickoff": "2026-12-16T17:00:00+00:00",
+    "home": "Atromitos",
+    "away": "AEK",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.545,
+    "fair_odds": 1.83,
+    "market_odds": 1.67,
+    "edge": -0.0898,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "POL|2026-12-16|Jagiellonia|Pogon Szczecin",
+    "league": "POL",
+    "kickoff": "2026-12-16T19:00:00+00:00",
+    "home": "Jagiellonia",
+    "away": "Pogon Szczecin",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5262,
+    "fair_odds": 1.9,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "JPN|2026-12-16|Kashima Antlers|Machida",
+    "league": "JPN",
+    "kickoff": "2026-12-16T10:00:00+00:00",
+    "home": "Kashima Antlers",
+    "away": "Machida",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5043,
+    "fair_odds": 1.98,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "btts": [
+   {
+    "market": "btts",
+    "match_id": "POL|2026-12-16|Jagiellonia|Pogon Szczecin",
+    "league": "POL",
+    "kickoff": "2026-12-16T19:00:00+00:00",
+    "home": "Jagiellonia",
+    "away": "Pogon Szczecin",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5625,
+    "fair_odds": 1.78,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "JPN|2026-12-16|Kashima Antlers|Machida",
+    "league": "JPN",
+    "kickoff": "2026-12-16T10:00:00+00:00",
+    "home": "Kashima Antlers",
+    "away": "Machida",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5462,
+    "fair_odds": 1.83,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "JPN|2026-12-16|Gamba Osaka|Kashiwa Reysol",
+    "league": "JPN",
+    "kickoff": "2026-12-16T10:00:00+00:00",
+    "home": "Gamba Osaka",
+    "away": "Kashiwa Reysol",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5213,
+    "fair_odds": 1.92,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "G1|2026-12-16|Atromitos|AEK",
+    "league": "G1",
+    "kickoff": "2026-12-16T17:00:00+00:00",
+    "home": "Atromitos",
+    "away": "AEK",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5178,
+    "fair_odds": 1.93,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "double_chance": [
+   {
+    "market": "double_chance",
+    "match_id": "G1|2026-12-16|Atromitos|AEK",
+    "league": "G1",
+    "kickoff": "2026-12-16T17:00:00+00:00",
+    "home": "Atromitos",
+    "away": "AEK",
+    "selection": "X2",
+    "tier": "strong",
+    "probability": 0.8549,
+    "fair_odds": 1.17,
+    "market_odds": 1.09,
+    "edge": -0.0704,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "JPN|2026-12-16|Gamba Osaka|Kashiwa Reysol",
+    "league": "JPN",
+    "kickoff": "2026-12-16T10:00:00+00:00",
+    "home": "Gamba Osaka",
+    "away": "Kashiwa Reysol",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7475,
+    "fair_odds": 1.34,
+    "market_odds": 1.23,
+    "edge": -0.0817,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "JPN|2026-12-16|Kashima Antlers|Machida",
+    "league": "JPN",
+    "kickoff": "2026-12-16T10:00:00+00:00",
+    "home": "Kashima Antlers",
+    "away": "Machida",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7423,
+    "fair_odds": 1.35,
+    "market_odds": 1.29,
+    "edge": -0.0428,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "POL|2026-12-16|Jagiellonia|Pogon Szczecin",
+    "league": "POL",
+    "kickoff": "2026-12-16T19:00:00+00:00",
+    "home": "Jagiellonia",
+    "away": "Pogon Szczecin",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.733,
+    "fair_odds": 1.36,
+    "market_odds": 1.27,
+    "edge": -0.0686,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ]
  },
  "notified": []
 }

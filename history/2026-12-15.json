@@ -1,13 +1,880 @@
 {
  "date": "2026-12-15",
  "created_at": "2026-12-13T06:51:00+00:00",
- "updated_at": "2026-12-14T22:47:22+00:00",
- "fixtures": [],
+ "updated_at": "2026-12-15T13:18:05+00:00",
+ "fixtures": [
+  {
+   "id": "E2|2026-12-15|Barnsley|Milton Keynes Dons",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-15",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Barnsley",
+   "away": "Milton Keynes Dons",
+   "expected_goals": [
+    1.49,
+    1.84
+   ],
+   "model_expected_goals": [
+    1.61,
+    1.44
+   ],
+   "rho": -0.0276,
+   "probabilities": {
+    "home": 0.3126,
+    "draw": 0.2312,
+    "away": 0.4561,
+    "over25": 0.6461,
+    "under25": 0.3539,
+    "btts": 0.6542,
+    "btts_over25": 0.5532,
+    "dc_1x": 0.5439,
+    "dc_x2": 0.6874,
+    "dc_12": 0.7688
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.101
+    ],
+    [
+     "1-2",
+     0.0902
+    ],
+    [
+     "2-1",
+     0.0733
+    ]
+   ],
+   "market": {
+    "home": 0.2904,
+    "draw": 0.2364,
+    "away": 0.4732,
+    "over25": 0.6579
+   },
+   "odds": {
+    "home": 3.17,
+    "draw": 3.84,
+    "away": 2.01,
+    "over25": 1.45,
+    "under25": 2.59
+   },
+   "team_matches": [
+    137,
+    18
+   ],
+   "flags": [
+    "Milton Keynes Dons new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-15T13:18:05+00:00"
+  },
+  {
+   "id": "E2|2026-12-15|Doncaster|Oxford",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-15",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Doncaster",
+   "away": "Oxford",
+   "expected_goals": [
+    1.35,
+    1.62
+   ],
+   "model_expected_goals": [
+    1.28,
+    1.49
+   ],
+   "rho": -0.0276,
+   "probabilities": {
+    "home": 0.3162,
+    "draw": 0.2485,
+    "away": 0.4353,
+    "over25": 0.5683,
+    "under25": 0.4317,
+    "btts": 0.5959,
+    "btts_over25": 0.4804,
+    "dc_1x": 0.5647,
+    "dc_x2": 0.6838,
+    "dc_12": 0.7515
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1156
+    ],
+    [
+     "1-2",
+     0.0909
+    ],
+    [
+     "0-1",
+     0.0804
+    ]
+   ],
+   "market": {
+    "home": 0.3122,
+    "draw": 0.2523,
+    "away": 0.4355,
+    "over25": 0.5761
+   },
+   "odds": {
+    "home": 2.96,
+    "draw": 3.61,
+    "away": 2.17,
+    "over25": 1.64,
+    "under25": 2.16
+   },
+   "team_matches": [
+    63,
+    44
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-15T13:18:05+00:00"
+  },
+  {
+   "id": "E2|2026-12-15|Peterboro|Notts County",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-15",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Peterboro",
+   "away": "Notts County",
+   "expected_goals": [
+    1.45,
+    1.23
+   ],
+   "model_expected_goals": [
+    1.48,
+    1.1
+   ],
+   "rho": -0.0276,
+   "probabilities": {
+    "home": 0.4194,
+    "draw": 0.2639,
+    "away": 0.3167,
+    "over25": 0.5028,
+    "under25": 0.4972,
+    "btts": 0.5461,
+    "btts_over25": 0.4206,
+    "dc_1x": 0.6833,
+    "dc_x2": 0.5806,
+    "dc_12": 0.7361
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1255
+    ],
+    [
+     "1-0",
+     0.0958
+    ],
+    [
+     "2-1",
+     0.0888
+    ]
+   ],
+   "market": {
+    "home": 0.4103,
+    "draw": 0.2684,
+    "away": 0.3214,
+    "over25": 0.5075
+   },
+   "odds": {
+    "home": 2.3,
+    "draw": 3.42,
+    "away": 2.89,
+    "over25": 1.84,
+    "under25": 1.89
+   },
+   "team_matches": [
+    136,
+    16
+   ],
+   "flags": [
+    "Notts County new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-15T13:18:05+00:00"
+  },
+  {
+   "id": "E3|2026-12-15|Colchester|Port Vale",
+   "league": "E3",
+   "league_name": "England · League Two",
+   "date": "2026-12-15",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Colchester",
+   "away": "Port Vale",
+   "expected_goals": [
+    1.12,
+    1.4
+   ],
+   "model_expected_goals": [
+    1.23,
+    1.16
+   ],
+   "rho": -0.017,
+   "probabilities": {
+    "home": 0.2993,
+    "draw": 0.2697,
+    "away": 0.431,
+    "over25": 0.4622,
+    "under25": 0.5378,
+    "btts": 0.5105,
+    "btts_over25": 0.3823,
+    "dc_1x": 0.569,
+    "dc_x2": 0.7007,
+    "dc_12": 0.7303
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1282
+    ],
+    [
+     "0-1",
+     0.1102
+    ],
+    [
+     "1-2",
+     0.0883
+    ]
+   ],
+   "market": {
+    "home": 0.2829,
+    "draw": 0.2728,
+    "away": 0.4443,
+    "over25": 0.4698
+   },
+   "odds": {
+    "home": 3.22,
+    "draw": 3.33,
+    "away": 2.12,
+    "over25": 1.96,
+    "under25": 1.76
+   },
+   "team_matches": [
+    135,
+    64
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-15T13:18:05+00:00"
+  },
+  {
+   "id": "SC1|2026-12-15|Dunfermline|Morton",
+   "league": "SC1",
+   "league_name": "Scotland · Championship",
+   "date": "2026-12-15",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Dunfermline",
+   "away": "Morton",
+   "expected_goals": [
+    2.3,
+    0.68
+   ],
+   "model_expected_goals": [
+    1.62,
+    0.9
+   ],
+   "rho": -0.1334,
+   "probabilities": {
+    "home": 0.7303,
+    "draw": 0.1878,
+    "away": 0.0819,
+    "over25": 0.572,
+    "under25": 0.428,
+    "btts": 0.4526,
+    "btts_over25": 0.3629,
+    "dc_1x": 0.9181,
+    "dc_x2": 0.2697,
+    "dc_12": 0.8122
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1349
+    ],
+    [
+     "1-0",
+     0.1066
+    ],
+    [
+     "3-0",
+     0.1035
+    ]
+   ],
+   "market": {
+    "home": 0.7735,
+    "draw": 0.1473,
+    "away": 0.0793,
+    "over25": 0.5971
+   },
+   "odds": {
+    "home": 1.25,
+    "draw": 5.28,
+    "away": 9.04,
+    "over25": 1.58,
+    "under25": 2.24
+   },
+   "team_matches": [
+    111,
+    110
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-15T13:18:05+00:00"
+  },
+  {
+   "id": "SC2|2026-12-15|Cove Rangers|East Kilbride",
+   "league": "SC2",
+   "league_name": "Scotland · League One",
+   "date": "2026-12-15",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Cove Rangers",
+   "away": "East Kilbride",
+   "expected_goals": [
+    1.27,
+    1.75
+   ],
+   "model_expected_goals": [
+    1.51,
+    1.29
+   ],
+   "rho": -0.0936,
+   "probabilities": {
+    "home": 0.2677,
+    "draw": 0.2554,
+    "away": 0.4769,
+    "over25": 0.5794,
+    "under25": 0.4206,
+    "btts": 0.6028,
+    "btts_over25": 0.4839,
+    "dc_1x": 0.5231,
+    "dc_x2": 0.7323,
+    "dc_12": 0.7446
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1189
+    ],
+    [
+     "1-2",
+     0.0949
+    ],
+    [
+     "0-1",
+     0.0758
+    ]
+   ],
+   "market": {
+    "home": 0.2474,
+    "draw": 0.2413,
+    "away": 0.5113,
+    "over25": 0.592
+   },
+   "odds": {
+    "home": 3.52,
+    "draw": 3.6,
+    "away": 1.83,
+    "over25": 1.59,
+    "under25": 2.21
+   },
+   "team_matches": [
+    110,
+    17
+   ],
+   "flags": [
+    "East Kilbride new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-15T13:18:05+00:00"
+  },
+  {
+   "id": "SC3|2026-12-15|Spartans|Dumbarton",
+   "league": "SC3",
+   "league_name": "Scotland · League Two",
+   "date": "2026-12-15",
+   "kickoff": "2026-12-15T19:45:00+00:00",
+   "home": "Spartans",
+   "away": "Dumbarton",
+   "expected_goals": [
+    2.01,
+    1.26
+   ],
+   "model_expected_goals": [
+    1.91,
+    1.14
+   ],
+   "rho": -0.0533,
+   "probabilities": {
+    "home": 0.5421,
+    "draw": 0.2259,
+    "away": 0.232,
+    "over25": 0.6334,
+    "under25": 0.3666,
+    "btts": 0.6248,
+    "btts_over25": 0.5232,
+    "dc_1x": 0.768,
+    "dc_x2": 0.4579,
+    "dc_12": 0.7741
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1016
+    ],
+    [
+     "2-1",
+     0.0968
+    ],
+    [
+     "2-0",
+     0.0769
+    ]
+   ],
+   "market": {
+    "home": 0.5412,
+    "draw": 0.2244,
+    "away": 0.2345,
+    "over25": 0.6412
+   },
+   "odds": {
+    "home": 1.74,
+    "draw": 3.85,
+    "away": 3.7,
+    "over25": 1.48,
+    "under25": 2.47
+   },
+   "team_matches": [
+    110,
+    74
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-15T13:18:05+00:00"
+  }
+ ],
  "picks": {
-  "btts_over25": [],
-  "over25": [],
-  "btts": [],
-  "double_chance": []
+  "btts_over25": [
+   {
+    "market": "btts_over25",
+    "match_id": "E2|2026-12-15|Barnsley|Milton Keynes Dons",
+    "league": "E2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Barnsley",
+    "away": "Milton Keynes Dons",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5532,
+    "fair_odds": 1.81,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC3|2026-12-15|Spartans|Dumbarton",
+    "league": "SC3",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Spartans",
+    "away": "Dumbarton",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5232,
+    "fair_odds": 1.91,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC2|2026-12-15|Cove Rangers|East Kilbride",
+    "league": "SC2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Cove Rangers",
+    "away": "East Kilbride",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4839,
+    "fair_odds": 2.07,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "E2|2026-12-15|Doncaster|Oxford",
+    "league": "E2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Doncaster",
+    "away": "Oxford",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4804,
+    "fair_odds": 2.08,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "E2|2026-12-15|Peterboro|Notts County",
+    "league": "E2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Peterboro",
+    "away": "Notts County",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4206,
+    "fair_odds": 2.38,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "over25": [
+   {
+    "market": "over25",
+    "match_id": "E2|2026-12-15|Barnsley|Milton Keynes Dons",
+    "league": "E2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Barnsley",
+    "away": "Milton Keynes Dons",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6461,
+    "fair_odds": 1.55,
+    "market_odds": 1.45,
+    "edge": -0.0631,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC3|2026-12-15|Spartans|Dumbarton",
+    "league": "SC3",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Spartans",
+    "away": "Dumbarton",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6334,
+    "fair_odds": 1.58,
+    "market_odds": 1.48,
+    "edge": -0.0625,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC2|2026-12-15|Cove Rangers|East Kilbride",
+    "league": "SC2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Cove Rangers",
+    "away": "East Kilbride",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5794,
+    "fair_odds": 1.73,
+    "market_odds": 1.59,
+    "edge": -0.0788,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC1|2026-12-15|Dunfermline|Morton",
+    "league": "SC1",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Dunfermline",
+    "away": "Morton",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.572,
+    "fair_odds": 1.75,
+    "market_odds": 1.58,
+    "edge": -0.0963,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E2|2026-12-15|Doncaster|Oxford",
+    "league": "E2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Doncaster",
+    "away": "Oxford",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5683,
+    "fair_odds": 1.76,
+    "market_odds": 1.64,
+    "edge": -0.0679,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E2|2026-12-15|Peterboro|Notts County",
+    "league": "E2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Peterboro",
+    "away": "Notts County",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5028,
+    "fair_odds": 1.99,
+    "market_odds": 1.84,
+    "edge": -0.0748,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "btts": [
+   {
+    "market": "btts",
+    "match_id": "E2|2026-12-15|Barnsley|Milton Keynes Dons",
+    "league": "E2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Barnsley",
+    "away": "Milton Keynes Dons",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6542,
+    "fair_odds": 1.53,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC3|2026-12-15|Spartans|Dumbarton",
+    "league": "SC3",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Spartans",
+    "away": "Dumbarton",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6248,
+    "fair_odds": 1.6,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC2|2026-12-15|Cove Rangers|East Kilbride",
+    "league": "SC2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Cove Rangers",
+    "away": "East Kilbride",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6028,
+    "fair_odds": 1.66,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E2|2026-12-15|Doncaster|Oxford",
+    "league": "E2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Doncaster",
+    "away": "Oxford",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5959,
+    "fair_odds": 1.68,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E2|2026-12-15|Peterboro|Notts County",
+    "league": "E2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Peterboro",
+    "away": "Notts County",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5461,
+    "fair_odds": 1.83,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E3|2026-12-15|Colchester|Port Vale",
+    "league": "E3",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Colchester",
+    "away": "Port Vale",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5105,
+    "fair_odds": 1.96,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "double_chance": [
+   {
+    "market": "double_chance",
+    "match_id": "SC1|2026-12-15|Dunfermline|Morton",
+    "league": "SC1",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Dunfermline",
+    "away": "Morton",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.9181,
+    "fair_odds": 1.09,
+    "market_odds": 1.01,
+    "edge": -0.072,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC3|2026-12-15|Spartans|Dumbarton",
+    "league": "SC3",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Spartans",
+    "away": "Dumbarton",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7741,
+    "fair_odds": 1.29,
+    "market_odds": 1.18,
+    "edge": -0.0839,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E2|2026-12-15|Barnsley|Milton Keynes Dons",
+    "league": "E2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Barnsley",
+    "away": "Milton Keynes Dons",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7688,
+    "fair_odds": 1.3,
+    "market_odds": 1.23,
+    "edge": -0.0544,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E2|2026-12-15|Doncaster|Oxford",
+    "league": "E2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Doncaster",
+    "away": "Oxford",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7515,
+    "fair_odds": 1.33,
+    "market_odds": 1.25,
+    "edge": -0.0591,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC2|2026-12-15|Cove Rangers|East Kilbride",
+    "league": "SC2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Cove Rangers",
+    "away": "East Kilbride",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7446,
+    "fair_odds": 1.34,
+    "market_odds": 1.2,
+    "edge": -0.1035,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E2|2026-12-15|Peterboro|Notts County",
+    "league": "E2",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Peterboro",
+    "away": "Notts County",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7361,
+    "fair_odds": 1.36,
+    "market_odds": 1.28,
+    "edge": -0.0572,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E3|2026-12-15|Colchester|Port Vale",
+    "league": "E3",
+    "kickoff": "2026-12-15T19:45:00+00:00",
+    "home": "Colchester",
+    "away": "Port Vale",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7303,
+    "fair_odds": 1.37,
+    "market_odds": 1.28,
+    "edge": -0.0664,
+    "published_at": "2026-12-15T13:18:05+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ]
  },
  "notified": []
 }

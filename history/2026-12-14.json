@@ -64,7 +64,10 @@
     131
    ],
    "flags": [],
-   "result": null,
+   "result": [
+    2,
+    1
+   ],
    "predicted_at": "2026-12-12T08:45:12+00:00"
   },
   {
@@ -329,7 +332,10 @@
     116
    ],
    "flags": [],
-   "result": null,
+   "result": [
+    1,
+    0
+   ],
    "predicted_at": "2026-12-12T08:45:12+00:00"
   },
   {
@@ -393,7 +399,10 @@
     101
    ],
    "flags": [],
-   "result": null,
+   "result": [
+    3,
+    1
+   ],
    "predicted_at": "2026-12-12T08:45:12+00:00"
   },
   {
@@ -879,8 +888,11 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-12T08:45:12+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     2,
+     1
+    ]
    },
    {
     "market": "btts_over25",
@@ -998,8 +1010,11 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-12T08:45:12+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     2,
+     1
+    ]
    }
   ],
   "btts": [
@@ -1057,8 +1072,11 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-12T08:45:12+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     2,
+     1
+    ]
    },
    {
     "market": "btts",
@@ -1336,8 +1354,11 @@
     "market_odds": 1.29,
     "edge": -0.0535,
     "published_at": "2026-12-12T08:45:12+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     2,
+     1
+    ]
    },
    {
     "market": "double_chance",
@@ -1353,8 +1374,11 @@
     "market_odds": 1.28,
     "edge": -0.0666,
     "published_at": "2026-12-12T08:45:12+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     3,
+     1
+    ]
    },
    {
     "market": "double_chance",
@@ -1370,8 +1394,11 @@
     "market_odds": 1.27,
     "edge": -0.0797,
     "published_at": "2026-12-12T08:45:12+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     1,
+     0
+    ]
    },
    {
     "market": "double_chance",
