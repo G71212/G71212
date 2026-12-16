@@ -1,68 +1,10 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-15 15:42 UTC · kick-off times in UTC_
+_Generated 2026-12-16 01:16 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
 _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below the usual confidence bar_
-
-## Monday 14 December 2026
-
-12 matches analysed across 11 leagues.
-
-**Results:** ✅ 23 won · ❌ 8 lost
-
-### 🔥 BTTS & Over 2.5
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 17:00 | Turkey · Süper Lig | Gaziantep vs Besiktas | BTTS & Over 2.5 | 49% ☆ | 2.06 | - | ✅ 1-3 |
-| 17:30 | Italy · Serie A | Atalanta vs Genoa | BTTS & Over 2.5 | 46% ☆ | 2.20 | - | ❌ 3-0 |
-| 20:15 | Portugal · Primeira Liga | Benfica vs Sp Braga | BTTS & Over 2.5 | 45% ☆ | 2.21 | - | ✅ 3-2 |
-| 02:07 | Mexico · Liga MX | Guadalajara Chivas vs Cruz Azul | BTTS & Over 2.5 | 43% ☆ | 2.30 | - | ✅ 2-1 |
-| 19:30 | Spain · Segunda División | Eldense vs Andorra | BTTS & Over 2.5 | 41% ☆ | 2.43 | - | ✅ 1-2 |
-
-### ⚽ Over 2.5 Goals
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 17:00 | Turkey · Süper Lig | Gaziantep vs Besiktas | Over 2.5 | 62% ★ | 1.60 | 1.48 | ✅ 1-3 |
-| 20:15 | Portugal · Primeira Liga | Benfica vs Sp Braga | Over 2.5 | 61% ☆ | 1.65 | 1.55 | ✅ 3-2 |
-| 17:30 | Italy · Serie A | Atalanta vs Genoa | Over 2.5 | 56% ☆ | 1.78 | 1.65 | ✅ 3-0 |
-| 19:45 | Italy · Serie A | Juventus vs Monza | Over 2.5 | 56% ☆ | 1.80 | 1.68 | ✅ 1-2 |
-| 02:07 | Mexico · Liga MX | Guadalajara Chivas vs Cruz Azul | Over 2.5 | 52% ☆ | 1.92 | - | ✅ 2-1 |
-
-### 🎯 Both Teams To Score
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 17:00 | Turkey · Süper Lig | Gaziantep vs Besiktas | BTTS Yes | 58% ☆ | 1.71 | - | ✅ 1-3 |
-| 17:30 | Italy · Serie A | Atalanta vs Genoa | BTTS Yes | 56% ☆ | 1.78 | - | ❌ 3-0 |
-| 02:07 | Mexico · Liga MX | Guadalajara Chivas vs Cruz Azul | BTTS Yes | 56% ☆ | 1.79 | - | ✅ 2-1 |
-| 20:15 | Portugal · Primeira Liga | Benfica vs Sp Braga | BTTS Yes | 54% ☆ | 1.86 | - | ✅ 3-2 |
-| 19:30 | Spain · Segunda División | Eldense vs Andorra | BTTS Yes | 54% ☆ | 1.86 | - | ✅ 1-2 |
-| 17:00 | Greece · Super League | Kifisia vs OFI Crete | BTTS Yes | 54% ☆ | 1.87 | - | ✅ 2-2 |
-| 20:00 | England · Premier League | Hull vs Tottenham | BTTS Yes | 52% ☆ | 1.93 | - | ❌ 2-0 |
-| 20:00 | Spain · La Liga | Espanol vs Celta | BTTS Yes | 50% ☆ | 1.99 | - | ✅ 1-1 |
-| 19:45 | France · Ligue 2 | Sochaux vs Montpellier | BTTS Yes | 50% ☆ | 1.99 | - | ❌ 0-0 |
-
-### 🛡️ Double Chance
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 19:45 | Italy · Serie A | Juventus vs Monza | 1X | 87% ★★ | 1.15 | 1.09 | ❌ 1-2 |
-| 20:15 | Portugal · Primeira Liga | Benfica vs Sp Braga | 1X | 85% ★ | 1.18 | 1.09 | ✅ 3-2 |
-| 17:00 | Turkey · Süper Lig | Gaziantep vs Besiktas | X2 | 83% ★ | 1.20 | 1.10 | ✅ 1-3 |
-| 20:00 | England · Premier League | Hull vs Tottenham | X2 | 78% ☆ | 1.28 | 1.18 | ❌ 2-0 |
-| 17:30 | Italy · Serie A | Atalanta vs Genoa | 12 | 77% ☆ | 1.29 | 1.25 | ✅ 3-0 |
-| 19:45 | France · Ligue 2 | Sochaux vs Montpellier | 12 | 74% ☆ | 1.34 | 1.26 | ❌ 0-0 |
-| 19:30 | Spain · Segunda División | Eldense vs Andorra | 12 | 74% ☆ | 1.36 | 1.28 | ✅ 1-2 |
-| 02:07 | Mexico · Liga MX | Guadalajara Chivas vs Cruz Azul | 12 | 74% ☆ | 1.36 | 1.29 | ✅ 2-1 |
-| 18:00 | Poland · Ekstraklasa | Piast Gliwice vs Zaglebie | 1X | 73% ☆ | 1.37 | 1.28 | ✅ 3-1 |
-| 17:30 | Romania · Superliga | Otelul vs Petrolul | 1X | 73% ☆ | 1.37 | 1.27 | ✅ 1-0 |
-| 20:00 | Spain · La Liga | Espanol vs Celta | 12 | 72% ☆ | 1.39 | 1.33 | ❌ 1-1 |
-| 17:00 | Greece · Super League | Kifisia vs OFI Crete | 1X | 71% ☆ | 1.40 | 1.30 | ✅ 2-2 |
-
 
 ## Tuesday 15 December 2026
 
@@ -191,15 +133,20 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 19:00 | Poland · Ekstraklasa | Wisla Plock vs Lech Poznan | X2 | 77% ☆ | 1.30 | 1.21 |  |
 | 20:00 | England · League Two | Crewe vs Salford | 12 | 75% ☆ | 1.34 | 1.25 |  |
 
+
+## Friday 18 December 2026
+
+_No upcoming matches in the published fixtures for this day._
+
 ## 📊 Track record
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
 | 🔒 Bankers | 25/27 (93%), ROI +1% | 107/118 (91%), ROI -3% | 247/275 (90%), ROI -5% |
-| BTTS & Over 2.5 | 44/72 (61%) | 191/337 (57%) | 453/811 (56%) |
-| Over 2.5 Goals | 53/72 (74%), ROI -4% | 235/342 (69%), ROI -2% | 557/819 (68%), ROI -3% |
-| Both Teams To Score | 55/85 (65%) | 233/365 (64%) | 540/855 (63%) |
-| Double Chance | 80/92 (87%), ROI -1% | 329/399 (82%), ROI -6% | 795/945 (84%), ROI -5% |
+| BTTS & Over 2.5 | 42/63 (67%) | 191/336 (57%) | 453/811 (56%) |
+| Over 2.5 Goals | 50/64 (78%), ROI +5% | 235/341 (69%), ROI -1% | 557/819 (68%), ROI -3% |
+| Both Teams To Score | 48/70 (69%) | 233/364 (64%) | 540/855 (63%) |
+| Double Chance | 67/77 (87%), ROI -3% | 328/398 (82%), ROI -6% | 795/945 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
