@@ -1,6 +1,6 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-18 11:24 UTC · kick-off times in UTC_
+_Generated 2026-12-18 21:09 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
@@ -10,32 +10,34 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 2 matches analysed across 2 leagues.
 
+**Results:** ✅ 2 won · ❌ 2 lost · 4 pending
+
 ### 🔥 BTTS & Over 2.5
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 20:00 | England · League Two | Crewe vs Salford | BTTS & Over 2.5 | 46% ☆ | 2.16 | - |  |
-| 19:00 | Poland · Ekstraklasa | Wisla Plock vs Lech Poznan | BTTS & Over 2.5 | 42% ☆ | 2.36 | - |  |
+| 19:00 | Poland · Ekstraklasa | Wisla Plock vs Lech Poznan | BTTS & Over 2.5 | 42% ☆ | 2.36 | - | ❌ 1-1 |
 
 ### ⚽ Over 2.5 Goals
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 20:00 | England · League Two | Crewe vs Salford | Over 2.5 | 55% ☆ | 1.82 | 1.66 |  |
-| 19:00 | Poland · Ekstraklasa | Wisla Plock vs Lech Poznan | Over 2.5 | 52% ☆ | 1.91 | - |  |
+| 19:00 | Poland · Ekstraklasa | Wisla Plock vs Lech Poznan | Over 2.5 | 52% ☆ | 1.91 | - | ❌ 1-1 |
 
 ### 🎯 Both Teams To Score
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 20:00 | England · League Two | Crewe vs Salford | BTTS Yes | 58% ☆ | 1.72 | - |  |
-| 19:00 | Poland · Ekstraklasa | Wisla Plock vs Lech Poznan | BTTS Yes | 55% ☆ | 1.82 | - |  |
+| 19:00 | Poland · Ekstraklasa | Wisla Plock vs Lech Poznan | BTTS Yes | 55% ☆ | 1.82 | - | ✅ 1-1 |
 
 ### 🛡️ Double Chance
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 19:00 | Poland · Ekstraklasa | Wisla Plock vs Lech Poznan | X2 | 77% ☆ | 1.30 | 1.21 |  |
+| 19:00 | Poland · Ekstraklasa | Wisla Plock vs Lech Poznan | X2 | 77% ☆ | 1.30 | 1.21 | ✅ 1-1 |
 | 20:00 | England · League Two | Crewe vs Salford | 12 | 75% ☆ | 1.34 | 1.25 |  |
 
 
@@ -46,22 +48,238 @@ _No upcoming matches in the published fixtures for this day._
 
 ## Saturday 19 December 2026
 
-_No upcoming matches in the published fixtures for this day._
+123 matches analysed across 24 leagues.
+
+### 🔒 Bankers: the day's safest tips
+
+| Kick-off | Match | Market | Tip | Probability | Fair odds | Result |
+|---|---|---|---|---|---|---|
+| 20:00 | Barcelona vs Sociedad | Double Chance | 1X | 95% | 1.05 |  |
+| 16:00 | Galatasaray vs Alanyaspor | Double Chance | 1X | 93% | 1.07 |  |
+| 15:00 | Man City vs Hull | Double Chance | 1X | 92% | 1.09 |  |
+| 10:30 | Konyaspor vs Eyupspor | Double Chance | 1X | 90% | 1.11 |  |
+| 15:00 | Bournemouth vs Coventry | Double Chance | 1X | 88% | 1.14 |  |
+| 20:00 | Barcelona vs Sociedad | Over 2.5 Goals | Over 2.5 | 85% | 1.17 |  |
+| 14:30 | Leverkusen vs Ein Frankfurt | Over 2.5 Goals | Over 2.5 | 78% | 1.28 |  |
+
+### 🔥 BTTS & Over 2.5
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 14:30 | Germany · Bundesliga | Leverkusen vs Ein Frankfurt | BTTS & Over 2.5 | 65% ★★★ | 1.55 | - |  |
+| 17:30 | Germany · Bundesliga | RB Leipzig vs Dortmund | BTTS & Over 2.5 | 63% ★★★ | 1.58 | - |  |
+| 17:30 | England · National League | Altrincham vs Boreham Wood | BTTS & Over 2.5 | 58% ★★ | 1.72 | - |  |
+| 14:30 | Germany · Bundesliga | Augsburg vs Paderborn | BTTS & Over 2.5 | 58% ★★ | 1.73 | - |  |
+| 15:00 | Scotland · Premiership | Dundee United vs Kilmarnock | BTTS & Over 2.5 | 57% ★★ | 1.74 | - |  |
+| 20:00 | Spain · La Liga | Barcelona vs Sociedad | BTTS & Over 2.5 | 57% ★★ | 1.74 | - |  |
+| 20:00 | Netherlands · Eredivisie | Utrecht vs Heerenveen | BTTS & Over 2.5 | 57% ★★ | 1.77 | - |  |
+| 17:30 | England · National League | Forest Green vs Scunthorpe | BTTS & Over 2.5 | 55% ★★ | 1.80 | - |  |
+| 17:30 | Spain · Segunda División | Sociedad B vs Cordoba | BTTS & Over 2.5 | 55% ★★ | 1.81 | - |  |
+| 17:00 | Switzerland · Super League | Grasshoppers vs Luzern | BTTS & Over 2.5 | 54% ★ | 1.84 | - |  |
+| 15:00 | England · League One | Reading vs Leicester | BTTS & Over 2.5 | 53% ★ | 1.87 | - |  |
+| 19:30 | Switzerland · Super League | Basel vs Zurich | BTTS & Over 2.5 | 53% ★ | 1.87 | - |  |
+| 12:30 | England · Championship | Bristol City vs Cardiff | BTTS & Over 2.5 | 53% ★ | 1.88 | - |  |
+| 12:00 | Germany · 2. Bundesliga | Karlsruhe vs Dresden | BTTS & Over 2.5 | 53% ★ | 1.88 | - |  |
+| 12:30 | England · League One | Barnsley vs Huddersfield | BTTS & Over 2.5 | 53% ★ | 1.89 | - |  |
+| 15:00 | Scotland · League Two | Kelty Hearts vs Clyde | BTTS & Over 2.5 | 53% ★ | 1.89 | - |  |
+| 15:00 | Scotland · League One | Montrose vs East Kilbride | BTTS & Over 2.5 | 52% ★ | 1.91 | - |  |
+| 14:30 | Germany · Bundesliga | Elversberg vs Hamburg | BTTS & Over 2.5 | 52% ★ | 1.91 | - |  |
+| 13:00 | Spain · La Liga | Sevilla vs Santander | BTTS & Over 2.5 | 52% ★ | 1.91 | - |  |
+| 17:30 | England · National League | Worthing vs Gateshead | BTTS & Over 2.5 | 52% ★ | 1.92 | - |  |
+
+### ⚽ Over 2.5 Goals
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 20:00 | Spain · La Liga | Barcelona vs Sociedad | Over 2.5 | 85% 🔒 | 1.17 | 1.13 |  |
+| 14:30 | Germany · Bundesliga | Leverkusen vs Ein Frankfurt | Over 2.5 | 78% 🔒 | 1.28 | 1.22 |  |
+| 17:30 | Germany · Bundesliga | RB Leipzig vs Dortmund | Over 2.5 | 73% ★★★ | 1.37 | 1.30 |  |
+| 16:00 | Turkey · Süper Lig | Galatasaray vs Alanyaspor | Over 2.5 | 70% ★★ | 1.42 | 1.34 |  |
+| 14:30 | Germany · Bundesliga | Augsburg vs Paderborn | Over 2.5 | 70% ★★ | 1.43 | 1.35 |  |
+| 17:30 | England · National League | Altrincham vs Boreham Wood | Over 2.5 | 69% ★★ | 1.44 | 1.35 |  |
+| 17:30 | England · National League | Forest Green vs Scunthorpe | Over 2.5 | 67% ★★ | 1.49 | 1.40 |  |
+| 15:00 | Scotland · Premiership | Dundee United vs Kilmarnock | Over 2.5 | 67% ★★ | 1.49 | 1.39 |  |
+| 15:00 | England · Premier League | Man City vs Hull | Over 2.5 | 67% ★★ | 1.49 | 1.39 |  |
+| 17:30 | England · National League | Worthing vs Gateshead | Over 2.5 | 67% ★★ | 1.49 | 1.41 |  |
+| 13:00 | Spain · La Liga | Sevilla vs Santander | Over 2.5 | 66% ★ | 1.51 | 1.43 |  |
+| 20:00 | Netherlands · Eredivisie | Utrecht vs Heerenveen | Over 2.5 | 66% ★ | 1.52 | 1.44 |  |
+| 17:00 | Switzerland · Super League | Grasshoppers vs Luzern | Over 2.5 | 65% ★ | 1.54 | - |  |
+| 15:00 | Scotland · League One | Montrose vs East Kilbride | Over 2.5 | 65% ★ | 1.54 | 1.42 |  |
+| 15:00 | England · League Two | York vs Crawley Town | Over 2.5 | 65% ★ | 1.54 | 1.41 |  |
+| 17:30 | Spain · Segunda División | Sociedad B vs Cordoba | Over 2.5 | 64% ★ | 1.56 | 1.46 |  |
+| 12:30 | England · League One | Barnsley vs Huddersfield | Over 2.5 | 64% ★ | 1.56 | 1.46 |  |
+| 14:30 | Germany · Bundesliga | Elversberg vs Hamburg | Over 2.5 | 63% ★ | 1.58 | 1.50 |  |
+| 15:00 | Scotland · League One | Airdrie Utd vs Ross County | Over 2.5 | 63% ★ | 1.58 | 1.49 |  |
+| 19:30 | Switzerland · Super League | Basel vs Zurich | Over 2.5 | 63% ★ | 1.59 | - |  |
+
+### 🎯 Both Teams To Score
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 17:30 | Germany · Bundesliga | RB Leipzig vs Dortmund | BTTS Yes | 72% ★★★ | 1.39 | - |  |
+| 14:30 | Germany · Bundesliga | Leverkusen vs Ein Frankfurt | BTTS Yes | 71% ★★★ | 1.41 | - |  |
+| 20:00 | Netherlands · Eredivisie | Utrecht vs Heerenveen | BTTS Yes | 67% ★★ | 1.50 | - |  |
+| 14:30 | Germany · Bundesliga | Augsburg vs Paderborn | BTTS Yes | 67% ★★ | 1.50 | - |  |
+| 17:30 | England · National League | Altrincham vs Boreham Wood | BTTS Yes | 67% ★★ | 1.50 | - |  |
+| 15:00 | Scotland · Premiership | Dundee United vs Kilmarnock | BTTS Yes | 66% ★★ | 1.51 | - |  |
+| 17:30 | Spain · Segunda División | Sociedad B vs Cordoba | BTTS Yes | 65% ★★ | 1.53 | - |  |
+| 12:00 | Germany · 2. Bundesliga | Karlsruhe vs Dresden | BTTS Yes | 64% ★ | 1.55 | - |  |
+| 17:00 | Switzerland · Super League | Grasshoppers vs Luzern | BTTS Yes | 64% ★ | 1.55 | - |  |
+| 17:30 | England · National League | Forest Green vs Scunthorpe | BTTS Yes | 64% ★ | 1.56 | - |  |
+| 15:00 | England · League One | Reading vs Leicester | BTTS Yes | 64% ★ | 1.56 | - |  |
+| 19:30 | Switzerland · Super League | Basel vs Zurich | BTTS Yes | 64% ★ | 1.56 | - |  |
+| 12:30 | England · Championship | Bristol City vs Cardiff | BTTS Yes | 64% ★ | 1.57 | - |  |
+| 15:00 | Scotland · League Two | Kelty Hearts vs Clyde | BTTS Yes | 64% ★ | 1.57 | - |  |
+| 15:00 | Scotland · League Two | Stirling vs Annan Athletic | BTTS Yes | 63% ★ | 1.58 | - |  |
+| 12:00 | Germany · 2. Bundesliga | St Pauli vs Hertha | BTTS Yes | 63% ★ | 1.59 | - |  |
+| 14:30 | Germany · Bundesliga | Mainz vs FC Koln | BTTS Yes | 63% ★ | 1.59 | - |  |
+| 14:30 | Germany · Bundesliga | Elversberg vs Hamburg | BTTS Yes | 63% ★ | 1.59 | - |  |
+| 15:00 | Scotland · League Two | Forfar vs Dumbarton | BTTS Yes | 63% ★ | 1.60 | - |  |
+| 12:30 | England · League One | Barnsley vs Huddersfield | BTTS Yes | 63% ★ | 1.60 | - |  |
+
+### 🛡️ Double Chance
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 20:00 | Spain · La Liga | Barcelona vs Sociedad | 1X | 95% 🔒 | 1.05 | 1.01 |  |
+| 16:00 | Turkey · Süper Lig | Galatasaray vs Alanyaspor | 1X | 93% 🔒 | 1.07 | 1.01 |  |
+| 15:00 | England · Premier League | Man City vs Hull | 1X | 92% 🔒 | 1.09 | 1.04 |  |
+| 10:30 | Turkey · Süper Lig | Konyaspor vs Eyupspor | 1X | 90% 🔒 | 1.11 | 1.03 |  |
+| 15:00 | England · Premier League | Bournemouth vs Coventry | 1X | 88% 🔒 | 1.14 | 1.08 |  |
+| 05:00 | Japan · J1 League | Mito vs FC Tokyo | X2 | 87% ★★ | 1.15 | 1.06 |  |
+| 15:00 | England · Championship | Middlesbrough vs Portsmouth | 1X | 87% ★★ | 1.15 | 1.08 |  |
+| 15:00 | Scotland · Championship | Partick vs Ayr | 1X | 86% ★★ | 1.16 | 1.08 |  |
+| 15:00 | England · League Two | York vs Crawley Town | 1X | 85% ★ | 1.18 | 1.09 |  |
+| 15:00 | Scotland · League One | Hamilton vs Alloa | 1X | 85% ★ | 1.18 | 1.08 |  |
+| 17:30 | Greece · Super League | Asteras Tripolis vs PAOK | X2 | 84% ★ | 1.19 | 1.10 |  |
+| 02:00 | USA · MLS | Vancouver Whitecaps vs New England Revolution | 1X | 84% ★ | 1.19 | 1.11 |  |
+| 17:30 | England · National League | Worthing vs Gateshead | 1X | 84% ★ | 1.19 | 1.08 |  |
+| 13:00 | Turkey · Süper Lig | Buyuksehyr vs Erzurumspor | 1X | 84% ★ | 1.19 | 1.12 |  |
+| 15:00 | Scotland · Championship | Stenhousemuir vs Inverness C | X2 | 83% ★ | 1.20 | 1.10 |  |
+| 06:00 | Japan · J1 League | Kashima Antlers vs Verdy | 1X | 83% ★ | 1.20 | 1.11 |  |
+| 12:30 | England · Championship | Swansea vs Preston | 1X | 83% ★ | 1.21 | 1.13 |  |
+| 14:30 | Germany · Bundesliga | Leverkusen vs Ein Frankfurt | 1X | 83% ★ | 1.21 | 1.14 |  |
+| 13:00 | Spain · La Liga | Sevilla vs Santander | 1X | 82% ★ | 1.21 | 1.14 |  |
+| 15:00 | Scotland · League One | Airdrie Utd vs Ross County | X2 | 81% ★ | 1.23 | 1.13 |  |
 
 
 ## Sunday 20 December 2026
 
-_No upcoming matches in the published fixtures for this day._
+57 matches analysed across 17 leagues.
+
+### 🔒 Bankers: the day's safest tips
+
+| Kick-off | Match | Market | Tip | Probability | Fair odds | Result |
+|---|---|---|---|---|---|---|
+| 15:00 | Olympiakos vs Panetolikos | Double Chance | 1X | 98% | 1.02 |  |
+| 15:30 | Panathinaikos vs Iraklis | Double Chance | 1X | 96% | 1.05 |  |
+| 19:00 | PSV Eindhoven vs Zwolle | Double Chance | 1X | 95% | 1.05 |  |
+| 20:00 | La Coruna vs Real Madrid | Double Chance | X2 | 91% | 1.09 |  |
+| 16:00 | Carlisle vs Aldershot | Double Chance | 1X | 91% | 1.10 |  |
+| 14:00 | Brighton vs Ipswich | Double Chance | 1X | 90% | 1.11 |  |
+| 19:00 | PSV Eindhoven vs Zwolle | Over 2.5 Goals | Over 2.5 | 82% | 1.21 |  |
+
+### 🔥 BTTS & Over 2.5
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 13:30 | Netherlands · Eredivisie | Cambuur vs Groningen | BTTS & Over 2.5 | 60% ★★ | 1.67 | - |  |
+| 13:30 | Netherlands · Eredivisie | Feyenoord vs Twente | BTTS & Over 2.5 | 60% ★★ | 1.68 | - |  |
+| 15:45 | Netherlands · Eredivisie | Go Ahead Eagles vs Ajax | BTTS & Over 2.5 | 58% ★★ | 1.71 | - |  |
+| 15:30 | Switzerland · Super League | Thun vs Sion | BTTS & Over 2.5 | 57% ★★ | 1.75 | - |  |
+| 15:30 | Switzerland · Super League | Servette vs Young Boys | BTTS & Over 2.5 | 57% ★★ | 1.76 | - |  |
+| 11:15 | Netherlands · Eredivisie | Nijmegen vs Den Haag | BTTS & Over 2.5 | 55% ★★ | 1.80 | - |  |
+| 16:30 | Germany · Bundesliga | Union Berlin vs Hoffenheim | BTTS & Over 2.5 | 55% ★★ | 1.81 | - |  |
+| 19:45 | Italy · Serie A | Atalanta vs Napoli | BTTS & Over 2.5 | 55% ★ | 1.82 | - |  |
+| 12:30 | Germany · 2. Bundesliga | Heidenheim vs Braunschweig | BTTS & Over 2.5 | 54% ★ | 1.86 | - |  |
+| 14:30 | Germany · Bundesliga | Freiburg vs Stuttgart | BTTS & Over 2.5 | 53% ★ | 1.87 | - |  |
+| 16:00 | Turkey · Süper Lig | Besiktas vs Rizespor | BTTS & Over 2.5 | 53% ★ | 1.88 | - |  |
+| 19:00 | Netherlands · Eredivisie | PSV Eindhoven vs Zwolle | BTTS & Over 2.5 | 53% ★ | 1.88 | - |  |
+| 13:00 | Switzerland · Super League | Vaduz vs Lugano | BTTS & Over 2.5 | 53% ★ | 1.89 | - |  |
+| 17:30 | Belgium · Pro League | St. Gilloise vs Club Brugge | BTTS & Over 2.5 | 53% ★ | 1.89 | - |  |
+| 12:30 | Germany · 2. Bundesliga | Hannover vs Kaiserslautern | BTTS & Over 2.5 | 51% ★ | 1.95 | - |  |
+| 12:00 | Scotland · Premiership | Aberdeen vs Celtic | BTTS & Over 2.5 | 51% ★ | 1.96 | - |  |
+| 18:30 | Germany · Bundesliga | Schalke 04 vs M'gladbach | BTTS & Over 2.5 | 51% ★ | 1.96 | - |  |
+| 14:30 | Scotland · Premiership | Rangers vs Hearts | BTTS & Over 2.5 | 50% ★ | 1.98 | - |  |
+| 12:00 | England · National League | Halifax vs Solihull | BTTS & Over 2.5 | 50% ★ | 1.99 | - |  |
+| 15:00 | Belgium · Pro League | St Truiden vs Kortrijk | BTTS & Over 2.5 | 50% ★ | 1.99 | - |  |
+
+### ⚽ Over 2.5 Goals
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 19:00 | Netherlands · Eredivisie | PSV Eindhoven vs Zwolle | Over 2.5 | 82% 🔒 | 1.21 | 1.17 |  |
+| 11:15 | Netherlands · Eredivisie | Nijmegen vs Den Haag | Over 2.5 | 71% ★★ | 1.42 | 1.35 |  |
+| 20:00 | Spain · La Liga | La Coruna vs Real Madrid | Over 2.5 | 70% ★★ | 1.42 | 1.32 |  |
+| 15:45 | Netherlands · Eredivisie | Go Ahead Eagles vs Ajax | Over 2.5 | 70% ★★ | 1.42 | 1.34 |  |
+| 16:00 | Turkey · Süper Lig | Besiktas vs Rizespor | Over 2.5 | 70% ★★ | 1.43 | 1.34 |  |
+| 13:30 | Netherlands · Eredivisie | Feyenoord vs Twente | Over 2.5 | 69% ★★ | 1.45 | 1.38 |  |
+| 13:30 | Netherlands · Eredivisie | Cambuur vs Groningen | Over 2.5 | 69% ★★ | 1.45 | 1.39 |  |
+| 16:00 | England · National League | Carlisle vs Aldershot | Over 2.5 | 68% ★★ | 1.46 | 1.37 |  |
+| 15:30 | Switzerland · Super League | Servette vs Young Boys | Over 2.5 | 67% ★★ | 1.49 | - |  |
+| 15:30 | Switzerland · Super League | Thun vs Sion | Over 2.5 | 67% ★ | 1.49 | - |  |
+| 15:00 | Belgium · Pro League | St Truiden vs Kortrijk | Over 2.5 | 66% ★ | 1.51 | 1.41 |  |
+| 12:00 | Scotland · Premiership | Aberdeen vs Celtic | Over 2.5 | 66% ★ | 1.51 | 1.42 |  |
+| 16:30 | England · Premier League | Arsenal vs Man United | Over 2.5 | 66% ★ | 1.52 | 1.42 |  |
+| 16:30 | Germany · Bundesliga | Union Berlin vs Hoffenheim | Over 2.5 | 66% ★ | 1.52 | 1.43 |  |
+| 15:30 | Greece · Super League | Panathinaikos vs Iraklis | Over 2.5 | 65% ★ | 1.54 | 1.42 |  |
+| 12:30 | Germany · 2. Bundesliga | Heidenheim vs Braunschweig | Over 2.5 | 65% ★ | 1.54 | 1.45 |  |
+| 15:00 | Greece · Super League | Olympiakos vs Panetolikos | Over 2.5 | 65% ★ | 1.54 | 1.39 |  |
+| 19:45 | Italy · Serie A | Atalanta vs Napoli | Over 2.5 | 64% ★ | 1.57 | 1.45 |  |
+| 14:30 | Germany · Bundesliga | Freiburg vs Stuttgart | Over 2.5 | 63% ★ | 1.58 | 1.51 |  |
+| 13:00 | Switzerland · Super League | Vaduz vs Lugano | Over 2.5 | 63% ★ | 1.58 | - |  |
+
+### 🎯 Both Teams To Score
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 13:30 | Netherlands · Eredivisie | Cambuur vs Groningen | BTTS Yes | 69% ★★ | 1.44 | - |  |
+| 13:30 | Netherlands · Eredivisie | Feyenoord vs Twente | BTTS Yes | 69% ★★ | 1.45 | - |  |
+| 15:30 | Switzerland · Super League | Thun vs Sion | BTTS Yes | 67% ★★ | 1.49 | - |  |
+| 15:45 | Netherlands · Eredivisie | Go Ahead Eagles vs Ajax | BTTS Yes | 67% ★★ | 1.50 | - |  |
+| 15:30 | Switzerland · Super League | Servette vs Young Boys | BTTS Yes | 66% ★★ | 1.51 | - |  |
+| 16:30 | Germany · Bundesliga | Union Berlin vs Hoffenheim | BTTS Yes | 65% ★★ | 1.53 | - |  |
+| 19:45 | Italy · Serie A | Atalanta vs Napoli | BTTS Yes | 65% ★ | 1.54 | - |  |
+| 14:30 | Germany · Bundesliga | Freiburg vs Stuttgart | BTTS Yes | 64% ★ | 1.56 | - |  |
+| 12:30 | Germany · 2. Bundesliga | Heidenheim vs Braunschweig | BTTS Yes | 64% ★ | 1.57 | - |  |
+| 11:15 | Netherlands · Eredivisie | Nijmegen vs Den Haag | BTTS Yes | 63% ★ | 1.58 | - |  |
+| 17:30 | Belgium · Pro League | St. Gilloise vs Club Brugge | BTTS Yes | 63% ★ | 1.58 | - |  |
+| 13:00 | Switzerland · Super League | Vaduz vs Lugano | BTTS Yes | 63% ★ | 1.58 | - |  |
+| 12:30 | Germany · 2. Bundesliga | Hannover vs Kaiserslautern | BTTS Yes | 63% ★ | 1.60 | - |  |
+| 18:30 | Germany · Bundesliga | Schalke 04 vs M'gladbach | BTTS Yes | 62% ★ | 1.60 | - |  |
+| 16:00 | Turkey · Süper Lig | Besiktas vs Rizespor | BTTS Yes | 61% ★ | 1.64 | - |  |
+
+### 🛡️ Double Chance
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 15:00 | Greece · Super League | Olympiakos vs Panetolikos | 1X | 98% 🔒 | 1.02 | 0.96 |  |
+| 15:30 | Greece · Super League | Panathinaikos vs Iraklis | 1X | 96% 🔒 | 1.05 | 0.98 |  |
+| 19:00 | Netherlands · Eredivisie | PSV Eindhoven vs Zwolle | 1X | 95% 🔒 | 1.05 | 1.00 |  |
+| 20:00 | Spain · La Liga | La Coruna vs Real Madrid | X2 | 91% 🔒 | 1.09 | 1.03 |  |
+| 16:00 | England · National League | Carlisle vs Aldershot | 1X | 91% 🔒 | 1.10 | 1.01 |  |
+| 14:00 | England · Premier League | Brighton vs Ipswich | 1X | 90% 🔒 | 1.11 | 1.05 |  |
+| 16:30 | England · Premier League | Arsenal vs Man United | 1X | 88% ★★ | 1.14 | 1.08 |  |
+| 20:00 | Spain · Segunda División | Castellon vs Granada | 1X | 87% ★★ | 1.15 | 1.06 |  |
+| 16:15 | Italy · Serie B | Palermo vs Virtus Entella | 1X | 87% ★★ | 1.16 | 1.08 |  |
+| 16:00 | Turkey · Süper Lig | Besiktas vs Rizespor | 1X | 87% ★★ | 1.16 | 1.07 |  |
+| 15:00 | Belgium · Pro League | St Truiden vs Kortrijk | 1X | 86% ★★ | 1.17 | 1.08 |  |
+| 11:15 | Netherlands · Eredivisie | Nijmegen vs Den Haag | 1X | 84% ★ | 1.19 | 1.11 |  |
+| 12:00 | Scotland · Premiership | Aberdeen vs Celtic | X2 | 84% ★ | 1.19 | 1.11 |  |
+| 13:00 | Spain · La Liga | Vallecano vs Malaga | 1X | 83% ★ | 1.20 | 1.14 |  |
+| 17:30 | Spain · Segunda División | Andorra vs Cadiz | 1X | 81% ★ | 1.23 | 1.13 |  |
+| 14:00 | Italy · Serie B | Catanzaro vs Arezzo | 1X | 81% ★ | 1.24 | 1.16 |  |
+| 14:30 | Scotland · Premiership | Rangers vs Hearts | 1X | 80% ★ | 1.25 | 1.15 |  |
 
 ## 📊 Track record
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
 | 🔒 Bankers | 26/28 (93%), ROI +1% | 107/118 (91%), ROI -3% | 248/276 (90%), ROI -5% |
-| BTTS & Over 2.5 | 43/65 (66%) | 194/340 (57%) | 456/817 (56%) |
-| Over 2.5 Goals | 52/67 (78%), ROI +5% | 238/346 (69%), ROI -2% | 561/826 (68%), ROI -3% |
-| Both Teams To Score | 50/72 (69%) | 237/368 (64%) | 545/862 (63%) |
-| Double Chance | 68/79 (86%), ROI -4% | 331/402 (82%), ROI -6% | 802/953 (84%), ROI -5% |
+| BTTS & Over 2.5 | 43/69 (62%) | 194/344 (56%) | 456/821 (56%) |
+| Over 2.5 Goals | 52/70 (74%), ROI +5% | 238/349 (68%), ROI -2% | 561/829 (68%), ROI -3% |
+| Both Teams To Score | 51/76 (67%) | 238/372 (64%) | 546/866 (63%) |
+| Double Chance | 72/83 (87%), ROI -3% | 335/406 (83%), ROI -6% | 806/957 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
