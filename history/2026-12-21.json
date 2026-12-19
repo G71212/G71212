@@ -1,0 +1,859 @@
+{
+ "date": "2026-12-21",
+ "created_at": "2026-12-19T00:53:10+00:00",
+ "updated_at": "2026-12-19T00:53:10+00:00",
+ "fixtures": [
+  {
+   "id": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+   "league": "T1",
+   "league_name": "Turkey · Süper Lig",
+   "date": "2026-12-21",
+   "kickoff": "2026-12-21T17:00:00+00:00",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "expected_goals": [
+    2.12,
+    0.92
+   ],
+   "model_expected_goals": [
+    1.62,
+    0.95
+   ],
+   "rho": -0.0684,
+   "probabilities": {
+    "home": 0.6423,
+    "draw": 0.2109,
+    "away": 0.1468,
+    "over25": 0.5851,
+    "under25": 0.4149,
+    "btts": 0.5355,
+    "btts_over25": 0.4357,
+    "dc_1x": 0.8532,
+    "dc_x2": 0.3577,
+    "dc_12": 0.7891
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1075
+    ],
+    [
+     "1-1",
+     0.0998
+    ],
+    [
+     "2-1",
+     0.0989
+    ]
+   ],
+   "market": {
+    "home": 0.6685,
+    "draw": 0.1904,
+    "away": 0.1411,
+    "over25": 0.6063
+   },
+   "odds": {
+    "home": 1.44,
+    "draw": 4.49,
+    "away": 5.89,
+    "over25": 1.56,
+    "under25": 2.29
+   },
+   "team_matches": [
+    107,
+    49
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-19T00:53:10+00:00"
+  },
+  {
+   "id": "ROU|2026-12-21|Univ. Craiova|Otelul",
+   "league": "ROU",
+   "league_name": "Romania · Superliga",
+   "date": "2026-12-21",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "home": "Univ. Craiova",
+   "away": "Otelul",
+   "expected_goals": [
+    2.08,
+    0.7
+   ],
+   "model_expected_goals": [
+    1.97,
+    0.81
+   ],
+   "rho": 0.0064,
+   "probabilities": {
+    "home": 0.6944,
+    "draw": 0.1904,
+    "away": 0.1152,
+    "over25": 0.5259,
+    "under25": 0.4741,
+    "btts": 0.4411,
+    "btts_over25": 0.3511,
+    "dc_1x": 0.8848,
+    "dc_x2": 0.3056,
+    "dc_12": 0.8096
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1338
+    ],
+    [
+     "1-0",
+     0.1294
+    ],
+    [
+     "2-1",
+     0.0941
+    ]
+   ],
+   "market": {
+    "home": 0.701,
+    "draw": 0.1898,
+    "away": 0.1092,
+    "over25": null
+   },
+   "odds": {
+    "home": 1.37,
+    "draw": 4.36,
+    "away": 7.12,
+    "over25": null,
+    "under25": null
+   },
+   "team_matches": [
+    118,
+    117
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-19T00:53:10+00:00"
+  },
+  {
+   "id": "P1|2026-12-21|Rio Ave|Benfica",
+   "league": "P1",
+   "league_name": "Portugal · Primeira Liga",
+   "date": "2026-12-21",
+   "kickoff": "2026-12-21T18:45:00+00:00",
+   "home": "Rio Ave",
+   "away": "Benfica",
+   "expected_goals": [
+    0.68,
+    3.21
+   ],
+   "model_expected_goals": [
+    0.95,
+    2.18
+   ],
+   "rho": 0.054,
+   "probabilities": {
+    "home": 0.0498,
+    "draw": 0.0917,
+    "away": 0.8585,
+    "over25": 0.7453,
+    "under25": 0.2547,
+    "btts": 0.472,
+    "btts_over25": 0.4297,
+    "dc_1x": 0.1415,
+    "dc_x2": 0.9502,
+    "dc_12": 0.9083
+   },
+   "top_scores": [
+    [
+     "0-3",
+     0.1125
+    ],
+    [
+     "0-2",
+     0.1052
+    ],
+    [
+     "0-4",
+     0.0902
+    ]
+   ],
+   "market": {
+    "home": 0.0383,
+    "draw": 0.0775,
+    "away": 0.8842,
+    "over25": 0.7731
+   },
+   "odds": {
+    "home": 15.88,
+    "draw": 8.74,
+    "away": 1.11,
+    "over25": 1.25,
+    "under25": 3.62
+   },
+   "team_matches": [
+    102,
+    102
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-19T00:53:10+00:00"
+  },
+  {
+   "id": "SP2|2026-12-21|Celta B|Eldense",
+   "league": "SP2",
+   "league_name": "Spain · Segunda División",
+   "date": "2026-12-21",
+   "kickoff": "2026-12-21T19:30:00+00:00",
+   "home": "Celta B",
+   "away": "Eldense",
+   "expected_goals": [
+    1.36,
+    1.35
+   ],
+   "model_expected_goals": [
+    1.36,
+    1.26
+   ],
+   "rho": -0.0199,
+   "probabilities": {
+    "home": 0.3714,
+    "draw": 0.2626,
+    "away": 0.3659,
+    "over25": 0.5081,
+    "under25": 0.4919,
+    "btts": 0.5525,
+    "btts_over25": 0.4278,
+    "dc_1x": 0.6341,
+    "dc_x2": 0.6286,
+    "dc_12": 0.7374
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1247
+    ],
+    [
+     "1-0",
+     0.0883
+    ],
+    [
+     "0-1",
+     0.0875
+    ]
+   ],
+   "market": {
+    "home": 0.3604,
+    "draw": 0.2776,
+    "away": 0.362,
+    "over25": 0.512
+   },
+   "odds": {
+    "home": 2.55,
+    "draw": 3.24,
+    "away": 2.54,
+    "over25": 1.82,
+    "under25": 1.9
+   },
+   "team_matches": [
+    18,
+    81
+   ],
+   "flags": [
+    "Celta B new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-19T00:53:10+00:00"
+  },
+  {
+   "id": "E0|2026-12-21|Chelsea|Aston Villa",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-21",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "expected_goals": [
+    1.83,
+    1.36
+   ],
+   "model_expected_goals": [
+    1.7,
+    1.4
+   ],
+   "rho": -0.0942,
+   "probabilities": {
+    "home": 0.477,
+    "draw": 0.2473,
+    "away": 0.2757,
+    "over25": 0.6175,
+    "under25": 0.3825,
+    "btts": 0.6332,
+    "btts_over25": 0.521,
+    "dc_1x": 0.7243,
+    "dc_x2": 0.523,
+    "dc_12": 0.7527
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1122
+    ],
+    [
+     "2-1",
+     0.0938
+    ],
+    [
+     "1-2",
+     0.0695
+    ]
+   ],
+   "market": {
+    "home": 0.4857,
+    "draw": 0.2426,
+    "away": 0.2716,
+    "over25": 0.6212
+   },
+   "odds": {
+    "home": 1.97,
+    "draw": 3.78,
+    "away": 3.4,
+    "over25": 1.53,
+    "under25": 2.38
+   },
+   "team_matches": [
+    112,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-19T00:53:10+00:00"
+  },
+  {
+   "id": "SP1|2026-12-21|Ath Bilbao|Betis",
+   "league": "SP1",
+   "league_name": "Spain · La Liga",
+   "date": "2026-12-21",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "home": "Ath Bilbao",
+   "away": "Betis",
+   "expected_goals": [
+    1.73,
+    1.19
+   ],
+   "model_expected_goals": [
+    1.56,
+    1.21
+   ],
+   "rho": -0.0408,
+   "probabilities": {
+    "home": 0.4952,
+    "draw": 0.2461,
+    "away": 0.2588,
+    "over25": 0.5592,
+    "under25": 0.4408,
+    "btts": 0.5775,
+    "btts_over25": 0.462,
+    "dc_1x": 0.7412,
+    "dc_x2": 0.5048,
+    "dc_12": 0.7539
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1155
+    ],
+    [
+     "2-1",
+     0.096
+    ],
+    [
+     "1-0",
+     0.0886
+    ]
+   ],
+   "market": {
+    "home": 0.5018,
+    "draw": 0.2466,
+    "away": 0.2516,
+    "over25": 0.5658
+   },
+   "odds": {
+    "home": 1.91,
+    "draw": 3.72,
+    "away": 3.65,
+    "over25": 1.67,
+    "under25": 2.12
+   },
+   "team_matches": [
+    112,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-19T00:53:10+00:00"
+  },
+  {
+   "id": "P1|2026-12-21|Famalicao|Porto",
+   "league": "P1",
+   "league_name": "Portugal · Primeira Liga",
+   "date": "2026-12-21",
+   "kickoff": "2026-12-21T20:45:00+00:00",
+   "home": "Famalicao",
+   "away": "Porto",
+   "expected_goals": [
+    0.78,
+    1.94
+   ],
+   "model_expected_goals": [
+    1.02,
+    1.46
+   ],
+   "rho": 0.054,
+   "probabilities": {
+    "home": 0.1487,
+    "draw": 0.1994,
+    "away": 0.6519,
+    "over25": 0.5128,
+    "under25": 0.4872,
+    "btts": 0.4601,
+    "btts_over25": 0.3658,
+    "dc_1x": 0.3481,
+    "dc_x2": 0.8513,
+    "dc_12": 0.8006
+   },
+   "top_scores": [
+    [
+     "0-1",
+     0.1325
+    ],
+    [
+     "0-2",
+     0.1235
+    ],
+    [
+     "1-2",
+     0.0968
+    ]
+   ],
+   "market": {
+    "home": 0.1262,
+    "draw": 0.1983,
+    "away": 0.6755,
+    "over25": 0.5284
+   },
+   "odds": {
+    "home": 6.6,
+    "draw": 4.37,
+    "away": 1.43,
+    "over25": 1.77,
+    "under25": 1.96
+   },
+   "team_matches": [
+    102,
+    102
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-19T00:53:10+00:00"
+  }
+ ],
+ "picks": {
+  "btts_over25": [
+   {
+    "market": "btts_over25",
+    "match_id": "E0|2026-12-21|Chelsea|Aston Villa",
+    "league": "E0",
+    "kickoff": "2026-12-21T20:00:00+00:00",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.521,
+    "fair_odds": 1.92,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SP1|2026-12-21|Ath Bilbao|Betis",
+    "league": "SP1",
+    "kickoff": "2026-12-21T20:00:00+00:00",
+    "home": "Ath Bilbao",
+    "away": "Betis",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.462,
+    "fair_odds": 2.16,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+    "league": "T1",
+    "kickoff": "2026-12-21T17:00:00+00:00",
+    "home": "Trabzonspor",
+    "away": "Kocaelispor",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4357,
+    "fair_odds": 2.3,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "P1|2026-12-21|Rio Ave|Benfica",
+    "league": "P1",
+    "kickoff": "2026-12-21T18:45:00+00:00",
+    "home": "Rio Ave",
+    "away": "Benfica",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4297,
+    "fair_odds": 2.33,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SP2|2026-12-21|Celta B|Eldense",
+    "league": "SP2",
+    "kickoff": "2026-12-21T19:30:00+00:00",
+    "home": "Celta B",
+    "away": "Eldense",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4278,
+    "fair_odds": 2.34,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "over25": [
+   {
+    "market": "over25",
+    "match_id": "P1|2026-12-21|Rio Ave|Benfica",
+    "league": "P1",
+    "kickoff": "2026-12-21T18:45:00+00:00",
+    "home": "Rio Ave",
+    "away": "Benfica",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.7453,
+    "fair_odds": 1.34,
+    "market_odds": 1.25,
+    "edge": -0.0684,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E0|2026-12-21|Chelsea|Aston Villa",
+    "league": "E0",
+    "kickoff": "2026-12-21T20:00:00+00:00",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.6175,
+    "fair_odds": 1.62,
+    "market_odds": 1.53,
+    "edge": -0.0552,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+    "league": "T1",
+    "kickoff": "2026-12-21T17:00:00+00:00",
+    "home": "Trabzonspor",
+    "away": "Kocaelispor",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5851,
+    "fair_odds": 1.71,
+    "market_odds": 1.56,
+    "edge": -0.0873,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SP1|2026-12-21|Ath Bilbao|Betis",
+    "league": "SP1",
+    "kickoff": "2026-12-21T20:00:00+00:00",
+    "home": "Ath Bilbao",
+    "away": "Betis",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5592,
+    "fair_odds": 1.79,
+    "market_odds": 1.67,
+    "edge": -0.0662,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "ROU|2026-12-21|Univ. Craiova|Otelul",
+    "league": "ROU",
+    "kickoff": "2026-12-21T18:00:00+00:00",
+    "home": "Univ. Craiova",
+    "away": "Otelul",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5259,
+    "fair_odds": 1.9,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "P1|2026-12-21|Famalicao|Porto",
+    "league": "P1",
+    "kickoff": "2026-12-21T20:45:00+00:00",
+    "home": "Famalicao",
+    "away": "Porto",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5128,
+    "fair_odds": 1.95,
+    "market_odds": 1.77,
+    "edge": -0.0923,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SP2|2026-12-21|Celta B|Eldense",
+    "league": "SP2",
+    "kickoff": "2026-12-21T19:30:00+00:00",
+    "home": "Celta B",
+    "away": "Eldense",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5081,
+    "fair_odds": 1.97,
+    "market_odds": 1.82,
+    "edge": -0.0752,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "btts": [
+   {
+    "market": "btts",
+    "match_id": "E0|2026-12-21|Chelsea|Aston Villa",
+    "league": "E0",
+    "kickoff": "2026-12-21T20:00:00+00:00",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6332,
+    "fair_odds": 1.58,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SP1|2026-12-21|Ath Bilbao|Betis",
+    "league": "SP1",
+    "kickoff": "2026-12-21T20:00:00+00:00",
+    "home": "Ath Bilbao",
+    "away": "Betis",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5775,
+    "fair_odds": 1.73,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SP2|2026-12-21|Celta B|Eldense",
+    "league": "SP2",
+    "kickoff": "2026-12-21T19:30:00+00:00",
+    "home": "Celta B",
+    "away": "Eldense",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5525,
+    "fair_odds": 1.81,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+    "league": "T1",
+    "kickoff": "2026-12-21T17:00:00+00:00",
+    "home": "Trabzonspor",
+    "away": "Kocaelispor",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5355,
+    "fair_odds": 1.87,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "double_chance": [
+   {
+    "market": "double_chance",
+    "match_id": "P1|2026-12-21|Rio Ave|Benfica",
+    "league": "P1",
+    "kickoff": "2026-12-21T18:45:00+00:00",
+    "home": "Rio Ave",
+    "away": "Benfica",
+    "selection": "X2",
+    "tier": "banker",
+    "probability": 0.9502,
+    "fair_odds": 1.05,
+    "market_odds": 0.98,
+    "edge": -0.0641,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "ROU|2026-12-21|Univ. Craiova|Otelul",
+    "league": "ROU",
+    "kickoff": "2026-12-21T18:00:00+00:00",
+    "home": "Univ. Craiova",
+    "away": "Otelul",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.8848,
+    "fair_odds": 1.13,
+    "market_odds": 1.04,
+    "edge": -0.0776,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "T1|2026-12-21|Trabzonspor|Kocaelispor",
+    "league": "T1",
+    "kickoff": "2026-12-21T17:00:00+00:00",
+    "home": "Trabzonspor",
+    "away": "Kocaelispor",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8532,
+    "fair_odds": 1.17,
+    "market_odds": 1.09,
+    "edge": -0.0697,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "P1|2026-12-21|Famalicao|Porto",
+    "league": "P1",
+    "kickoff": "2026-12-21T20:45:00+00:00",
+    "home": "Famalicao",
+    "away": "Porto",
+    "selection": "X2",
+    "tier": "strong",
+    "probability": 0.8513,
+    "fair_odds": 1.17,
+    "market_odds": 1.08,
+    "edge": -0.0828,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SP1|2026-12-21|Ath Bilbao|Betis",
+    "league": "SP1",
+    "kickoff": "2026-12-21T20:00:00+00:00",
+    "home": "Ath Bilbao",
+    "away": "Betis",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7539,
+    "fair_odds": 1.33,
+    "market_odds": 1.25,
+    "edge": -0.0547,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E0|2026-12-21|Chelsea|Aston Villa",
+    "league": "E0",
+    "kickoff": "2026-12-21T20:00:00+00:00",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7527,
+    "fair_odds": 1.33,
+    "market_odds": 1.25,
+    "edge": -0.0612,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SP2|2026-12-21|Celta B|Eldense",
+    "league": "SP2",
+    "kickoff": "2026-12-21T19:30:00+00:00",
+    "home": "Celta B",
+    "away": "Eldense",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7374,
+    "fair_odds": 1.36,
+    "market_odds": 1.27,
+    "edge": -0.0617,
+    "published_at": "2026-12-19T00:53:10+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ]
+ },
+ "notified": []
+}

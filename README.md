@@ -1,50 +1,10 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-18 21:09 UTC · kick-off times in UTC_
+_Generated 2026-12-19 00:53 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
 _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below the usual confidence bar_
-
-## Thursday 17 December 2026
-
-2 matches analysed across 2 leagues.
-
-**Results:** ✅ 2 won · ❌ 2 lost · 4 pending
-
-### 🔥 BTTS & Over 2.5
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 20:00 | England · League Two | Crewe vs Salford | BTTS & Over 2.5 | 46% ☆ | 2.16 | - |  |
-| 19:00 | Poland · Ekstraklasa | Wisla Plock vs Lech Poznan | BTTS & Over 2.5 | 42% ☆ | 2.36 | - | ❌ 1-1 |
-
-### ⚽ Over 2.5 Goals
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 20:00 | England · League Two | Crewe vs Salford | Over 2.5 | 55% ☆ | 1.82 | 1.66 |  |
-| 19:00 | Poland · Ekstraklasa | Wisla Plock vs Lech Poznan | Over 2.5 | 52% ☆ | 1.91 | - | ❌ 1-1 |
-
-### 🎯 Both Teams To Score
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 20:00 | England · League Two | Crewe vs Salford | BTTS Yes | 58% ☆ | 1.72 | - |  |
-| 19:00 | Poland · Ekstraklasa | Wisla Plock vs Lech Poznan | BTTS Yes | 55% ☆ | 1.82 | - | ✅ 1-1 |
-
-### 🛡️ Double Chance
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 19:00 | Poland · Ekstraklasa | Wisla Plock vs Lech Poznan | X2 | 77% ☆ | 1.30 | 1.21 | ✅ 1-1 |
-| 20:00 | England · League Two | Crewe vs Salford | 12 | 75% ☆ | 1.34 | 1.25 |  |
-
-
-## Friday 18 December 2026
-
-_No upcoming matches in the published fixtures for this day._
-
 
 ## Saturday 19 December 2026
 
@@ -271,15 +231,70 @@ _No upcoming matches in the published fixtures for this day._
 | 14:00 | Italy · Serie B | Catanzaro vs Arezzo | 1X | 81% ★ | 1.24 | 1.16 |  |
 | 14:30 | Scotland · Premiership | Rangers vs Hearts | 1X | 80% ★ | 1.25 | 1.15 |  |
 
+
+## Monday 21 December 2026
+
+7 matches analysed across 6 leagues.
+
+### 🔒 Bankers: the day's safest tips
+
+| Kick-off | Match | Market | Tip | Probability | Fair odds | Result |
+|---|---|---|---|---|---|---|
+| 18:45 | Rio Ave vs Benfica | Double Chance | X2 | 95% | 1.05 |  |
+| 18:00 | Univ. Craiova vs Otelul | Double Chance | 1X | 88% | 1.13 |  |
+
+### 🔥 BTTS & Over 2.5
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 20:00 | England · Premier League | Chelsea vs Aston Villa | BTTS & Over 2.5 | 52% ★ | 1.92 | - |  |
+| 20:00 | Spain · La Liga | Ath Bilbao vs Betis | BTTS & Over 2.5 | 46% ☆ | 2.16 | - |  |
+| 17:00 | Turkey · Süper Lig | Trabzonspor vs Kocaelispor | BTTS & Over 2.5 | 44% ☆ | 2.30 | - |  |
+| 18:45 | Portugal · Primeira Liga | Rio Ave vs Benfica | BTTS & Over 2.5 | 43% ☆ | 2.33 | - |  |
+| 19:30 | Spain · Segunda División | Celta B vs Eldense | BTTS & Over 2.5 | 43% ☆ | 2.34 | - |  |
+
+### ⚽ Over 2.5 Goals
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 18:45 | Portugal · Primeira Liga | Rio Ave vs Benfica | Over 2.5 | 75% ★★★ | 1.34 | 1.25 |  |
+| 20:00 | England · Premier League | Chelsea vs Aston Villa | Over 2.5 | 62% ☆ | 1.62 | 1.53 |  |
+| 17:00 | Turkey · Süper Lig | Trabzonspor vs Kocaelispor | Over 2.5 | 59% ☆ | 1.71 | 1.56 |  |
+| 20:00 | Spain · La Liga | Ath Bilbao vs Betis | Over 2.5 | 56% ☆ | 1.79 | 1.67 |  |
+| 18:00 | Romania · Superliga | Univ. Craiova vs Otelul | Over 2.5 | 53% ☆ | 1.90 | - |  |
+| 20:45 | Portugal · Primeira Liga | Famalicao vs Porto | Over 2.5 | 51% ☆ | 1.95 | 1.77 |  |
+| 19:30 | Spain · Segunda División | Celta B vs Eldense | Over 2.5 | 51% ☆ | 1.97 | 1.82 |  |
+
+### 🎯 Both Teams To Score
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 20:00 | England · Premier League | Chelsea vs Aston Villa | BTTS Yes | 63% ★ | 1.58 | - |  |
+| 20:00 | Spain · La Liga | Ath Bilbao vs Betis | BTTS Yes | 58% ☆ | 1.73 | - |  |
+| 19:30 | Spain · Segunda División | Celta B vs Eldense | BTTS Yes | 55% ☆ | 1.81 | - |  |
+| 17:00 | Turkey · Süper Lig | Trabzonspor vs Kocaelispor | BTTS Yes | 54% ☆ | 1.87 | - |  |
+
+### 🛡️ Double Chance
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 18:45 | Portugal · Primeira Liga | Rio Ave vs Benfica | X2 | 95% 🔒 | 1.05 | 0.98 |  |
+| 18:00 | Romania · Superliga | Univ. Craiova vs Otelul | 1X | 88% 🔒 | 1.13 | 1.04 |  |
+| 17:00 | Turkey · Süper Lig | Trabzonspor vs Kocaelispor | 1X | 85% ★★ | 1.17 | 1.09 |  |
+| 20:45 | Portugal · Primeira Liga | Famalicao vs Porto | X2 | 85% ★★ | 1.17 | 1.08 |  |
+| 20:00 | Spain · La Liga | Ath Bilbao vs Betis | 12 | 75% ☆ | 1.33 | 1.25 |  |
+| 20:00 | England · Premier League | Chelsea vs Aston Villa | 12 | 75% ☆ | 1.33 | 1.25 |  |
+| 19:30 | Spain · Segunda División | Celta B vs Eldense | 12 | 74% ☆ | 1.36 | 1.27 |  |
+
 ## 📊 Track record
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
-| 🔒 Bankers | 26/28 (93%), ROI +1% | 107/118 (91%), ROI -3% | 248/276 (90%), ROI -5% |
-| BTTS & Over 2.5 | 43/69 (62%) | 194/344 (56%) | 456/821 (56%) |
-| Over 2.5 Goals | 52/70 (74%), ROI +5% | 238/349 (68%), ROI -2% | 561/829 (68%), ROI -3% |
-| Both Teams To Score | 51/76 (67%) | 238/372 (64%) | 546/866 (63%) |
-| Double Chance | 72/83 (87%), ROI -3% | 335/406 (83%), ROI -6% | 806/957 (84%), ROI -5% |
+| 🔒 Bankers | 17/18 (94%), ROI +6% | 107/118 (91%), ROI -3% | 248/276 (90%), ROI -5% |
+| BTTS & Over 2.5 | 26/44 (59%) | 194/343 (57%) | 456/821 (56%) |
+| Over 2.5 Goals | 32/44 (73%), ROI +10% | 238/349 (68%), ROI -2% | 561/829 (68%), ROI -3% |
+| Both Teams To Score | 31/49 (63%) | 238/371 (64%) | 546/866 (63%) |
+| Double Chance | 47/52 (90%), ROI +2% | 332/402 (83%), ROI -6% | 806/957 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
