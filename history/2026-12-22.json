@@ -1,13 +1,399 @@
 {
  "date": "2026-12-22",
  "created_at": "2026-12-20T00:00:00+00:00",
- "updated_at": "2026-12-22T02:51:44+00:00",
- "fixtures": [],
+ "updated_at": "2026-12-22T12:45:14+00:00",
+ "fixtures": [
+  {
+   "id": "P1|2026-12-22|Sp Braga|Academico Viseu",
+   "league": "P1",
+   "league_name": "Portugal · Primeira Liga",
+   "date": "2026-12-22",
+   "kickoff": "2026-12-22T18:45:00+00:00",
+   "home": "Sp Braga",
+   "away": "Academico Viseu",
+   "expected_goals": [
+    2.15,
+    0.88
+   ],
+   "model_expected_goals": [
+    1.93,
+    0.96
+   ],
+   "rho": 0.0381,
+   "probabilities": {
+    "home": 0.6687,
+    "draw": 0.1862,
+    "away": 0.1451,
+    "over25": 0.5826,
+    "under25": 0.4174,
+    "btts": 0.5124,
+    "btts_over25": 0.4245,
+    "dc_1x": 0.8549,
+    "dc_x2": 0.3313,
+    "dc_12": 0.8138
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.112
+    ],
+    [
+     "1-0",
+     0.1077
+    ],
+    [
+     "2-1",
+     0.0982
+    ]
+   ],
+   "market": {
+    "home": 0.673,
+    "draw": 0.1952,
+    "away": 0.1318,
+    "over25": 0.5885
+   },
+   "odds": {
+    "home": 1.44,
+    "draw": 4.5,
+    "away": 6.46,
+    "over25": 1.61,
+    "under25": 2.22
+   },
+   "team_matches": [
+    102,
+    14
+   ],
+   "flags": [
+    "Academico Viseu new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-22T12:45:14+00:00"
+  },
+  {
+   "id": "E2|2026-12-22|Mansfield|Leyton Orient",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-22",
+   "kickoff": "2026-12-22T19:45:00+00:00",
+   "home": "Mansfield",
+   "away": "Leyton Orient",
+   "expected_goals": [
+    1.7,
+    1.29
+   ],
+   "model_expected_goals": [
+    1.45,
+    1.2
+   ],
+   "rho": -0.0109,
+   "probabilities": {
+    "home": 0.4695,
+    "draw": 0.2407,
+    "away": 0.2898,
+    "over25": 0.5731,
+    "under25": 0.4269,
+    "btts": 0.5924,
+    "btts_over25": 0.4807,
+    "dc_1x": 0.7102,
+    "dc_x2": 0.5305,
+    "dc_12": 0.7593
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1117
+    ],
+    [
+     "2-1",
+     0.0938
+    ],
+    [
+     "1-0",
+     0.0847
+    ]
+   ],
+   "market": {
+    "home": 0.4676,
+    "draw": 0.2566,
+    "away": 0.2758,
+    "over25": 0.5875
+   },
+   "odds": {
+    "home": 2.03,
+    "draw": 3.55,
+    "away": 3.32,
+    "over25": 1.61,
+    "under25": 2.21
+   },
+   "team_matches": [
+    110,
+    135
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-22T12:45:14+00:00"
+  },
+  {
+   "id": "P1|2026-12-22|Sp Lisbon|Estoril",
+   "league": "P1",
+   "league_name": "Portugal · Primeira Liga",
+   "date": "2026-12-22",
+   "kickoff": "2026-12-22T20:45:00+00:00",
+   "home": "Sp Lisbon",
+   "away": "Estoril",
+   "expected_goals": [
+    2.96,
+    0.73
+   ],
+   "model_expected_goals": [
+    2.61,
+    0.96
+   ],
+   "rho": 0.0381,
+   "probabilities": {
+    "home": 0.8234,
+    "draw": 0.1119,
+    "away": 0.0647,
+    "over25": 0.7138,
+    "under25": 0.2862,
+    "btts": 0.4901,
+    "btts_over25": 0.4383,
+    "dc_1x": 0.9353,
+    "dc_x2": 0.1766,
+    "dc_12": 0.8881
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1091
+    ],
+    [
+     "3-0",
+     0.1077
+    ],
+    [
+     "4-0",
+     0.0798
+    ]
+   ],
+   "market": {
+    "home": 0.8369,
+    "draw": 0.1056,
+    "away": 0.0575,
+    "over25": 0.7193
+   },
+   "odds": {
+    "home": 1.17,
+    "draw": 7.26,
+    "away": 12.41,
+    "over25": 1.34,
+    "under25": 3.09
+   },
+   "team_matches": [
+    102,
+    101
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-22T12:45:14+00:00"
+  }
+ ],
  "picks": {
-  "btts_over25": [],
-  "over25": [],
-  "btts": [],
-  "double_chance": []
+  "btts_over25": [
+   {
+    "market": "btts_over25",
+    "match_id": "E2|2026-12-22|Mansfield|Leyton Orient",
+    "league": "E2",
+    "kickoff": "2026-12-22T19:45:00+00:00",
+    "home": "Mansfield",
+    "away": "Leyton Orient",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4807,
+    "fair_odds": 2.08,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "P1|2026-12-22|Sp Lisbon|Estoril",
+    "league": "P1",
+    "kickoff": "2026-12-22T20:45:00+00:00",
+    "home": "Sp Lisbon",
+    "away": "Estoril",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4383,
+    "fair_odds": 2.28,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "P1|2026-12-22|Sp Braga|Academico Viseu",
+    "league": "P1",
+    "kickoff": "2026-12-22T18:45:00+00:00",
+    "home": "Sp Braga",
+    "away": "Academico Viseu",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4245,
+    "fair_odds": 2.36,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "over25": [
+   {
+    "market": "over25",
+    "match_id": "P1|2026-12-22|Sp Lisbon|Estoril",
+    "league": "P1",
+    "kickoff": "2026-12-22T20:45:00+00:00",
+    "home": "Sp Lisbon",
+    "away": "Estoril",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.7138,
+    "fair_odds": 1.4,
+    "market_odds": 1.34,
+    "edge": -0.0435,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "P1|2026-12-22|Sp Braga|Academico Viseu",
+    "league": "P1",
+    "kickoff": "2026-12-22T18:45:00+00:00",
+    "home": "Sp Braga",
+    "away": "Academico Viseu",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5826,
+    "fair_odds": 1.72,
+    "market_odds": 1.61,
+    "edge": -0.0621,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E2|2026-12-22|Mansfield|Leyton Orient",
+    "league": "E2",
+    "kickoff": "2026-12-22T19:45:00+00:00",
+    "home": "Mansfield",
+    "away": "Leyton Orient",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5731,
+    "fair_odds": 1.74,
+    "market_odds": 1.61,
+    "edge": -0.0773,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "btts": [
+   {
+    "market": "btts",
+    "match_id": "E2|2026-12-22|Mansfield|Leyton Orient",
+    "league": "E2",
+    "kickoff": "2026-12-22T19:45:00+00:00",
+    "home": "Mansfield",
+    "away": "Leyton Orient",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5924,
+    "fair_odds": 1.69,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "P1|2026-12-22|Sp Braga|Academico Viseu",
+    "league": "P1",
+    "kickoff": "2026-12-22T18:45:00+00:00",
+    "home": "Sp Braga",
+    "away": "Academico Viseu",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5124,
+    "fair_odds": 1.95,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "double_chance": [
+   {
+    "market": "double_chance",
+    "match_id": "P1|2026-12-22|Sp Lisbon|Estoril",
+    "league": "P1",
+    "kickoff": "2026-12-22T20:45:00+00:00",
+    "home": "Sp Lisbon",
+    "away": "Estoril",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.9353,
+    "fair_odds": 1.07,
+    "market_odds": 1.01,
+    "edge": -0.0576,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "P1|2026-12-22|Sp Braga|Academico Viseu",
+    "league": "P1",
+    "kickoff": "2026-12-22T18:45:00+00:00",
+    "home": "Sp Braga",
+    "away": "Academico Viseu",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8549,
+    "fair_odds": 1.17,
+    "market_odds": 1.09,
+    "edge": -0.0674,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E2|2026-12-22|Mansfield|Leyton Orient",
+    "league": "E2",
+    "kickoff": "2026-12-22T19:45:00+00:00",
+    "home": "Mansfield",
+    "away": "Leyton Orient",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7593,
+    "fair_odds": 1.32,
+    "market_odds": 1.26,
+    "edge": -0.0434,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ]
  },
  "notified": []
 }

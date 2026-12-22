@@ -1,13 +1,910 @@
 {
  "date": "2026-12-23",
  "created_at": "2026-12-21T00:43:12+00:00",
- "updated_at": "2026-12-22T02:51:44+00:00",
- "fixtures": [],
+ "updated_at": "2026-12-22T12:45:14+00:00",
+ "fixtures": [
+  {
+   "id": "G1|2026-12-23|Olympiakos|AEK",
+   "league": "G1",
+   "league_name": "Greece · Super League",
+   "date": "2026-12-23",
+   "kickoff": "2026-12-23T18:00:00+00:00",
+   "home": "Olympiakos",
+   "away": "AEK",
+   "expected_goals": [
+    1.63,
+    1.04
+   ],
+   "model_expected_goals": [
+    1.39,
+    1.06
+   ],
+   "rho": -0.138,
+   "probabilities": {
+    "home": 0.4954,
+    "draw": 0.2789,
+    "away": 0.2257,
+    "over25": 0.5,
+    "under25": 0.5,
+    "btts": 0.5368,
+    "btts_over25": 0.4033,
+    "dc_1x": 0.7743,
+    "dc_x2": 0.5046,
+    "dc_12": 0.7211
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1334
+    ],
+    [
+     "1-0",
+     0.0964
+    ],
+    [
+     "2-1",
+     0.0957
+    ]
+   ],
+   "market": {
+    "home": 0.5164,
+    "draw": 0.2565,
+    "away": 0.227,
+    "over25": 0.5106
+   },
+   "odds": {
+    "home": 1.83,
+    "draw": 3.47,
+    "away": 3.88,
+    "over25": 1.82,
+    "under25": 1.89
+   },
+   "team_matches": [
+    99,
+    99
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-22T12:45:14+00:00"
+  },
+  {
+   "id": "SC1|2026-12-23|Arbroath|Inverness C",
+   "league": "SC1",
+   "league_name": "Scotland · Championship",
+   "date": "2026-12-23",
+   "kickoff": "2026-12-23T19:30:00+00:00",
+   "home": "Arbroath",
+   "away": "Inverness C",
+   "expected_goals": [
+    1.05,
+    1.68
+   ],
+   "model_expected_goals": [
+    1.24,
+    1.27
+   ],
+   "rho": -0.1211,
+   "probabilities": {
+    "home": 0.2232,
+    "draw": 0.2696,
+    "away": 0.5072,
+    "over25": 0.5155,
+    "under25": 0.4845,
+    "btts": 0.5443,
+    "btts_over25": 0.4155,
+    "dc_1x": 0.4928,
+    "dc_x2": 0.7768,
+    "dc_12": 0.7304
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1288
+    ],
+    [
+     "1-2",
+     0.0967
+    ],
+    [
+     "0-1",
+     0.0951
+    ]
+   ],
+   "market": {
+    "home": 0.2137,
+    "draw": 0.2413,
+    "away": 0.545,
+    "over25": 0.5288
+   },
+   "odds": {
+    "home": 4.03,
+    "draw": 3.61,
+    "away": 1.73,
+    "over25": 1.76,
+    "under25": 1.95
+   },
+   "team_matches": [
+    75,
+    38
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-22T12:45:14+00:00"
+  },
+  {
+   "id": "SC1|2026-12-23|Ayr|Morton",
+   "league": "SC1",
+   "league_name": "Scotland · Championship",
+   "date": "2026-12-23",
+   "kickoff": "2026-12-23T19:45:00+00:00",
+   "home": "Ayr",
+   "away": "Morton",
+   "expected_goals": [
+    1.81,
+    0.95
+   ],
+   "model_expected_goals": [
+    1.56,
+    1.05
+   ],
+   "rho": -0.1211,
+   "probabilities": {
+    "home": 0.562,
+    "draw": 0.2554,
+    "away": 0.1826,
+    "over25": 0.5214,
+    "under25": 0.4786,
+    "btts": 0.5268,
+    "btts_over25": 0.4047,
+    "dc_1x": 0.8174,
+    "dc_x2": 0.438,
+    "dc_12": 0.7446
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1221
+    ],
+    [
+     "2-0",
+     0.1034
+    ],
+    [
+     "1-0",
+     0.1011
+    ]
+   ],
+   "market": {
+    "home": 0.5855,
+    "draw": 0.2328,
+    "away": 0.1817,
+    "over25": 0.5288
+   },
+   "odds": {
+    "home": 1.62,
+    "draw": 3.72,
+    "away": 4.65,
+    "over25": 1.76,
+    "under25": 1.95
+   },
+   "team_matches": [
+    110,
+    110
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-22T12:45:14+00:00"
+  },
+  {
+   "id": "SC2|2026-12-23|Alloa|East Fife",
+   "league": "SC2",
+   "league_name": "Scotland · League One",
+   "date": "2026-12-23",
+   "kickoff": "2026-12-23T19:45:00+00:00",
+   "home": "Alloa",
+   "away": "East Fife",
+   "expected_goals": [
+    1.68,
+    1.07
+   ],
+   "model_expected_goals": [
+    1.57,
+    1.04
+   ],
+   "rho": -0.0802,
+   "probabilities": {
+    "home": 0.5067,
+    "draw": 0.2603,
+    "away": 0.233,
+    "over25": 0.5197,
+    "under25": 0.4803,
+    "btts": 0.5448,
+    "btts_over25": 0.4208,
+    "dc_1x": 0.767,
+    "dc_x2": 0.4933,
+    "dc_12": 0.7397
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.124
+    ],
+    [
+     "1-0",
+     0.0978
+    ],
+    [
+     "2-1",
+     0.0965
+    ]
+   ],
+   "market": {
+    "home": 0.5173,
+    "draw": 0.2447,
+    "away": 0.238,
+    "over25": 0.5262
+   },
+   "odds": {
+    "home": 1.81,
+    "draw": 3.55,
+    "away": 3.64,
+    "over25": 1.76,
+    "under25": 1.93
+   },
+   "team_matches": [
+    110,
+    55
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-22T12:45:14+00:00"
+  },
+  {
+   "id": "SC2|2026-12-23|Ross County|Montrose",
+   "league": "SC2",
+   "league_name": "Scotland · League One",
+   "date": "2026-12-23",
+   "kickoff": "2026-12-23T19:45:00+00:00",
+   "home": "Ross County",
+   "away": "Montrose",
+   "expected_goals": [
+    3.37,
+    0.59
+   ],
+   "model_expected_goals": [
+    3.07,
+    0.9
+   ],
+   "rho": -0.0802,
+   "probabilities": {
+    "home": 0.8826,
+    "draw": 0.0865,
+    "away": 0.0309,
+    "over25": 0.7551,
+    "under25": 0.2449,
+    "btts": 0.4316,
+    "btts_over25": 0.3907,
+    "dc_1x": 0.9691,
+    "dc_x2": 0.1174,
+    "dc_12": 0.9135
+   },
+   "top_scores": [
+    [
+     "3-0",
+     0.122
+    ],
+    [
+     "2-0",
+     0.1087
+    ],
+    [
+     "4-0",
+     0.1027
+    ]
+   ],
+   "market": {
+    "home": 0.8982,
+    "draw": 0.0706,
+    "away": 0.0312,
+    "over25": 0.757
+   },
+   "odds": {
+    "home": 1.09,
+    "draw": 8.4,
+    "away": 16.17,
+    "over25": 1.27,
+    "under25": 3.37
+   },
+   "team_matches": [
+    19,
+    110
+   ],
+   "flags": [
+    "Ross County relegated"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-22T12:45:14+00:00"
+  },
+  {
+   "id": "SC3|2026-12-23|Elgin|Forfar",
+   "league": "SC3",
+   "league_name": "Scotland · League Two",
+   "date": "2026-12-23",
+   "kickoff": "2026-12-23T19:45:00+00:00",
+   "home": "Elgin",
+   "away": "Forfar",
+   "expected_goals": [
+    2.0,
+    1.01
+   ],
+   "model_expected_goals": [
+    1.59,
+    1.17
+   ],
+   "rho": -0.0503,
+   "probabilities": {
+    "home": 0.5989,
+    "draw": 0.222,
+    "away": 0.1791,
+    "over25": 0.578,
+    "under25": 0.422,
+    "btts": 0.5535,
+    "btts_over25": 0.4489,
+    "dc_1x": 0.8209,
+    "dc_x2": 0.4011,
+    "dc_12": 0.778
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1046
+    ],
+    [
+     "2-1",
+     0.0996
+    ],
+    [
+     "2-0",
+     0.0989
+    ]
+   ],
+   "market": {
+    "home": 0.6258,
+    "draw": 0.2066,
+    "away": 0.1676,
+    "over25": 0.5901
+   },
+   "odds": {
+    "home": 1.52,
+    "draw": 4.09,
+    "away": 4.93,
+    "over25": 1.59,
+    "under25": 2.19
+   },
+   "team_matches": [
+    110,
+    108
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-22T12:45:14+00:00"
+  },
+  {
+   "id": "SC3|2026-12-23|Stranraer|Annan Athletic",
+   "league": "SC3",
+   "league_name": "Scotland · League Two",
+   "date": "2026-12-23",
+   "kickoff": "2026-12-23T19:45:00+00:00",
+   "home": "Stranraer",
+   "away": "Annan Athletic",
+   "expected_goals": [
+    2.08,
+    0.88
+   ],
+   "model_expected_goals": [
+    1.67,
+    1.0
+   ],
+   "rho": -0.0503,
+   "probabilities": {
+    "home": 0.6474,
+    "draw": 0.2092,
+    "away": 0.1434,
+    "over25": 0.5674,
+    "under25": 0.4326,
+    "btts": 0.5158,
+    "btts_over25": 0.4163,
+    "dc_1x": 0.8566,
+    "dc_x2": 0.3526,
+    "dc_12": 0.7908
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1125
+    ],
+    [
+     "1-0",
+     0.1033
+    ],
+    [
+     "1-1",
+     0.0995
+    ]
+   ],
+   "market": {
+    "home": 0.6727,
+    "draw": 0.1918,
+    "away": 0.1355,
+    "over25": 0.5816
+   },
+   "odds": {
+    "home": 1.42,
+    "draw": 4.31,
+    "away": 5.86,
+    "over25": 1.61,
+    "under25": 2.15
+   },
+   "team_matches": [
+    108,
+    54
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-22T12:45:14+00:00"
+  }
+ ],
  "picks": {
-  "btts_over25": [],
-  "over25": [],
-  "btts": [],
-  "double_chance": []
+  "btts_over25": [
+   {
+    "market": "btts_over25",
+    "match_id": "SC3|2026-12-23|Elgin|Forfar",
+    "league": "SC3",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Elgin",
+    "away": "Forfar",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4489,
+    "fair_odds": 2.23,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC2|2026-12-23|Alloa|East Fife",
+    "league": "SC2",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Alloa",
+    "away": "East Fife",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4208,
+    "fair_odds": 2.38,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC3|2026-12-23|Stranraer|Annan Athletic",
+    "league": "SC3",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Stranraer",
+    "away": "Annan Athletic",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4163,
+    "fair_odds": 2.4,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC1|2026-12-23|Arbroath|Inverness C",
+    "league": "SC1",
+    "kickoff": "2026-12-23T19:30:00+00:00",
+    "home": "Arbroath",
+    "away": "Inverness C",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4155,
+    "fair_odds": 2.41,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC1|2026-12-23|Ayr|Morton",
+    "league": "SC1",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Ayr",
+    "away": "Morton",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4047,
+    "fair_odds": 2.47,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "G1|2026-12-23|Olympiakos|AEK",
+    "league": "G1",
+    "kickoff": "2026-12-23T18:00:00+00:00",
+    "home": "Olympiakos",
+    "away": "AEK",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4033,
+    "fair_odds": 2.48,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "over25": [
+   {
+    "market": "over25",
+    "match_id": "SC2|2026-12-23|Ross County|Montrose",
+    "league": "SC2",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Ross County",
+    "away": "Montrose",
+    "selection": "Over 2.5",
+    "tier": "banker",
+    "probability": 0.7551,
+    "fair_odds": 1.32,
+    "market_odds": 1.27,
+    "edge": -0.041,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC3|2026-12-23|Elgin|Forfar",
+    "league": "SC3",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Elgin",
+    "away": "Forfar",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.578,
+    "fair_odds": 1.73,
+    "market_odds": 1.59,
+    "edge": -0.081,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC3|2026-12-23|Stranraer|Annan Athletic",
+    "league": "SC3",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Stranraer",
+    "away": "Annan Athletic",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5674,
+    "fair_odds": 1.76,
+    "market_odds": 1.61,
+    "edge": -0.0865,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC1|2026-12-23|Ayr|Morton",
+    "league": "SC1",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Ayr",
+    "away": "Morton",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5214,
+    "fair_odds": 1.92,
+    "market_odds": 1.76,
+    "edge": -0.0824,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC2|2026-12-23|Alloa|East Fife",
+    "league": "SC2",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Alloa",
+    "away": "East Fife",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5197,
+    "fair_odds": 1.92,
+    "market_odds": 1.76,
+    "edge": -0.0854,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC1|2026-12-23|Arbroath|Inverness C",
+    "league": "SC1",
+    "kickoff": "2026-12-23T19:30:00+00:00",
+    "home": "Arbroath",
+    "away": "Inverness C",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5155,
+    "fair_odds": 1.94,
+    "market_odds": 1.76,
+    "edge": -0.0927,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "G1|2026-12-23|Olympiakos|AEK",
+    "league": "G1",
+    "kickoff": "2026-12-23T18:00:00+00:00",
+    "home": "Olympiakos",
+    "away": "AEK",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5,
+    "fair_odds": 2.0,
+    "market_odds": 1.82,
+    "edge": -0.09,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "btts": [
+   {
+    "market": "btts",
+    "match_id": "SC3|2026-12-23|Elgin|Forfar",
+    "league": "SC3",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Elgin",
+    "away": "Forfar",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5535,
+    "fair_odds": 1.81,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC2|2026-12-23|Alloa|East Fife",
+    "league": "SC2",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Alloa",
+    "away": "East Fife",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5448,
+    "fair_odds": 1.84,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC1|2026-12-23|Arbroath|Inverness C",
+    "league": "SC1",
+    "kickoff": "2026-12-23T19:30:00+00:00",
+    "home": "Arbroath",
+    "away": "Inverness C",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5443,
+    "fair_odds": 1.84,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "G1|2026-12-23|Olympiakos|AEK",
+    "league": "G1",
+    "kickoff": "2026-12-23T18:00:00+00:00",
+    "home": "Olympiakos",
+    "away": "AEK",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5368,
+    "fair_odds": 1.86,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC1|2026-12-23|Ayr|Morton",
+    "league": "SC1",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Ayr",
+    "away": "Morton",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5268,
+    "fair_odds": 1.9,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC3|2026-12-23|Stranraer|Annan Athletic",
+    "league": "SC3",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Stranraer",
+    "away": "Annan Athletic",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5158,
+    "fair_odds": 1.94,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "double_chance": [
+   {
+    "market": "double_chance",
+    "match_id": "SC2|2026-12-23|Ross County|Montrose",
+    "league": "SC2",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Ross County",
+    "away": "Montrose",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.9691,
+    "fair_odds": 1.03,
+    "market_odds": 0.96,
+    "edge": -0.065,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC3|2026-12-23|Stranraer|Annan Athletic",
+    "league": "SC3",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Stranraer",
+    "away": "Annan Athletic",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8566,
+    "fair_odds": 1.17,
+    "market_odds": 1.07,
+    "edge": -0.0851,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC3|2026-12-23|Elgin|Forfar",
+    "league": "SC3",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Elgin",
+    "away": "Forfar",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8209,
+    "fair_odds": 1.22,
+    "market_odds": 1.11,
+    "edge": -0.0903,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC1|2026-12-23|Ayr|Morton",
+    "league": "SC1",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Ayr",
+    "away": "Morton",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8174,
+    "fair_odds": 1.22,
+    "market_odds": 1.13,
+    "edge": -0.0775,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC1|2026-12-23|Arbroath|Inverness C",
+    "league": "SC1",
+    "kickoff": "2026-12-23T19:30:00+00:00",
+    "home": "Arbroath",
+    "away": "Inverness C",
+    "selection": "X2",
+    "tier": "extra",
+    "probability": 0.7768,
+    "fair_odds": 1.29,
+    "market_odds": 1.17,
+    "edge": -0.0915,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "G1|2026-12-23|Olympiakos|AEK",
+    "league": "G1",
+    "kickoff": "2026-12-23T18:00:00+00:00",
+    "home": "Olympiakos",
+    "away": "AEK",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7743,
+    "fair_odds": 1.29,
+    "market_odds": 1.2,
+    "edge": -0.0722,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC2|2026-12-23|Alloa|East Fife",
+    "league": "SC2",
+    "kickoff": "2026-12-23T19:45:00+00:00",
+    "home": "Alloa",
+    "away": "East Fife",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.767,
+    "fair_odds": 1.3,
+    "market_odds": 1.2,
+    "edge": -0.0805,
+    "published_at": "2026-12-22T12:45:14+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ]
  },
  "notified": []
 }
