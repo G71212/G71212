@@ -1,6 +1,6 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-22 12:45 UTC · kick-off times in UTC_
+_Generated 2026-12-22 21:58 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
@@ -67,6 +67,8 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 3 matches analysed across 2 leagues.
 
+**Results:** ✅ 4 won · ❌ 0 lost · 7 pending
+
 ### 🔒 Bankers: the day's safest tips
 
 | Kick-off | Match | Market | Tip | Probability | Fair odds | Result |
@@ -79,14 +81,14 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 |---|---|---|---|---|---|---|---|
 | 19:45 | England · League One | Mansfield vs Leyton Orient | BTTS & Over 2.5 | 48% ☆ | 2.08 | - |  |
 | 20:45 | Portugal · Primeira Liga | Sp Lisbon vs Estoril | BTTS & Over 2.5 | 44% ☆ | 2.28 | - |  |
-| 18:45 | Portugal · Primeira Liga | Sp Braga vs Academico Viseu | BTTS & Over 2.5 | 42% ☆ | 2.36 | - |  |
+| 18:45 | Portugal · Primeira Liga | Sp Braga vs Academico Viseu | BTTS & Over 2.5 | 42% ☆ | 2.36 | - | ✅ 3-2 |
 
 ### ⚽ Over 2.5 Goals
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 20:45 | Portugal · Primeira Liga | Sp Lisbon vs Estoril | Over 2.5 | 71% ★★ | 1.40 | 1.34 |  |
-| 18:45 | Portugal · Primeira Liga | Sp Braga vs Academico Viseu | Over 2.5 | 58% ☆ | 1.72 | 1.61 |  |
+| 18:45 | Portugal · Primeira Liga | Sp Braga vs Academico Viseu | Over 2.5 | 58% ☆ | 1.72 | 1.61 | ✅ 3-2 |
 | 19:45 | England · League One | Mansfield vs Leyton Orient | Over 2.5 | 57% ☆ | 1.74 | 1.61 |  |
 
 ### 🎯 Both Teams To Score
@@ -94,14 +96,14 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 19:45 | England · League One | Mansfield vs Leyton Orient | BTTS Yes | 59% ☆ | 1.69 | - |  |
-| 18:45 | Portugal · Primeira Liga | Sp Braga vs Academico Viseu | BTTS Yes | 51% ☆ | 1.95 | - |  |
+| 18:45 | Portugal · Primeira Liga | Sp Braga vs Academico Viseu | BTTS Yes | 51% ☆ | 1.95 | - | ✅ 3-2 |
 
 ### 🛡️ Double Chance
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 20:45 | Portugal · Primeira Liga | Sp Lisbon vs Estoril | 1X | 94% 🔒 | 1.07 | 1.01 |  |
-| 18:45 | Portugal · Primeira Liga | Sp Braga vs Academico Viseu | 1X | 85% ★★ | 1.17 | 1.09 |  |
+| 18:45 | Portugal · Primeira Liga | Sp Braga vs Academico Viseu | 1X | 85% ★★ | 1.17 | 1.09 | ✅ 3-2 |
 | 19:45 | England · League One | Mansfield vs Leyton Orient | 12 | 76% ☆ | 1.32 | 1.26 |  |
 
 
@@ -172,10 +174,10 @@ _No upcoming matches in the published fixtures for this day._
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
 | 🔒 Bankers | 15/16 (94%), ROI -3% | 95/104 (91%), ROI -2% | 263/292 (90%), ROI -4% |
-| BTTS & Over 2.5 | 25/50 (50%) | 184/334 (55%) | 481/866 (56%) |
-| Over 2.5 Goals | 33/51 (65%), ROI -3% | 229/342 (67%), ROI -3% | 593/876 (68%), ROI -3% |
-| Both Teams To Score | 29/44 (66%) | 233/356 (65%) | 574/905 (63%) |
-| Double Chance | 47/50 (94%), ROI +4% | 331/395 (84%), ROI -5% | 848/1002 (85%), ROI -5% |
+| BTTS & Over 2.5 | 26/51 (51%) | 185/335 (55%) | 482/867 (56%) |
+| Over 2.5 Goals | 34/52 (65%), ROI -2% | 230/343 (67%), ROI -3% | 594/877 (68%), ROI -3% |
+| Both Teams To Score | 30/45 (67%) | 234/357 (66%) | 575/906 (63%) |
+| Double Chance | 48/51 (94%), ROI +4% | 332/396 (84%), ROI -5% | 849/1003 (85%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
