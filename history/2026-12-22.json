@@ -70,8 +70,7 @@
     3,
     2
    ],
-   "predicted_at": "2026-12-22T12:45:14+00:00",
-   "provisional": true
+   "predicted_at": "2026-12-22T12:45:14+00:00"
   },
   {
    "id": "E2|2026-12-22|Mansfield|Leyton Orient",
@@ -134,7 +133,10 @@
     135
    ],
    "flags": [],
-   "result": null,
+   "result": [
+    1,
+    1
+   ],
    "predicted_at": "2026-12-22T12:45:14+00:00"
   },
   {
@@ -202,8 +204,7 @@
     3,
     1
    ],
-   "predicted_at": "2026-12-22T12:45:14+00:00",
-   "provisional": true
+   "predicted_at": "2026-12-22T12:45:14+00:00"
   }
  ],
  "picks": {
@@ -222,8 +223,11 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-22T12:45:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     1,
+     1
+    ]
    },
    {
     "market": "btts_over25",
@@ -243,8 +247,7 @@
     "result": [
      3,
      1
-    ],
-    "provisional": true
+    ]
    },
    {
     "market": "btts_over25",
@@ -264,8 +267,7 @@
     "result": [
      3,
      2
-    ],
-    "provisional": true
+    ]
    }
   ],
   "over25": [
@@ -287,8 +289,7 @@
     "result": [
      3,
      1
-    ],
-    "provisional": true
+    ]
    },
    {
     "market": "over25",
@@ -308,8 +309,7 @@
     "result": [
      3,
      2
-    ],
-    "provisional": true
+    ]
    },
    {
     "market": "over25",
@@ -325,8 +325,11 @@
     "market_odds": 1.61,
     "edge": -0.0773,
     "published_at": "2026-12-22T12:45:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     1,
+     1
+    ]
    }
   ],
   "btts": [
@@ -344,8 +347,11 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-22T12:45:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     1,
+     1
+    ]
    },
    {
     "market": "btts",
@@ -365,8 +371,7 @@
     "result": [
      3,
      2
-    ],
-    "provisional": true
+    ]
    }
   ],
   "double_chance": [
@@ -388,8 +393,7 @@
     "result": [
      3,
      1
-    ],
-    "provisional": true
+    ]
    },
    {
     "market": "double_chance",
@@ -409,8 +413,7 @@
     "result": [
      3,
      2
-    ],
-    "provisional": true
+    ]
    },
    {
     "market": "double_chance",
@@ -426,8 +429,11 @@
     "market_odds": 1.26,
     "edge": -0.0434,
     "published_at": "2026-12-22T12:45:14+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     1,
+     1
+    ]
    }
   ]
  },
