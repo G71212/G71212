@@ -1,13 +1,6004 @@
 {
  "date": "2026-12-26",
  "created_at": "2026-12-24T01:54:12+00:00",
- "updated_at": "2026-12-24T12:33:06+00:00",
- "fixtures": [],
+ "updated_at": "2026-12-24T21:59:17+00:00",
+ "fixtures": [
+  {
+   "id": "B1|2026-12-26|Club Brugge|Charleroi",
+   "league": "B1",
+   "league_name": "Belgium · Pro League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "home": "Club Brugge",
+   "away": "Charleroi",
+   "expected_goals": [
+    2.54,
+    1.07
+   ],
+   "model_expected_goals": [
+    2.15,
+    1.1
+   ],
+   "rho": -0.0058,
+   "probabilities": {
+    "home": 0.6929,
+    "draw": 0.1689,
+    "away": 0.1382,
+    "over25": 0.6988,
+    "under25": 0.3012,
+    "btts": 0.6046,
+    "btts_over25": 0.5307,
+    "dc_1x": 0.8618,
+    "dc_x2": 0.3071,
+    "dc_12": 0.8311
+   },
+   "top_scores": [
+    [
+     "2-1",
+     0.0933
+    ],
+    [
+     "2-0",
+     0.0875
+    ],
+    [
+     "3-1",
+     0.0791
+    ]
+   ],
+   "market": {
+    "home": 0.7057,
+    "draw": 0.1644,
+    "away": 0.1299,
+    "over25": 0.711
+   },
+   "odds": {
+    "home": 1.37,
+    "draw": 5.11,
+    "away": 6.32,
+    "over25": 1.35,
+    "under25": 2.98
+   },
+   "team_matches": [
+    115,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E0|2026-12-26|Aston Villa|Leeds",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "home": "Aston Villa",
+   "away": "Leeds",
+   "expected_goals": [
+    1.53,
+    1.2
+   ],
+   "model_expected_goals": [
+    1.51,
+    1.24
+   ],
+   "rho": -0.0964,
+   "probabilities": {
+    "home": 0.4355,
+    "draw": 0.2757,
+    "away": 0.2887,
+    "over25": 0.514,
+    "under25": 0.486,
+    "btts": 0.5597,
+    "btts_over25": 0.4283,
+    "dc_1x": 0.7113,
+    "dc_x2": 0.5645,
+    "dc_12": 0.7243
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1313
+    ],
+    [
+     "2-1",
+     0.0914
+    ],
+    [
+     "1-0",
+     0.0879
+    ]
+   ],
+   "market": {
+    "home": 0.4412,
+    "draw": 0.2682,
+    "away": 0.2906,
+    "over25": 0.5134
+   },
+   "odds": {
+    "home": 2.16,
+    "draw": 3.45,
+    "away": 3.2,
+    "over25": 1.82,
+    "under25": 1.91
+   },
+   "team_matches": [
+    111,
+    54
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E1|2026-12-26|Bolton|Burnley",
+   "league": "E1",
+   "league_name": "England · Championship",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "home": "Bolton",
+   "away": "Burnley",
+   "expected_goals": [
+    1.59,
+    1.42
+   ],
+   "model_expected_goals": [
+    1.42,
+    1.5
+   ],
+   "rho": -0.021,
+   "probabilities": {
+    "home": 0.4161,
+    "draw": 0.2462,
+    "away": 0.3377,
+    "over25": 0.5791,
+    "under25": 0.4209,
+    "btts": 0.6058,
+    "btts_over25": 0.4922,
+    "dc_1x": 0.6623,
+    "dc_x2": 0.5839,
+    "dc_12": 0.7538
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1136
+    ],
+    [
+     "2-1",
+     0.0887
+    ],
+    [
+     "1-2",
+     0.0787
+    ]
+   ],
+   "market": {
+    "home": 0.4225,
+    "draw": 0.2545,
+    "away": 0.323,
+    "over25": 0.5832
+   },
+   "odds": {
+    "home": 2.24,
+    "draw": 3.6,
+    "away": 2.88,
+    "over25": 1.63,
+    "under25": 2.21
+   },
+   "team_matches": [
+    22,
+    68
+   ],
+   "flags": [
+    "Bolton new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E1|2026-12-26|Sheffield United|Middlesbrough",
+   "league": "E1",
+   "league_name": "England · Championship",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "home": "Sheffield United",
+   "away": "Middlesbrough",
+   "expected_goals": [
+    1.22,
+    1.49
+   ],
+   "model_expected_goals": [
+    1.34,
+    1.3
+   ],
+   "rho": -0.021,
+   "probabilities": {
+    "home": 0.309,
+    "draw": 0.2603,
+    "away": 0.4307,
+    "over25": 0.5078,
+    "under25": 0.4922,
+    "btts": 0.5478,
+    "btts_over25": 0.4242,
+    "dc_1x": 0.5693,
+    "dc_x2": 0.691,
+    "dc_12": 0.7397
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1237
+    ],
+    [
+     "0-1",
+     0.0967
+    ],
+    [
+     "1-2",
+     0.09
+    ]
+   ],
+   "market": {
+    "home": 0.2934,
+    "draw": 0.2664,
+    "away": 0.4401,
+    "over25": 0.5119
+   },
+   "odds": {
+    "home": 3.16,
+    "draw": 3.46,
+    "away": 2.16,
+    "over25": 1.83,
+    "under25": 1.91
+   },
+   "team_matches": [
+    114,
+    136
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "EC|2026-12-26|Aldershot|Woking",
+   "league": "EC",
+   "league_name": "England · National League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "home": "Aldershot",
+   "away": "Woking",
+   "expected_goals": [
+    1.29,
+    1.8
+   ],
+   "model_expected_goals": [
+    1.5,
+    1.48
+   ],
+   "rho": 0.0087,
+   "probabilities": {
+    "home": 0.275,
+    "draw": 0.2292,
+    "away": 0.4958,
+    "over25": 0.5953,
+    "under25": 0.4047,
+    "btts": 0.6027,
+    "btts_over25": 0.4978,
+    "dc_1x": 0.5042,
+    "dc_x2": 0.725,
+    "dc_12": 0.7708
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1049
+    ],
+    [
+     "1-2",
+     0.0952
+    ],
+    [
+     "0-1",
+     0.0833
+    ]
+   ],
+   "market": {
+    "home": 0.2504,
+    "draw": 0.2391,
+    "away": 0.5105,
+    "over25": 0.6013
+   },
+   "odds": {
+    "home": 3.51,
+    "draw": 3.66,
+    "away": 1.84,
+    "over25": 1.57,
+    "under25": 2.26
+   },
+   "team_matches": [
+    136,
+    135
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "EC|2026-12-26|Eastleigh|Worthing",
+   "league": "EC",
+   "league_name": "England · National League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "home": "Eastleigh",
+   "away": "Worthing",
+   "expected_goals": [
+    1.51,
+    1.73
+   ],
+   "model_expected_goals": [
+    1.66,
+    1.52
+   ],
+   "rho": 0.0087,
+   "probabilities": {
+    "home": 0.3376,
+    "draw": 0.2293,
+    "away": 0.4331,
+    "over25": 0.6289,
+    "under25": 0.3711,
+    "btts": 0.6404,
+    "btts_over25": 0.5391,
+    "dc_1x": 0.5669,
+    "dc_x2": 0.6624,
+    "dc_12": 0.7707
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1013
+    ],
+    [
+     "1-2",
+     0.0886
+    ],
+    [
+     "2-1",
+     0.0771
+    ]
+   ],
+   "market": {
+    "home": 0.3177,
+    "draw": 0.2419,
+    "away": 0.4403,
+    "over25": 0.6321
+   },
+   "odds": {
+    "home": 2.84,
+    "draw": 3.64,
+    "away": 2.11,
+    "over25": 1.5,
+    "under25": 2.42
+   },
+   "team_matches": [
+    136,
+    23
+   ],
+   "flags": [
+    "Worthing new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "B1|2026-12-26|Kortrijk|Cercle Brugge",
+   "league": "B1",
+   "league_name": "Belgium · Pro League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Kortrijk",
+   "away": "Cercle Brugge",
+   "expected_goals": [
+    1.52,
+    1.44
+   ],
+   "model_expected_goals": [
+    1.51,
+    1.45
+   ],
+   "rho": -0.0058,
+   "probabilities": {
+    "home": 0.3952,
+    "draw": 0.2461,
+    "away": 0.3587,
+    "over25": 0.5669,
+    "under25": 0.4331,
+    "btts": 0.5962,
+    "btts_over25": 0.4819,
+    "dc_1x": 0.6413,
+    "dc_x2": 0.6048,
+    "dc_12": 0.7539
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1142
+    ],
+    [
+     "2-1",
+     0.0863
+    ],
+    [
+     "1-2",
+     0.0816
+    ]
+   ],
+   "market": {
+    "home": 0.3898,
+    "draw": 0.2588,
+    "away": 0.3514,
+    "over25": 0.5668
+   },
+   "odds": {
+    "home": 2.39,
+    "draw": 3.49,
+    "away": 2.63,
+    "over25": 1.66,
+    "under25": 2.11
+   },
+   "team_matches": [
+    67,
+    108
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E0|2026-12-26|Everton|Sunderland",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Everton",
+   "away": "Sunderland",
+   "expected_goals": [
+    1.52,
+    0.92
+   ],
+   "model_expected_goals": [
+    1.34,
+    1.08
+   ],
+   "rho": -0.0964,
+   "probabilities": {
+    "home": 0.4994,
+    "draw": 0.2827,
+    "away": 0.2179,
+    "over25": 0.4407,
+    "under25": 0.5593,
+    "btts": 0.4822,
+    "btts_over25": 0.3484,
+    "dc_1x": 0.7821,
+    "dc_x2": 0.5006,
+    "dc_12": 0.7173
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1338
+    ],
+    [
+     "1-0",
+     0.1205
+    ],
+    [
+     "2-0",
+     0.1003
+    ]
+   ],
+   "market": {
+    "home": 0.5194,
+    "draw": 0.2691,
+    "away": 0.2115,
+    "over25": 0.4425
+   },
+   "odds": {
+    "home": 1.85,
+    "draw": 3.43,
+    "away": 4.3,
+    "over25": 2.08,
+    "under25": 1.69
+   },
+   "team_matches": [
+    112,
+    54
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E0|2026-12-26|Fulham|Brighton",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Fulham",
+   "away": "Brighton",
+   "expected_goals": [
+    1.13,
+    1.66
+   ],
+   "model_expected_goals": [
+    1.28,
+    1.37
+   ],
+   "rho": -0.0964,
+   "probabilities": {
+    "home": 0.2474,
+    "draw": 0.2658,
+    "away": 0.4868,
+    "over25": 0.5265,
+    "under25": 0.4735,
+    "btts": 0.5579,
+    "btts_over25": 0.4314,
+    "dc_1x": 0.5132,
+    "dc_x2": 0.7526,
+    "dc_12": 0.7342
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1265
+    ],
+    [
+     "1-2",
+     0.0956
+    ],
+    [
+     "0-1",
+     0.0914
+    ]
+   ],
+   "market": {
+    "home": 0.2358,
+    "draw": 0.2539,
+    "away": 0.5103,
+    "over25": 0.534
+   },
+   "odds": {
+    "home": 3.88,
+    "draw": 3.62,
+    "away": 1.88,
+    "over25": 1.76,
+    "under25": 1.99
+   },
+   "team_matches": [
+    111,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E0|2026-12-26|Ipswich|Brentford",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Ipswich",
+   "away": "Brentford",
+   "expected_goals": [
+    1.14,
+    1.96
+   ],
+   "model_expected_goals": [
+    1.32,
+    1.75
+   ],
+   "rho": -0.0964,
+   "probabilities": {
+    "home": 0.2081,
+    "draw": 0.2378,
+    "away": 0.5541,
+    "over25": 0.5976,
+    "under25": 0.4024,
+    "btts": 0.5932,
+    "btts_over25": 0.4826,
+    "dc_1x": 0.4459,
+    "dc_x2": 0.7919,
+    "dc_12": 0.7622
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1106
+    ],
+    [
+     "1-2",
+     0.0987
+    ],
+    [
+     "0-2",
+     0.0867
+    ]
+   ],
+   "market": {
+    "home": 0.2023,
+    "draw": 0.223,
+    "away": 0.5748,
+    "over25": 0.5999
+   },
+   "odds": {
+    "home": 4.47,
+    "draw": 4.08,
+    "away": 1.68,
+    "over25": 1.58,
+    "under25": 2.27
+   },
+   "team_matches": [
+    54,
+    113
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E0|2026-12-26|Tottenham|Bournemouth",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Tottenham",
+   "away": "Bournemouth",
+   "expected_goals": [
+    1.55,
+    1.32
+   ],
+   "model_expected_goals": [
+    1.42,
+    1.36
+   ],
+   "rho": -0.0964,
+   "probabilities": {
+    "home": 0.418,
+    "draw": 0.2695,
+    "away": 0.3124,
+    "over25": 0.5476,
+    "under25": 0.4524,
+    "btts": 0.5887,
+    "btts_over25": 0.4617,
+    "dc_1x": 0.6876,
+    "dc_x2": 0.582,
+    "dc_12": 0.7305
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1271
+    ],
+    [
+     "2-1",
+     0.0901
+    ],
+    [
+     "1-0",
+     0.0768
+    ]
+   ],
+   "market": {
+    "home": 0.428,
+    "draw": 0.2636,
+    "away": 0.3084,
+    "over25": 0.5515
+   },
+   "odds": {
+    "home": 2.22,
+    "draw": 3.5,
+    "away": 3.02,
+    "over25": 1.71,
+    "under25": 2.06
+   },
+   "team_matches": [
+    112,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E1|2026-12-26|Blackburn|Birmingham",
+   "league": "E1",
+   "league_name": "England · Championship",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Blackburn",
+   "away": "Birmingham",
+   "expected_goals": [
+    1.19,
+    1.55
+   ],
+   "model_expected_goals": [
+    1.26,
+    1.21
+   ],
+   "rho": -0.021,
+   "probabilities": {
+    "home": 0.2904,
+    "draw": 0.2566,
+    "away": 0.4529,
+    "over25": 0.5148,
+    "under25": 0.4852,
+    "btts": 0.5498,
+    "btts_over25": 0.4279,
+    "dc_1x": 0.5471,
+    "dc_x2": 0.7096,
+    "dc_12": 0.7434
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1218
+    ],
+    [
+     "0-1",
+     0.0978
+    ],
+    [
+     "1-2",
+     0.0922
+    ]
+   ],
+   "market": {
+    "home": 0.2712,
+    "draw": 0.2613,
+    "away": 0.4675,
+    "over25": 0.5284
+   },
+   "odds": {
+    "home": 3.4,
+    "draw": 3.52,
+    "away": 2.04,
+    "over25": 1.77,
+    "under25": 1.96
+   },
+   "team_matches": [
+    136,
+    90
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E1|2026-12-26|Cardiff|Millwall",
+   "league": "E1",
+   "league_name": "England · Championship",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Cardiff",
+   "away": "Millwall",
+   "expected_goals": [
+    1.85,
+    1.51
+   ],
+   "model_expected_goals": [
+    1.5,
+    1.42
+   ],
+   "rho": -0.021,
+   "probabilities": {
+    "home": 0.4555,
+    "draw": 0.2288,
+    "away": 0.3157,
+    "over25": 0.6527,
+    "under25": 0.3473,
+    "btts": 0.6589,
+    "btts_over25": 0.5599,
+    "dc_1x": 0.6843,
+    "dc_x2": 0.5445,
+    "dc_12": 0.7712
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.0991
+    ],
+    [
+     "2-1",
+     0.0897
+    ],
+    [
+     "1-2",
+     0.0734
+    ]
+   ],
+   "market": {
+    "home": 0.4599,
+    "draw": 0.2391,
+    "away": 0.3009,
+    "over25": 0.6693
+   },
+   "odds": {
+    "home": 2.07,
+    "draw": 3.82,
+    "away": 3.08,
+    "over25": 1.43,
+    "under25": 2.68
+   },
+   "team_matches": [
+    90,
+    136
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E1|2026-12-26|Charlton|Southampton",
+   "league": "E1",
+   "league_name": "England · Championship",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Charlton",
+   "away": "Southampton",
+   "expected_goals": [
+    1.19,
+    1.73
+   ],
+   "model_expected_goals": [
+    1.22,
+    1.51
+   ],
+   "rho": -0.021,
+   "probabilities": {
+    "home": 0.2605,
+    "draw": 0.2418,
+    "away": 0.4977,
+    "over25": 0.5585,
+    "under25": 0.4415,
+    "btts": 0.5747,
+    "btts_over25": 0.4613,
+    "dc_1x": 0.5023,
+    "dc_x2": 0.7395,
+    "dc_12": 0.7582
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1134
+    ],
+    [
+     "1-2",
+     0.096
+    ],
+    [
+     "0-1",
+     0.091
+    ]
+   ],
+   "market": {
+    "home": 0.2493,
+    "draw": 0.245,
+    "away": 0.5058,
+    "over25": 0.5669
+   },
+   "odds": {
+    "home": 3.66,
+    "draw": 3.72,
+    "away": 1.89,
+    "over25": 1.67,
+    "under25": 2.13
+   },
+   "team_matches": [
+    68,
+    90
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E1|2026-12-26|Lincoln|West Brom",
+   "league": "E1",
+   "league_name": "England · Championship",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Lincoln",
+   "away": "West Brom",
+   "expected_goals": [
+    0.95,
+    1.45
+   ],
+   "model_expected_goals": [
+    1.1,
+    1.37
+   ],
+   "rho": -0.021,
+   "probabilities": {
+    "home": 0.2437,
+    "draw": 0.2709,
+    "away": 0.4854,
+    "over25": 0.4307,
+    "under25": 0.5693,
+    "btts": 0.4721,
+    "btts_over25": 0.3446,
+    "dc_1x": 0.5146,
+    "dc_x2": 0.7563,
+    "dc_12": 0.7291
+   },
+   "top_scores": [
+    [
+     "0-1",
+     0.129
+    ],
+    [
+     "1-1",
+     0.1275
+    ],
+    [
+     "0-2",
+     0.0956
+    ]
+   ],
+   "market": {
+    "home": 0.2316,
+    "draw": 0.2766,
+    "away": 0.4918,
+    "over25": 0.428
+   },
+   "odds": {
+    "home": 3.92,
+    "draw": 3.32,
+    "away": 1.94,
+    "over25": 2.14,
+    "under25": 1.65
+   },
+   "team_matches": [
+    22,
+    136
+   ],
+   "flags": [
+    "Lincoln new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E1|2026-12-26|Portsmouth|Watford",
+   "league": "E1",
+   "league_name": "England · Championship",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Portsmouth",
+   "away": "Watford",
+   "expected_goals": [
+    1.53,
+    0.98
+   ],
+   "model_expected_goals": [
+    1.44,
+    1.04
+   ],
+   "rho": -0.021,
+   "probabilities": {
+    "home": 0.4961,
+    "draw": 0.2627,
+    "away": 0.2412,
+    "over25": 0.4586,
+    "under25": 0.5414,
+    "btts": 0.4924,
+    "btts_over25": 0.3678,
+    "dc_1x": 0.7588,
+    "dc_x2": 0.5039,
+    "dc_12": 0.7373
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1246
+    ],
+    [
+     "1-0",
+     0.1215
+    ],
+    [
+     "2-0",
+     0.0947
+    ]
+   ],
+   "market": {
+    "home": 0.4998,
+    "draw": 0.2669,
+    "away": 0.2332,
+    "over25": 0.46
+   },
+   "odds": {
+    "home": 1.91,
+    "draw": 3.43,
+    "away": 3.89,
+    "over25": 2.01,
+    "under25": 1.74
+   },
+   "team_matches": [
+    114,
+    136
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E1|2026-12-26|Preston|Derby",
+   "league": "E1",
+   "league_name": "England · Championship",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Preston",
+   "away": "Derby",
+   "expected_goals": [
+    1.37,
+    1.22
+   ],
+   "model_expected_goals": [
+    1.39,
+    1.18
+   ],
+   "rho": -0.021,
+   "probabilities": {
+    "home": 0.4013,
+    "draw": 0.2693,
+    "away": 0.3294,
+    "over25": 0.4773,
+    "under25": 0.5227,
+    "btts": 0.5269,
+    "btts_over25": 0.3987,
+    "dc_1x": 0.6706,
+    "dc_x2": 0.5987,
+    "dc_12": 0.7307
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1282
+    ],
+    [
+     "1-0",
+     0.1007
+    ],
+    [
+     "0-1",
+     0.0891
+    ]
+   ],
+   "market": {
+    "home": 0.3928,
+    "draw": 0.2814,
+    "away": 0.3258,
+    "over25": 0.4776
+   },
+   "odds": {
+    "home": 2.4,
+    "draw": 3.28,
+    "away": 2.86,
+    "over25": 1.94,
+    "under25": 1.79
+   },
+   "team_matches": [
+    136,
+    114
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E1|2026-12-26|QPR|Bristol City",
+   "league": "E1",
+   "league_name": "England · Championship",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "QPR",
+   "away": "Bristol City",
+   "expected_goals": [
+    1.86,
+    1.03
+   ],
+   "model_expected_goals": [
+    1.53,
+    1.12
+   ],
+   "rho": -0.021,
+   "probabilities": {
+    "home": 0.5649,
+    "draw": 0.2302,
+    "away": 0.2049,
+    "over25": 0.5505,
+    "under25": 0.4495,
+    "btts": 0.5445,
+    "btts_over25": 0.4355,
+    "dc_1x": 0.7951,
+    "dc_x2": 0.4351,
+    "dc_12": 0.7698
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1089
+    ],
+    [
+     "1-0",
+     0.1014
+    ],
+    [
+     "2-1",
+     0.099
+    ]
+   ],
+   "market": {
+    "home": 0.58,
+    "draw": 0.2291,
+    "away": 0.1909,
+    "over25": 0.5617
+   },
+   "odds": {
+    "home": 1.66,
+    "draw": 3.94,
+    "away": 4.67,
+    "over25": 1.68,
+    "under25": 2.1
+   },
+   "team_matches": [
+    136,
+    136
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E1|2026-12-26|Stoke|Wrexham",
+   "league": "E1",
+   "league_name": "England · Championship",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Stoke",
+   "away": "Wrexham",
+   "expected_goals": [
+    1.24,
+    0.96
+   ],
+   "model_expected_goals": [
+    1.28,
+    1.16
+   ],
+   "rho": -0.021,
+   "probabilities": {
+    "home": 0.425,
+    "draw": 0.2929,
+    "away": 0.2821,
+    "over25": 0.3775,
+    "under25": 0.6225,
+    "btts": 0.4413,
+    "btts_over25": 0.3067,
+    "dc_1x": 0.7179,
+    "dc_x2": 0.575,
+    "dc_12": 0.7071
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1348
+    ],
+    [
+     "1-1",
+     0.1346
+    ],
+    [
+     "0-0",
+     0.1135
+    ]
+   ],
+   "market": {
+    "home": 0.4254,
+    "draw": 0.3058,
+    "away": 0.2688,
+    "over25": 0.3676
+   },
+   "odds": {
+    "home": 2.23,
+    "draw": 3.04,
+    "away": 3.43,
+    "over25": 2.46,
+    "under25": 1.51
+   },
+   "team_matches": [
+    136,
+    68
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E1|2026-12-26|West Ham|Norwich",
+   "league": "E1",
+   "league_name": "England · Championship",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "West Ham",
+   "away": "Norwich",
+   "expected_goals": [
+    1.97,
+    1.14
+   ],
+   "model_expected_goals": [
+    1.91,
+    1.18
+   ],
+   "rho": -0.021,
+   "probabilities": {
+    "home": 0.5655,
+    "draw": 0.2213,
+    "away": 0.2132,
+    "over25": 0.6,
+    "under25": 0.4,
+    "btts": 0.5861,
+    "btts_over25": 0.4838,
+    "dc_1x": 0.7868,
+    "dc_x2": 0.4345,
+    "dc_12": 0.7787
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1023
+    ],
+    [
+     "2-1",
+     0.0987
+    ],
+    [
+     "2-0",
+     0.087
+    ]
+   ],
+   "market": {
+    "home": 0.5654,
+    "draw": 0.2285,
+    "away": 0.206,
+    "over25": 0.6007
+   },
+   "odds": {
+    "home": 1.7,
+    "draw": 3.95,
+    "away": 4.35,
+    "over25": 1.58,
+    "under25": 2.28
+   },
+   "team_matches": [
+    22,
+    136
+   ],
+   "flags": [
+    "West Ham relegated"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E1|2026-12-26|Wolves|Swansea",
+   "league": "E1",
+   "league_name": "England · Championship",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Wolves",
+   "away": "Swansea",
+   "expected_goals": [
+    2.03,
+    0.93
+   ],
+   "model_expected_goals": [
+    1.79,
+    0.97
+   ],
+   "rho": -0.021,
+   "probabilities": {
+    "home": 0.6264,
+    "draw": 0.2109,
+    "away": 0.1627,
+    "over25": 0.5683,
+    "under25": 0.4317,
+    "btts": 0.5286,
+    "btts_over25": 0.4288,
+    "dc_1x": 0.8373,
+    "dc_x2": 0.3736,
+    "dc_12": 0.7891
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1066
+    ],
+    [
+     "1-0",
+     0.1029
+    ],
+    [
+     "1-1",
+     0.0999
+    ]
+   ],
+   "market": {
+    "home": 0.6362,
+    "draw": 0.2091,
+    "away": 0.1547,
+    "over25": 0.5772
+   },
+   "odds": {
+    "home": 1.52,
+    "draw": 4.26,
+    "away": 5.63,
+    "over25": 1.64,
+    "under25": 2.17
+   },
+   "team_matches": [
+    22,
+    136
+   ],
+   "flags": [
+    "Wolves relegated"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E2|2026-12-26|Bradford|Stockport",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Bradford",
+   "away": "Stockport",
+   "expected_goals": [
+    1.2,
+    1.47
+   ],
+   "model_expected_goals": [
+    1.17,
+    1.2
+   ],
+   "rho": -0.0144,
+   "probabilities": {
+    "home": 0.3081,
+    "draw": 0.2606,
+    "away": 0.4313,
+    "over25": 0.4993,
+    "under25": 0.5007,
+    "btts": 0.5402,
+    "btts_over25": 0.4163,
+    "dc_1x": 0.5687,
+    "dc_x2": 0.6919,
+    "dc_12": 0.7394
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1239
+    ],
+    [
+     "0-1",
+     0.0999
+    ],
+    [
+     "1-2",
+     0.0897
+    ]
+   ],
+   "market": {
+    "home": 0.2943,
+    "draw": 0.2677,
+    "away": 0.438,
+    "over25": 0.5134
+   },
+   "odds": {
+    "home": 3.13,
+    "draw": 3.42,
+    "away": 2.16,
+    "over25": 1.82,
+    "under25": 1.91
+   },
+   "team_matches": [
+    65,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E2|2026-12-26|Burton|Sheffield Weds",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Burton",
+   "away": "Sheffield Weds",
+   "expected_goals": [
+    1.22,
+    1.64
+   ],
+   "model_expected_goals": [
+    1.19,
+    1.44
+   ],
+   "rho": -0.0144,
+   "probabilities": {
+    "home": 0.2828,
+    "draw": 0.2466,
+    "away": 0.4706,
+    "over25": 0.546,
+    "under25": 0.454,
+    "btts": 0.5706,
+    "btts_over25": 0.4546,
+    "dc_1x": 0.5294,
+    "dc_x2": 0.7172,
+    "dc_12": 0.7534
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.116
+    ],
+    [
+     "1-2",
+     0.094
+    ],
+    [
+     "0-1",
+     0.092
+    ]
+   ],
+   "market": {
+    "home": 0.272,
+    "draw": 0.2556,
+    "away": 0.4724,
+    "over25": 0.5564
+   },
+   "odds": {
+    "home": 3.36,
+    "draw": 3.56,
+    "away": 2.01,
+    "over25": 1.69,
+    "under25": 2.07
+   },
+   "team_matches": [
+    135,
+    20
+   ],
+   "flags": [
+    "Sheffield Weds relegated"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E2|2026-12-26|Doncaster|Wigan",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Doncaster",
+   "away": "Wigan",
+   "expected_goals": [
+    1.52,
+    1.21
+   ],
+   "model_expected_goals": [
+    1.26,
+    1.11
+   ],
+   "rho": -0.0144,
+   "probabilities": {
+    "home": 0.4428,
+    "draw": 0.2562,
+    "away": 0.301,
+    "over25": 0.5147,
+    "under25": 0.4853,
+    "btts": 0.5508,
+    "btts_over25": 0.4293,
+    "dc_1x": 0.699,
+    "dc_x2": 0.5572,
+    "dc_12": 0.7438
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1215
+    ],
+    [
+     "1-0",
+     0.0972
+    ],
+    [
+     "2-1",
+     0.0912
+    ]
+   ],
+   "market": {
+    "home": 0.4441,
+    "draw": 0.2671,
+    "away": 0.2888,
+    "over25": 0.5315
+   },
+   "odds": {
+    "home": 2.13,
+    "draw": 3.42,
+    "away": 3.18,
+    "over25": 1.76,
+    "under25": 1.97
+   },
+   "team_matches": [
+    65,
+    135
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E2|2026-12-26|Huddersfield|Blackpool",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Huddersfield",
+   "away": "Blackpool",
+   "expected_goals": [
+    2.32,
+    0.88
+   ],
+   "model_expected_goals": [
+    1.75,
+    1.1
+   ],
+   "rho": -0.0144,
+   "probabilities": {
+    "home": 0.6946,
+    "draw": 0.1798,
+    "away": 0.1256,
+    "over25": 0.6217,
+    "under25": 0.3783,
+    "btts": 0.5308,
+    "btts_over25": 0.4464,
+    "dc_1x": 0.8744,
+    "dc_x2": 0.3054,
+    "dc_12": 0.8202
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1092
+    ],
+    [
+     "2-1",
+     0.0965
+    ],
+    [
+     "1-0",
+     0.0928
+    ]
+   ],
+   "market": {
+    "home": 0.7236,
+    "draw": 0.1655,
+    "away": 0.1109,
+    "over25": 0.6392
+   },
+   "odds": {
+    "home": 1.34,
+    "draw": 5.09,
+    "away": 7.31,
+    "over25": 1.49,
+    "under25": 2.48
+   },
+   "team_matches": [
+    111,
+    133
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E2|2026-12-26|Leicester|AFC Wimbledon",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Leicester",
+   "away": "AFC Wimbledon",
+   "expected_goals": [
+    2.51,
+    0.84
+   ],
+   "model_expected_goals": [
+    1.88,
+    0.92
+   ],
+   "rho": -0.0144,
+   "probabilities": {
+    "home": 0.7369,
+    "draw": 0.1603,
+    "away": 0.1028,
+    "over25": 0.6505,
+    "under25": 0.3495,
+    "btts": 0.5225,
+    "btts_over25": 0.4476,
+    "dc_1x": 0.8972,
+    "dc_x2": 0.2631,
+    "dc_12": 0.8397
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1107
+    ],
+    [
+     "2-1",
+     0.0928
+    ],
+    [
+     "3-0",
+     0.0927
+    ]
+   ],
+   "market": {
+    "home": 0.7604,
+    "draw": 0.1476,
+    "away": 0.092,
+    "over25": 0.6735
+   },
+   "odds": {
+    "home": 1.28,
+    "draw": 5.61,
+    "away": 8.59,
+    "over25": 1.42,
+    "under25": 2.7
+   },
+   "team_matches": [
+    19,
+    65
+   ],
+   "flags": [
+    "Leicester relegated"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E2|2026-12-26|Luton|Bromley",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Luton",
+   "away": "Bromley",
+   "expected_goals": [
+    2.71,
+    0.81
+   ],
+   "model_expected_goals": [
+    2.15,
+    0.9
+   ],
+   "rho": -0.0144,
+   "probabilities": {
+    "home": 0.7729,
+    "draw": 0.142,
+    "away": 0.0851,
+    "over25": 0.6823,
+    "under25": 0.3177,
+    "btts": 0.5181,
+    "btts_over25": 0.4522,
+    "dc_1x": 0.9149,
+    "dc_x2": 0.2271,
+    "dc_12": 0.858
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.109
+    ],
+    [
+     "3-0",
+     0.0984
+    ],
+    [
+     "2-1",
+     0.088
+    ]
+   ],
+   "market": {
+    "home": 0.7931,
+    "draw": 0.1285,
+    "away": 0.0783,
+    "over25": 0.6998
+   },
+   "odds": {
+    "home": 1.23,
+    "draw": 6.25,
+    "away": 9.73,
+    "over25": 1.37,
+    "under25": 2.89
+   },
+   "team_matches": [
+    65,
+    19
+   ],
+   "flags": [
+    "Bromley new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E2|2026-12-26|Mansfield|Barnsley",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Mansfield",
+   "away": "Barnsley",
+   "expected_goals": [
+    1.84,
+    1.35
+   ],
+   "model_expected_goals": [
+    1.69,
+    1.22
+   ],
+   "rho": -0.0144,
+   "probabilities": {
+    "home": 0.4879,
+    "draw": 0.2305,
+    "away": 0.2817,
+    "over25": 0.6185,
+    "under25": 0.3815,
+    "btts": 0.6251,
+    "btts_over25": 0.5214,
+    "dc_1x": 0.7183,
+    "dc_x2": 0.5121,
+    "dc_12": 0.7695
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1037
+    ],
+    [
+     "2-1",
+     0.094
+    ],
+    [
+     "1-0",
+     0.0741
+    ]
+   ],
+   "market": {
+    "home": 0.4821,
+    "draw": 0.2412,
+    "away": 0.2767,
+    "over25": 0.6294
+   },
+   "odds": {
+    "home": 1.97,
+    "draw": 3.75,
+    "away": 3.3,
+    "over25": 1.51,
+    "under25": 2.42
+   },
+   "team_matches": [
+    111,
+    136
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E2|2026-12-26|Milton Keynes Dons|Leyton Orient",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Milton Keynes Dons",
+   "away": "Leyton Orient",
+   "expected_goals": [
+    1.74,
+    1.15
+   ],
+   "model_expected_goals": [
+    1.44,
+    1.31
+   ],
+   "rho": -0.0144,
+   "probabilities": {
+    "home": 0.5096,
+    "draw": 0.2395,
+    "away": 0.2509,
+    "over25": 0.5531,
+    "under25": 0.4469,
+    "btts": 0.5663,
+    "btts_over25": 0.4537,
+    "dc_1x": 0.7491,
+    "dc_x2": 0.4904,
+    "dc_12": 0.7605
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1127
+    ],
+    [
+     "2-1",
+     0.0967
+    ],
+    [
+     "1-0",
+     0.0946
+    ]
+   ],
+   "market": {
+    "home": 0.5235,
+    "draw": 0.2461,
+    "away": 0.2304,
+    "over25": 0.5606
+   },
+   "odds": {
+    "home": 1.82,
+    "draw": 3.66,
+    "away": 3.89,
+    "over25": 1.68,
+    "under25": 2.09
+   },
+   "team_matches": [
+    20,
+    134
+   ],
+   "flags": [
+    "Milton Keynes Dons new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E2|2026-12-26|Notts County|Cambridge",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Notts County",
+   "away": "Cambridge",
+   "expected_goals": [
+    1.48,
+    0.94
+   ],
+   "model_expected_goals": [
+    1.32,
+    1.06
+   ],
+   "rho": -0.0144,
+   "probabilities": {
+    "home": 0.4956,
+    "draw": 0.266,
+    "away": 0.2384,
+    "over25": 0.4376,
+    "under25": 0.5624,
+    "btts": 0.4742,
+    "btts_over25": 0.3488,
+    "dc_1x": 0.7616,
+    "dc_x2": 0.5044,
+    "dc_12": 0.734
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1291
+    ],
+    [
+     "1-1",
+     0.1254
+    ],
+    [
+     "2-0",
+     0.0971
+    ]
+   ],
+   "market": {
+    "home": 0.507,
+    "draw": 0.2663,
+    "away": 0.2268,
+    "over25": 0.4405
+   },
+   "odds": {
+    "home": 1.88,
+    "draw": 3.42,
+    "away": 3.97,
+    "over25": 2.08,
+    "under25": 1.68
+   },
+   "team_matches": [
+    18,
+    88
+   ],
+   "flags": [
+    "Notts County new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E2|2026-12-26|Oxford|Plymouth",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Oxford",
+   "away": "Plymouth",
+   "expected_goals": [
+    1.78,
+    1.21
+   ],
+   "model_expected_goals": [
+    1.68,
+    1.27
+   ],
+   "rho": -0.0144,
+   "probabilities": {
+    "home": 0.507,
+    "draw": 0.2361,
+    "away": 0.2569,
+    "over25": 0.5734,
+    "under25": 0.4266,
+    "btts": 0.5837,
+    "btts_over25": 0.4737,
+    "dc_1x": 0.7431,
+    "dc_x2": 0.493,
+    "dc_12": 0.7639
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.11
+    ],
+    [
+     "2-1",
+     0.0965
+    ],
+    [
+     "1-0",
+     0.0884
+    ]
+   ],
+   "market": {
+    "home": 0.5065,
+    "draw": 0.2493,
+    "away": 0.2442,
+    "over25": 0.5751
+   },
+   "odds": {
+    "home": 1.88,
+    "draw": 3.63,
+    "away": 3.7,
+    "over25": 1.64,
+    "under25": 2.15
+   },
+   "team_matches": [
+    43,
+    66
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E2|2026-12-26|Peterboro|Wycombe",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Peterboro",
+   "away": "Wycombe",
+   "expected_goals": [
+    1.54,
+    1.62
+   ],
+   "model_expected_goals": [
+    1.45,
+    1.48
+   ],
+   "rho": -0.0144,
+   "probabilities": {
+    "home": 0.3625,
+    "draw": 0.2388,
+    "away": 0.3987,
+    "over25": 0.6116,
+    "under25": 0.3884,
+    "btts": 0.6316,
+    "btts_over25": 0.5242,
+    "dc_1x": 0.6013,
+    "dc_x2": 0.6375,
+    "dc_12": 0.7612
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1074
+    ],
+    [
+     "1-2",
+     0.0858
+    ],
+    [
+     "2-1",
+     0.0814
+    ]
+   ],
+   "market": {
+    "home": 0.3545,
+    "draw": 0.2509,
+    "away": 0.3946,
+    "over25": 0.6204
+   },
+   "odds": {
+    "home": 2.63,
+    "draw": 3.63,
+    "away": 2.38,
+    "over25": 1.53,
+    "under25": 2.37
+   },
+   "team_matches": [
+    135,
+    135
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E2|2026-12-26|Stevenage|Reading",
+   "league": "E2",
+   "league_name": "England · League One",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Stevenage",
+   "away": "Reading",
+   "expected_goals": [
+    1.17,
+    1.5
+   ],
+   "model_expected_goals": [
+    1.16,
+    1.17
+   ],
+   "rho": -0.0144,
+   "probabilities": {
+    "home": 0.2938,
+    "draw": 0.259,
+    "away": 0.4472,
+    "over25": 0.4995,
+    "under25": 0.5005,
+    "btts": 0.5378,
+    "btts_over25": 0.4146,
+    "dc_1x": 0.5528,
+    "dc_x2": 0.7062,
+    "dc_12": 0.741
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1232
+    ],
+    [
+     "0-1",
+     0.1021
+    ],
+    [
+     "1-2",
+     0.0912
+    ]
+   ],
+   "market": {
+    "home": 0.2781,
+    "draw": 0.2619,
+    "away": 0.46,
+    "over25": 0.5164
+   },
+   "odds": {
+    "home": 3.29,
+    "draw": 3.48,
+    "away": 2.06,
+    "over25": 1.81,
+    "under25": 1.92
+   },
+   "team_matches": [
+    132,
+    135
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E3|2026-12-26|Barnet|Colchester",
+   "league": "E3",
+   "league_name": "England · League Two",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Barnet",
+   "away": "Colchester",
+   "expected_goals": [
+    1.97,
+    0.96
+   ],
+   "model_expected_goals": [
+    1.55,
+    1.03
+   ],
+   "rho": -0.0188,
+   "probabilities": {
+    "home": 0.6088,
+    "draw": 0.2168,
+    "away": 0.1744,
+    "over25": 0.5608,
+    "under25": 0.4392,
+    "btts": 0.5318,
+    "btts_over25": 0.4292,
+    "dc_1x": 0.8256,
+    "dc_x2": 0.3912,
+    "dc_12": 0.7832
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1041
+    ],
+    [
+     "1-0",
+     0.1036
+    ],
+    [
+     "1-1",
+     0.1027
+    ]
+   ],
+   "market": {
+    "home": 0.6286,
+    "draw": 0.2104,
+    "away": 0.161,
+    "over25": 0.5772
+   },
+   "odds": {
+    "home": 1.53,
+    "draw": 4.17,
+    "away": 5.33,
+    "over25": 1.63,
+    "under25": 2.15
+   },
+   "team_matches": [
+    65,
+    134
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E3|2026-12-26|Bristol Rvs|Walsall",
+   "league": "E3",
+   "league_name": "England · League Two",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Bristol Rvs",
+   "away": "Walsall",
+   "expected_goals": [
+    1.44,
+    1.4
+   ],
+   "model_expected_goals": [
+    1.37,
+    1.31
+   ],
+   "rho": -0.0188,
+   "probabilities": {
+    "home": 0.3826,
+    "draw": 0.2549,
+    "away": 0.3624,
+    "over25": 0.5409,
+    "under25": 0.4591,
+    "btts": 0.5777,
+    "btts_over25": 0.4579,
+    "dc_1x": 0.6376,
+    "dc_x2": 0.6174,
+    "dc_12": 0.7451
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1199
+    ],
+    [
+     "2-1",
+     0.085
+    ],
+    [
+     "1-2",
+     0.0823
+    ]
+   ],
+   "market": {
+    "home": 0.3782,
+    "draw": 0.2625,
+    "away": 0.3593,
+    "over25": 0.5479
+   },
+   "odds": {
+    "home": 2.46,
+    "draw": 3.45,
+    "away": 2.58,
+    "over25": 1.71,
+    "under25": 2.03
+   },
+   "team_matches": [
+    66,
+    134
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E3|2026-12-26|Cheltenham|Port Vale",
+   "league": "E3",
+   "league_name": "England · League Two",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Cheltenham",
+   "away": "Port Vale",
+   "expected_goals": [
+    1.11,
+    1.68
+   ],
+   "model_expected_goals": [
+    1.28,
+    1.53
+   ],
+   "rho": -0.0188,
+   "probabilities": {
+    "home": 0.2501,
+    "draw": 0.2459,
+    "away": 0.504,
+    "over25": 0.5297,
+    "under25": 0.4703,
+    "btts": 0.5491,
+    "btts_over25": 0.4325,
+    "dc_1x": 0.496,
+    "dc_x2": 0.7499,
+    "dc_12": 0.7541
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1166
+    ],
+    [
+     "0-1",
+     0.1005
+    ],
+    [
+     "1-2",
+     0.0962
+    ]
+   ],
+   "market": {
+    "home": 0.2326,
+    "draw": 0.2563,
+    "away": 0.511,
+    "over25": 0.5302
+   },
+   "odds": {
+    "home": 3.85,
+    "draw": 3.52,
+    "away": 1.86,
+    "over25": 1.76,
+    "under25": 1.96
+   },
+   "team_matches": [
+    112,
+    66
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E3|2026-12-26|Chesterfield|Northampton",
+   "league": "E3",
+   "league_name": "England · League Two",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Chesterfield",
+   "away": "Northampton",
+   "expected_goals": [
+    1.89,
+    0.93
+   ],
+   "model_expected_goals": [
+    1.48,
+    1.0
+   ],
+   "rho": -0.0188,
+   "probabilities": {
+    "home": 0.5949,
+    "draw": 0.225,
+    "away": 0.1802,
+    "over25": 0.5352,
+    "under25": 0.4648,
+    "btts": 0.517,
+    "btts_over25": 0.41,
+    "dc_1x": 0.8198,
+    "dc_x2": 0.4051,
+    "dc_12": 0.775
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1104
+    ],
+    [
+     "1-1",
+     0.107
+    ],
+    [
+     "2-0",
+     0.106
+    ]
+   ],
+   "market": {
+    "home": 0.6153,
+    "draw": 0.2171,
+    "away": 0.1677,
+    "over25": 0.5522
+   },
+   "odds": {
+    "home": 1.56,
+    "draw": 4.05,
+    "away": 5.13,
+    "over25": 1.7,
+    "under25": 2.05
+   },
+   "team_matches": [
+    112,
+    20
+   ],
+   "flags": [
+    "Northampton relegated"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E3|2026-12-26|Crawley Town|Gillingham",
+   "league": "E3",
+   "league_name": "England · League Two",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Crawley Town",
+   "away": "Gillingham",
+   "expected_goals": [
+    1.28,
+    1.43
+   ],
+   "model_expected_goals": [
+    1.32,
+    1.18
+   ],
+   "rho": -0.0188,
+   "probabilities": {
+    "home": 0.3355,
+    "draw": 0.2616,
+    "away": 0.4029,
+    "over25": 0.5082,
+    "under25": 0.4918,
+    "btts": 0.5511,
+    "btts_over25": 0.4269,
+    "dc_1x": 0.5971,
+    "dc_x2": 0.6645,
+    "dc_12": 0.7384
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1242
+    ],
+    [
+     "0-1",
+     0.0929
+    ],
+    [
+     "1-2",
+     0.087
+    ]
+   ],
+   "market": {
+    "home": 0.3167,
+    "draw": 0.2746,
+    "away": 0.4087,
+    "over25": 0.518
+   },
+   "odds": {
+    "home": 2.9,
+    "draw": 3.31,
+    "away": 2.29,
+    "over25": 1.8,
+    "under25": 1.92
+   },
+   "team_matches": [
+    88,
+    135
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E3|2026-12-26|Exeter|Newport County",
+   "league": "E3",
+   "league_name": "England · League Two",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Exeter",
+   "away": "Newport County",
+   "expected_goals": [
+    1.3,
+    1.08
+   ],
+   "model_expected_goals": [
+    1.57,
+    0.88
+   ],
+   "rho": -0.0188,
+   "probabilities": {
+    "home": 0.4137,
+    "draw": 0.281,
+    "away": 0.3053,
+    "over25": 0.4239,
+    "under25": 0.5761,
+    "btts": 0.4819,
+    "btts_over25": 0.3494,
+    "dc_1x": 0.6947,
+    "dc_x2": 0.5863,
+    "dc_12": 0.719
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1324
+    ],
+    [
+     "1-0",
+     0.1183
+    ],
+    [
+     "0-1",
+     0.0976
+    ]
+   ],
+   "market": {
+    "home": 0.3884,
+    "draw": 0.2926,
+    "away": 0.319,
+    "over25": 0.4228
+   },
+   "odds": {
+    "home": 2.4,
+    "draw": 3.12,
+    "away": 2.88,
+    "over25": 2.15,
+    "under25": 1.63
+   },
+   "team_matches": [
+    20,
+    134
+   ],
+   "flags": [
+    "Exeter relegated"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E3|2026-12-26|Fleetwood Town|Crewe",
+   "league": "E3",
+   "league_name": "England · League Two",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Fleetwood Town",
+   "away": "Crewe",
+   "expected_goals": [
+    1.65,
+    1.1
+   ],
+   "model_expected_goals": [
+    1.39,
+    1.1
+   ],
+   "rho": -0.0188,
+   "probabilities": {
+    "home": 0.4984,
+    "draw": 0.249,
+    "away": 0.2526,
+    "over25": 0.5191,
+    "under25": 0.4809,
+    "btts": 0.5421,
+    "btts_over25": 0.4238,
+    "dc_1x": 0.7474,
+    "dc_x2": 0.5016,
+    "dc_12": 0.751
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1182
+    ],
+    [
+     "1-0",
+     0.1029
+    ],
+    [
+     "2-1",
+     0.0957
+    ]
+   ],
+   "market": {
+    "home": 0.5077,
+    "draw": 0.2505,
+    "away": 0.2418,
+    "over25": 0.5315
+   },
+   "odds": {
+    "home": 1.87,
+    "draw": 3.59,
+    "away": 3.71,
+    "over25": 1.76,
+    "under25": 1.97
+   },
+   "team_matches": [
+    112,
+    135
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E3|2026-12-26|Oldham|York",
+   "league": "E3",
+   "league_name": "England · League Two",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Oldham",
+   "away": "York",
+   "expected_goals": [
+    1.44,
+    1.49
+   ],
+   "model_expected_goals": [
+    1.48,
+    1.11
+   ],
+   "rho": -0.0188,
+   "probabilities": {
+    "home": 0.3641,
+    "draw": 0.2505,
+    "away": 0.3854,
+    "over25": 0.5611,
+    "under25": 0.4389,
+    "btts": 0.5934,
+    "btts_over25": 0.4767,
+    "dc_1x": 0.6146,
+    "dc_x2": 0.6359,
+    "dc_12": 0.7495
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1167
+    ],
+    [
+     "1-2",
+     0.0853
+    ],
+    [
+     "2-1",
+     0.0826
+    ]
+   ],
+   "market": {
+    "home": 0.3407,
+    "draw": 0.2601,
+    "away": 0.3992,
+    "over25": 0.5772
+   },
+   "odds": {
+    "home": 2.71,
+    "draw": 3.48,
+    "away": 2.34,
+    "over25": 1.63,
+    "under25": 2.15
+   },
+   "team_matches": [
+    66,
+    20
+   ],
+   "flags": [
+    "York new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E3|2026-12-26|Rotherham|Rochdale",
+   "league": "E3",
+   "league_name": "England · League Two",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Rotherham",
+   "away": "Rochdale",
+   "expected_goals": [
+    1.77,
+    1.15
+   ],
+   "model_expected_goals": [
+    1.92,
+    1.04
+   ],
+   "rho": -0.0188,
+   "probabilities": {
+    "home": 0.5168,
+    "draw": 0.2385,
+    "away": 0.2447,
+    "over25": 0.5566,
+    "under25": 0.4434,
+    "btts": 0.5674,
+    "btts_over25": 0.4553,
+    "dc_1x": 0.7553,
+    "dc_x2": 0.4832,
+    "dc_12": 0.7615
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1121
+    ],
+    [
+     "2-1",
+     0.0972
+    ],
+    [
+     "1-0",
+     0.094
+    ]
+   ],
+   "market": {
+    "home": 0.4997,
+    "draw": 0.2535,
+    "away": 0.2468,
+    "over25": 0.5553
+   },
+   "odds": {
+    "home": 1.9,
+    "draw": 3.56,
+    "away": 3.65,
+    "over25": 1.69,
+    "under25": 2.06
+   },
+   "team_matches": [
+    19,
+    20
+   ],
+   "flags": [
+    "Rotherham relegated",
+    "Rochdale new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E3|2026-12-26|Salford|Grimsby",
+   "league": "E3",
+   "league_name": "England · League Two",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Salford",
+   "away": "Grimsby",
+   "expected_goals": [
+    1.57,
+    1.39
+   ],
+   "model_expected_goals": [
+    1.4,
+    1.27
+   ],
+   "rho": -0.0188,
+   "probabilities": {
+    "home": 0.4156,
+    "draw": 0.2478,
+    "away": 0.3366,
+    "over25": 0.5688,
+    "under25": 0.4312,
+    "btts": 0.5977,
+    "btts_over25": 0.4826,
+    "dc_1x": 0.6634,
+    "dc_x2": 0.5844,
+    "dc_12": 0.7522
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.115
+    ],
+    [
+     "2-1",
+     0.0887
+    ],
+    [
+     "1-0",
+     0.0789
+    ]
+   ],
+   "market": {
+    "home": 0.4089,
+    "draw": 0.2644,
+    "away": 0.3266,
+    "over25": 0.5814
+   },
+   "odds": {
+    "home": 2.29,
+    "draw": 3.43,
+    "away": 2.82,
+    "over25": 1.62,
+    "under25": 2.17
+   },
+   "team_matches": [
+    135,
+    134
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E3|2026-12-26|Shrewsbury|Swindon",
+   "league": "E3",
+   "league_name": "England · League Two",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Shrewsbury",
+   "away": "Swindon",
+   "expected_goals": [
+    1.58,
+    1.18
+   ],
+   "model_expected_goals": [
+    1.39,
+    1.33
+   ],
+   "rho": -0.0188,
+   "probabilities": {
+    "home": 0.4658,
+    "draw": 0.2532,
+    "away": 0.281,
+    "over25": 0.5214,
+    "under25": 0.4786,
+    "btts": 0.5522,
+    "btts_over25": 0.4321,
+    "dc_1x": 0.719,
+    "dc_x2": 0.5342,
+    "dc_12": 0.7468
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1201
+    ],
+    [
+     "1-0",
+     0.0979
+    ],
+    [
+     "2-1",
+     0.0934
+    ]
+   ],
+   "market": {
+    "home": 0.4754,
+    "draw": 0.2615,
+    "away": 0.2631,
+    "over25": 0.5241
+   },
+   "odds": {
+    "home": 1.99,
+    "draw": 3.46,
+    "away": 3.44,
+    "over25": 1.78,
+    "under25": 1.94
+   },
+   "team_matches": [
+    66,
+    134
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E3|2026-12-26|Tranmere|Accrington",
+   "league": "E3",
+   "league_name": "England · League Two",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Tranmere",
+   "away": "Accrington",
+   "expected_goals": [
+    1.59,
+    1.17
+   ],
+   "model_expected_goals": [
+    1.37,
+    1.22
+   ],
+   "rho": -0.0188,
+   "probabilities": {
+    "home": 0.4695,
+    "draw": 0.2526,
+    "away": 0.2778,
+    "over25": 0.5221,
+    "under25": 0.4779,
+    "btts": 0.5519,
+    "btts_over25": 0.4322,
+    "dc_1x": 0.7222,
+    "dc_x2": 0.5305,
+    "dc_12": 0.7474
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1198
+    ],
+    [
+     "1-0",
+     0.0982
+    ],
+    [
+     "2-1",
+     0.0937
+    ]
+   ],
+   "market": {
+    "home": 0.4754,
+    "draw": 0.2631,
+    "away": 0.2615,
+    "over25": 0.5302
+   },
+   "odds": {
+    "home": 1.99,
+    "draw": 3.44,
+    "away": 3.46,
+    "over25": 1.76,
+    "under25": 1.96
+   },
+   "team_matches": [
+    134,
+    134
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "EC|2026-12-26|Barrow|Fylde",
+   "league": "EC",
+   "league_name": "England · National League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Barrow",
+   "away": "Fylde",
+   "expected_goals": [
+    1.95,
+    1.36
+   ],
+   "model_expected_goals": [
+    1.98,
+    1.13
+   ],
+   "rho": 0.0087,
+   "probabilities": {
+    "home": 0.5123,
+    "draw": 0.2183,
+    "away": 0.2694,
+    "over25": 0.6435,
+    "under25": 0.3565,
+    "btts": 0.6378,
+    "btts_over25": 0.5419,
+    "dc_1x": 0.7306,
+    "dc_x2": 0.4877,
+    "dc_12": 0.7817
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.0959
+    ],
+    [
+     "2-1",
+     0.0943
+    ],
+    [
+     "1-0",
+     0.0717
+    ]
+   ],
+   "market": {
+    "home": 0.4927,
+    "draw": 0.2348,
+    "away": 0.2725,
+    "over25": 0.6517
+   },
+   "odds": {
+    "home": 1.9,
+    "draw": 3.72,
+    "away": 3.25,
+    "over25": 1.46,
+    "under25": 2.54
+   },
+   "team_matches": [
+    21,
+    89
+   ],
+   "flags": [
+    "Barrow relegated"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "EC|2026-12-26|Boreham Wood|Wealdstone",
+   "league": "EC",
+   "league_name": "England · National League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Boreham Wood",
+   "away": "Wealdstone",
+   "expected_goals": [
+    2.77,
+    1.05
+   ],
+   "model_expected_goals": [
+    2.42,
+    1.18
+   ],
+   "rho": 0.0087,
+   "probabilities": {
+    "home": 0.7338,
+    "draw": 0.1489,
+    "away": 0.1174,
+    "over25": 0.7345,
+    "under25": 0.2655,
+    "btts": 0.6087,
+    "btts_over25": 0.5455,
+    "dc_1x": 0.8826,
+    "dc_x2": 0.2662,
+    "dc_12": 0.8511
+   },
+   "top_scores": [
+    [
+     "2-1",
+     0.0883
+    ],
+    [
+     "2-0",
+     0.0841
+    ],
+    [
+     "3-1",
+     0.0816
+    ]
+   ],
+   "market": {
+    "home": 0.7476,
+    "draw": 0.1433,
+    "away": 0.1091,
+    "over25": 0.7416
+   },
+   "odds": {
+    "home": 1.29,
+    "draw": 5.48,
+    "away": 6.96,
+    "over25": 1.3,
+    "under25": 3.28
+   },
+   "team_matches": [
+    89,
+    137
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "EC|2026-12-26|Gateshead|Carlisle",
+   "league": "EC",
+   "league_name": "England · National League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Gateshead",
+   "away": "Carlisle",
+   "expected_goals": [
+    0.91,
+    2.49
+   ],
+   "model_expected_goals": [
+    1.21,
+    1.91
+   ],
+   "rho": 0.0087,
+   "probabilities": {
+    "home": 0.1184,
+    "draw": 0.1632,
+    "away": 0.7184,
+    "over25": 0.6609,
+    "under25": 0.3391,
+    "btts": 0.5486,
+    "btts_over25": 0.4736,
+    "dc_1x": 0.2816,
+    "dc_x2": 0.8816,
+    "dc_12": 0.8368
+   },
+   "top_scores": [
+    [
+     "0-2",
+     0.1031
+    ],
+    [
+     "1-2",
+     0.0942
+    ],
+    [
+     "0-3",
+     0.0856
+    ]
+   ],
+   "market": {
+    "home": 0.1021,
+    "draw": 0.1515,
+    "away": 0.7464,
+    "over25": 0.6749
+   },
+   "odds": {
+    "home": 7.29,
+    "draw": 5.17,
+    "away": 1.29,
+    "over25": 1.41,
+    "under25": 2.67
+   },
+   "team_matches": [
+    136,
+    68
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "EC|2026-12-26|Harrogate|Halifax",
+   "league": "EC",
+   "league_name": "England · National League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Harrogate",
+   "away": "Halifax",
+   "expected_goals": [
+    1.76,
+    1.3
+   ],
+   "model_expected_goals": [
+    1.83,
+    1.21
+   ],
+   "rho": 0.0087,
+   "probabilities": {
+    "home": 0.4824,
+    "draw": 0.2317,
+    "away": 0.2858,
+    "over25": 0.5908,
+    "under25": 0.4092,
+    "btts": 0.6022,
+    "btts_over25": 0.4959,
+    "dc_1x": 0.7142,
+    "dc_x2": 0.5176,
+    "dc_12": 0.7683
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1063
+    ],
+    [
+     "2-1",
+     0.0943
+    ],
+    [
+     "1-0",
+     0.0831
+    ]
+   ],
+   "market": {
+    "home": 0.4713,
+    "draw": 0.241,
+    "away": 0.2877,
+    "over25": 0.592
+   },
+   "odds": {
+    "home": 1.98,
+    "draw": 3.64,
+    "away": 3.1,
+    "over25": 1.59,
+    "under25": 2.21
+   },
+   "team_matches": [
+    22,
+    135
+   ],
+   "flags": [
+    "Harrogate relegated"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "EC|2026-12-26|Hartlepool|Boston Utd",
+   "league": "EC",
+   "league_name": "England · National League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Hartlepool",
+   "away": "Boston Utd",
+   "expected_goals": [
+    1.73,
+    1.18
+   ],
+   "model_expected_goals": [
+    1.53,
+    1.13
+   ],
+   "rho": 0.0087,
+   "probabilities": {
+    "home": 0.504,
+    "draw": 0.235,
+    "away": 0.2609,
+    "over25": 0.5566,
+    "under25": 0.4434,
+    "btts": 0.5691,
+    "btts_over25": 0.4589,
+    "dc_1x": 0.7391,
+    "dc_x2": 0.496,
+    "dc_12": 0.765
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1102
+    ],
+    [
+     "2-1",
+     0.0962
+    ],
+    [
+     "1-0",
+     0.0952
+    ]
+   ],
+   "market": {
+    "home": 0.5045,
+    "draw": 0.2451,
+    "away": 0.2505,
+    "over25": 0.5677
+   },
+   "odds": {
+    "home": 1.86,
+    "draw": 3.58,
+    "away": 3.51,
+    "over25": 1.65,
+    "under25": 2.1
+   },
+   "team_matches": [
+    136,
+    115
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "EC|2026-12-26|Kidderminster|Forest Green",
+   "league": "EC",
+   "league_name": "England · National League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Kidderminster",
+   "away": "Forest Green",
+   "expected_goals": [
+    1.3,
+    1.58
+   ],
+   "model_expected_goals": [
+    1.34,
+    1.32
+   ],
+   "rho": 0.0087,
+   "probabilities": {
+    "home": 0.3158,
+    "draw": 0.2437,
+    "away": 0.4405,
+    "over25": 0.5513,
+    "under25": 0.4487,
+    "btts": 0.5781,
+    "btts_over25": 0.4641,
+    "dc_1x": 0.5595,
+    "dc_x2": 0.6842,
+    "dc_12": 0.7563
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.114
+    ],
+    [
+     "1-2",
+     0.0911
+    ],
+    [
+     "0-1",
+     0.0892
+    ]
+   ],
+   "market": {
+    "home": 0.2977,
+    "draw": 0.2554,
+    "away": 0.4469,
+    "over25": 0.5615
+   },
+   "odds": {
+    "home": 3.01,
+    "draw": 3.46,
+    "away": 2.08,
+    "over25": 1.67,
+    "under25": 2.08
+   },
+   "team_matches": [
+    42,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "EC|2026-12-26|Scunthorpe|Altrincham",
+   "league": "EC",
+   "league_name": "England · National League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Scunthorpe",
+   "away": "Altrincham",
+   "expected_goals": [
+    1.62,
+    1.57
+   ],
+   "model_expected_goals": [
+    1.6,
+    1.34
+   ],
+   "rho": 0.0087,
+   "probabilities": {
+    "home": 0.3927,
+    "draw": 0.2328,
+    "away": 0.3746,
+    "over25": 0.6182,
+    "under25": 0.3818,
+    "btts": 0.6345,
+    "btts_over25": 0.5308,
+    "dc_1x": 0.6254,
+    "dc_x2": 0.6073,
+    "dc_12": 0.7672
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1038
+    ],
+    [
+     "2-1",
+     0.0846
+    ],
+    [
+     "1-2",
+     0.0824
+    ]
+   ],
+   "market": {
+    "home": 0.3745,
+    "draw": 0.251,
+    "away": 0.3745,
+    "over25": 0.6279
+   },
+   "odds": {
+    "home": 2.44,
+    "draw": 3.51,
+    "away": 2.44,
+    "over25": 1.51,
+    "under25": 2.4
+   },
+   "team_matches": [
+    67,
+    137
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "EC|2026-12-26|Solihull|Tamworth",
+   "league": "EC",
+   "league_name": "England · National League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Solihull",
+   "away": "Tamworth",
+   "expected_goals": [
+    1.94,
+    1.33
+   ],
+   "model_expected_goals": [
+    1.75,
+    1.45
+   ],
+   "rho": 0.0087,
+   "probabilities": {
+    "home": 0.5184,
+    "draw": 0.2191,
+    "away": 0.2625,
+    "over25": 0.6333,
+    "under25": 0.3667,
+    "btts": 0.6278,
+    "btts_over25": 0.5304,
+    "dc_1x": 0.7375,
+    "dc_x2": 0.4816,
+    "dc_12": 0.7809
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.0974
+    ],
+    [
+     "2-1",
+     0.0952
+    ],
+    [
+     "1-0",
+     0.075
+    ]
+   ],
+   "market": {
+    "home": 0.5213,
+    "draw": 0.2353,
+    "away": 0.2433,
+    "over25": 0.6363
+   },
+   "odds": {
+    "home": 1.8,
+    "draw": 3.69,
+    "away": 3.58,
+    "over25": 1.49,
+    "under25": 2.44
+   },
+   "team_matches": [
+    136,
+    114
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "EC|2026-12-26|Southend|Hornchurch",
+   "league": "EC",
+   "league_name": "England · National League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Southend",
+   "away": "Hornchurch",
+   "expected_goals": [
+    2.38,
+    0.88
+   ],
+   "model_expected_goals": [
+    2.11,
+    0.94
+   ],
+   "rho": 0.0087,
+   "probabilities": {
+    "home": 0.7086,
+    "draw": 0.1702,
+    "away": 0.1211,
+    "over25": 0.6327,
+    "under25": 0.3673,
+    "btts": 0.5296,
+    "btts_over25": 0.4501,
+    "dc_1x": 0.8789,
+    "dc_x2": 0.2914,
+    "dc_12": 0.8298
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1089
+    ],
+    [
+     "2-1",
+     0.0956
+    ],
+    [
+     "1-0",
+     0.0921
+    ]
+   ],
+   "market": {
+    "home": 0.7178,
+    "draw": 0.1688,
+    "away": 0.1134,
+    "over25": 0.6412
+   },
+   "odds": {
+    "home": 1.34,
+    "draw": 4.81,
+    "away": 6.83,
+    "over25": 1.48,
+    "under25": 2.47
+   },
+   "team_matches": [
+    137,
+    23
+   ],
+   "flags": [
+    "Hornchurch new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "EC|2026-12-26|Yeovil|Sutton",
+   "league": "EC",
+   "league_name": "England · National League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Yeovil",
+   "away": "Sutton",
+   "expected_goals": [
+    1.61,
+    1.14
+   ],
+   "model_expected_goals": [
+    1.6,
+    1.13
+   ],
+   "rho": 0.0087,
+   "probabilities": {
+    "home": 0.4826,
+    "draw": 0.2458,
+    "away": 0.2716,
+    "over25": 0.5175,
+    "under25": 0.4825,
+    "btts": 0.5427,
+    "btts_over25": 0.4262,
+    "dc_1x": 0.7284,
+    "dc_x2": 0.5174,
+    "dc_12": 0.7542
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1165
+    ],
+    [
+     "1-0",
+     0.1041
+    ],
+    [
+     "2-1",
+     0.0943
+    ]
+   ],
+   "market": {
+    "home": 0.4744,
+    "draw": 0.262,
+    "away": 0.2637,
+    "over25": 0.5183
+   },
+   "odds": {
+    "home": 1.97,
+    "draw": 3.38,
+    "away": 3.36,
+    "over25": 1.79,
+    "under25": 1.91
+   },
+   "team_matches": [
+    114,
+    114
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "SC0|2026-12-26|Celtic|Motherwell",
+   "league": "SC0",
+   "league_name": "Scotland · Premiership",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Celtic",
+   "away": "Motherwell",
+   "expected_goals": [
+    2.9,
+    0.84
+   ],
+   "model_expected_goals": [
+    2.11,
+    1.0
+   ],
+   "rho": 0.0248,
+   "probabilities": {
+    "home": 0.7958,
+    "draw": 0.1245,
+    "away": 0.0797,
+    "over25": 0.7214,
+    "under25": 0.2786,
+    "btts": 0.5339,
+    "btts_over25": 0.4777,
+    "dc_1x": 0.9203,
+    "dc_x2": 0.2042,
+    "dc_12": 0.8755
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1002
+    ],
+    [
+     "3-0",
+     0.097
+    ],
+    [
+     "2-1",
+     0.0837
+    ]
+   ],
+   "market": {
+    "home": 0.8222,
+    "draw": 0.1092,
+    "away": 0.0686,
+    "over25": 0.7443
+   },
+   "odds": {
+    "home": 1.19,
+    "draw": 7.15,
+    "away": 10.8,
+    "over25": 1.3,
+    "under25": 3.36
+   },
+   "team_matches": [
+    112,
+    114
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "SC0|2026-12-26|Dundee|St Mirren",
+   "league": "SC0",
+   "league_name": "Scotland · Premiership",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Dundee",
+   "away": "St Mirren",
+   "expected_goals": [
+    1.44,
+    1.38
+   ],
+   "model_expected_goals": [
+    1.54,
+    1.27
+   ],
+   "rho": 0.0248,
+   "probabilities": {
+    "home": 0.3909,
+    "draw": 0.2458,
+    "away": 0.3633,
+    "over25": 0.5352,
+    "under25": 0.4648,
+    "btts": 0.5681,
+    "btts_over25": 0.4525,
+    "dc_1x": 0.6367,
+    "dc_x2": 0.6091,
+    "dc_12": 0.7542
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1155
+    ],
+    [
+     "1-0",
+     0.0888
+    ],
+    [
+     "2-1",
+     0.0853
+    ]
+   ],
+   "market": {
+    "home": 0.3723,
+    "draw": 0.2662,
+    "away": 0.3615,
+    "over25": 0.5358
+   },
+   "odds": {
+    "home": 2.51,
+    "draw": 3.43,
+    "away": 2.58,
+    "over25": 1.75,
+    "under25": 1.99
+   },
+   "team_matches": [
+    116,
+    114
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "SC0|2026-12-26|Falkirk|Dundee United",
+   "league": "SC0",
+   "league_name": "Scotland · Premiership",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Falkirk",
+   "away": "Dundee United",
+   "expected_goals": [
+    1.58,
+    1.56
+   ],
+   "model_expected_goals": [
+    1.59,
+    1.25
+   ],
+   "rho": 0.0248,
+   "probabilities": {
+    "home": 0.3885,
+    "draw": 0.2312,
+    "away": 0.3803,
+    "over25": 0.609,
+    "under25": 0.391,
+    "btts": 0.6257,
+    "btts_over25": 0.522,
+    "dc_1x": 0.6197,
+    "dc_x2": 0.6115,
+    "dc_12": 0.7688
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1038
+    ],
+    [
+     "2-1",
+     0.0842
+    ],
+    [
+     "1-2",
+     0.0832
+    ]
+   ],
+   "market": {
+    "home": 0.3644,
+    "draw": 0.2519,
+    "away": 0.3837,
+    "over25": 0.622
+   },
+   "odds": {
+    "home": 2.56,
+    "draw": 3.61,
+    "away": 2.44,
+    "over25": 1.53,
+    "under25": 2.39
+   },
+   "team_matches": [
+    57,
+    94
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "SC0|2026-12-26|St Johnstone|Aberdeen",
+   "league": "SC0",
+   "league_name": "Scotland · Premiership",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "St Johnstone",
+   "away": "Aberdeen",
+   "expected_goals": [
+    1.53,
+    1.37
+   ],
+   "model_expected_goals": [
+    1.52,
+    1.27
+   ],
+   "rho": 0.0248,
+   "probabilities": {
+    "home": 0.4158,
+    "draw": 0.2408,
+    "away": 0.3435,
+    "over25": 0.5557,
+    "under25": 0.4443,
+    "btts": 0.5828,
+    "btts_over25": 0.4706,
+    "dc_1x": 0.6565,
+    "dc_x2": 0.5842,
+    "dc_12": 0.7592
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1122
+    ],
+    [
+     "2-1",
+     0.0883
+    ],
+    [
+     "1-0",
+     0.0867
+    ]
+   ],
+   "market": {
+    "home": 0.4012,
+    "draw": 0.2628,
+    "away": 0.336,
+    "over25": 0.5606
+   },
+   "odds": {
+    "home": 2.34,
+    "draw": 3.47,
+    "away": 2.76,
+    "over25": 1.68,
+    "under25": 2.09
+   },
+   "team_matches": [
+    75,
+    117
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "SC1|2026-12-26|Dunfermline|Raith Rvs",
+   "league": "SC1",
+   "league_name": "Scotland · Championship",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Dunfermline",
+   "away": "Raith Rvs",
+   "expected_goals": [
+    1.62,
+    0.81
+   ],
+   "model_expected_goals": [
+    1.36,
+    0.93
+   ],
+   "rho": -0.1027,
+   "probabilities": {
+    "home": 0.5533,
+    "draw": 0.2715,
+    "away": 0.1752,
+    "over25": 0.438,
+    "under25": 0.562,
+    "btts": 0.4575,
+    "btts_over25": 0.33,
+    "dc_1x": 0.8248,
+    "dc_x2": 0.4467,
+    "dc_12": 0.7285
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1306
+    ],
+    [
+     "1-1",
+     0.1275
+    ],
+    [
+     "2-0",
+     0.1153
+    ]
+   ],
+   "market": {
+    "home": 0.5811,
+    "draw": 0.2447,
+    "away": 0.1742,
+    "over25": 0.4459
+   },
+   "odds": {
+    "home": 1.63,
+    "draw": 3.55,
+    "away": 4.82,
+    "over25": 2.05,
+    "under25": 1.69
+   },
+   "team_matches": [
+    111,
+    110
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "SC1|2026-12-26|Livingston|Stenhousemuir",
+   "league": "SC1",
+   "league_name": "Scotland · Championship",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Livingston",
+   "away": "Stenhousemuir",
+   "expected_goals": [
+    2.18,
+    0.68
+   ],
+   "model_expected_goals": [
+    1.74,
+    0.84
+   ],
+   "rho": -0.1027,
+   "probabilities": {
+    "home": 0.7102,
+    "draw": 0.1964,
+    "away": 0.0935,
+    "over25": 0.5464,
+    "under25": 0.4536,
+    "btts": 0.4477,
+    "btts_over25": 0.3542,
+    "dc_1x": 0.9065,
+    "dc_x2": 0.2898,
+    "dc_12": 0.8036
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1357
+    ],
+    [
+     "1-0",
+     0.1155
+    ],
+    [
+     "3-0",
+     0.0988
+    ]
+   ],
+   "market": {
+    "home": 0.741,
+    "draw": 0.1666,
+    "away": 0.0923,
+    "over25": 0.5615
+   },
+   "odds": {
+    "home": 1.3,
+    "draw": 4.8,
+    "away": 8.05,
+    "over25": 1.67,
+    "under25": 2.08
+   },
+   "team_matches": [
+    55,
+    19
+   ],
+   "flags": [
+    "Stenhousemuir new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "SC1|2026-12-26|Partick|Queens Park",
+   "league": "SC1",
+   "league_name": "Scotland · Championship",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Partick",
+   "away": "Queens Park",
+   "expected_goals": [
+    2.42,
+    0.68
+   ],
+   "model_expected_goals": [
+    1.8,
+    0.75
+   ],
+   "rho": -0.1027,
+   "probabilities": {
+    "home": 0.7501,
+    "draw": 0.1717,
+    "away": 0.0783,
+    "over25": 0.5982,
+    "under25": 0.4018,
+    "btts": 0.4577,
+    "btts_over25": 0.3757,
+    "dc_1x": 0.9217,
+    "dc_x2": 0.2499,
+    "dc_12": 0.8283
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1318
+    ],
+    [
+     "3-0",
+     0.1061
+    ],
+    [
+     "1-0",
+     0.1015
+    ]
+   ],
+   "market": {
+    "home": 0.7803,
+    "draw": 0.1425,
+    "away": 0.0772,
+    "over25": 0.6229
+   },
+   "odds": {
+    "home": 1.24,
+    "draw": 5.42,
+    "away": 9.22,
+    "over25": 1.52,
+    "under25": 2.37
+   },
+   "team_matches": [
+    110,
+    111
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "SC2|2026-12-26|Cove Rangers|Peterhead",
+   "league": "SC2",
+   "league_name": "Scotland · League One",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Cove Rangers",
+   "away": "Peterhead",
+   "expected_goals": [
+    1.61,
+    1.21
+   ],
+   "model_expected_goals": [
+    1.64,
+    1.15
+   ],
+   "rho": -0.0844,
+   "probabilities": {
+    "home": 0.4587,
+    "draw": 0.2655,
+    "away": 0.2758,
+    "over25": 0.5355,
+    "under25": 0.4645,
+    "btts": 0.5711,
+    "btts_over25": 0.4453,
+    "dc_1x": 0.7242,
+    "dc_x2": 0.5413,
+    "dc_12": 0.7345
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1258
+    ],
+    [
+     "2-1",
+     0.0936
+    ],
+    [
+     "1-0",
+     0.0863
+    ]
+   ],
+   "market": {
+    "home": 0.4618,
+    "draw": 0.2523,
+    "away": 0.2859,
+    "over25": 0.5368
+   },
+   "odds": {
+    "home": 2.01,
+    "draw": 3.47,
+    "away": 3.1,
+    "over25": 1.73,
+    "under25": 1.97
+   },
+   "team_matches": [
+    110,
+    55
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "SC2|2026-12-26|East Kilbride|Queen of Sth",
+   "league": "SC2",
+   "league_name": "Scotland · League One",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "East Kilbride",
+   "away": "Queen of Sth",
+   "expected_goals": [
+    2.74,
+    1.04
+   ],
+   "model_expected_goals": [
+    1.9,
+    1.25
+   ],
+   "rho": -0.0844,
+   "probabilities": {
+    "home": 0.7256,
+    "draw": 0.1625,
+    "away": 0.1119,
+    "over25": 0.7279,
+    "under25": 0.2721,
+    "btts": 0.6097,
+    "btts_over25": 0.5392,
+    "dc_1x": 0.8881,
+    "dc_x2": 0.2744,
+    "dc_12": 0.8375
+   },
+   "top_scores": [
+    [
+     "2-1",
+     0.0891
+    ],
+    [
+     "2-0",
+     0.0858
+    ],
+    [
+     "3-1",
+     0.0814
+    ]
+   ],
+   "market": {
+    "home": 0.7647,
+    "draw": 0.1354,
+    "away": 0.0999,
+    "over25": 0.7512
+   },
+   "odds": {
+    "home": 1.26,
+    "draw": 5.6,
+    "away": 7.28,
+    "over25": 1.28,
+    "under25": 3.32
+   },
+   "team_matches": [
+    19,
+    109
+   ],
+   "flags": [
+    "East Kilbride new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "SC2|2026-12-26|Hamilton|Airdrie Utd",
+   "league": "SC2",
+   "league_name": "Scotland · League One",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Hamilton",
+   "away": "Airdrie Utd",
+   "expected_goals": [
+    1.55,
+    1.08
+   ],
+   "model_expected_goals": [
+    1.35,
+    1.11
+   ],
+   "rho": -0.0844,
+   "probabilities": {
+    "home": 0.472,
+    "draw": 0.2743,
+    "away": 0.2537,
+    "over25": 0.4876,
+    "under25": 0.5124,
+    "btts": 0.5291,
+    "btts_over25": 0.3981,
+    "dc_1x": 0.7463,
+    "dc_x2": 0.528,
+    "dc_12": 0.7257
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.131
+    ],
+    [
+     "1-0",
+     0.1021
+    ],
+    [
+     "2-1",
+     0.0935
+    ]
+   ],
+   "market": {
+    "home": 0.4855,
+    "draw": 0.2656,
+    "away": 0.2489,
+    "over25": 0.4954
+   },
+   "odds": {
+    "home": 1.92,
+    "draw": 3.31,
+    "away": 3.51,
+    "over25": 1.86,
+    "under25": 1.83
+   },
+   "team_matches": [
+    73,
+    19
+   ],
+   "flags": [
+    "Airdrie Utd relegated"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "SC3|2026-12-26|Dumbarton|Clyde",
+   "league": "SC3",
+   "league_name": "Scotland · League Two",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Dumbarton",
+   "away": "Clyde",
+   "expected_goals": [
+    1.3,
+    2.02
+   ],
+   "model_expected_goals": [
+    1.37,
+    1.84
+   ],
+   "rho": -0.0487,
+   "probabilities": {
+    "home": 0.2394,
+    "draw": 0.2242,
+    "away": 0.5364,
+    "over25": 0.6446,
+    "under25": 0.3554,
+    "btts": 0.6356,
+    "btts_over25": 0.5361,
+    "dc_1x": 0.4636,
+    "dc_x2": 0.7606,
+    "dc_12": 0.7758
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.0995
+    ],
+    [
+     "1-2",
+     0.0959
+    ],
+    [
+     "0-2",
+     0.0738
+    ]
+   ],
+   "market": {
+    "home": 0.2325,
+    "draw": 0.2212,
+    "away": 0.5463,
+    "over25": 0.649
+   },
+   "odds": {
+    "home": 3.7,
+    "draw": 3.87,
+    "away": 1.72,
+    "over25": 1.46,
+    "under25": 2.5
+   },
+   "team_matches": [
+    74,
+    110
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "SC3|2026-12-26|Kelty Hearts|Stirling",
+   "league": "SC3",
+   "league_name": "Scotland · League Two",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Kelty Hearts",
+   "away": "Stirling",
+   "expected_goals": [
+    1.77,
+    1.31
+   ],
+   "model_expected_goals": [
+    1.91,
+    1.34
+   ],
+   "rho": -0.0487,
+   "probabilities": {
+    "home": 0.4766,
+    "draw": 0.2435,
+    "away": 0.2799,
+    "over25": 0.5935,
+    "under25": 0.4065,
+    "btts": 0.6104,
+    "btts_over25": 0.4984,
+    "dc_1x": 0.7201,
+    "dc_x2": 0.5234,
+    "dc_12": 0.7565
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.112
+    ],
+    [
+     "2-1",
+     0.0943
+    ],
+    [
+     "1-0",
+     0.0763
+    ]
+   ],
+   "market": {
+    "home": 0.471,
+    "draw": 0.2473,
+    "away": 0.2817,
+    "over25": 0.5868
+   },
+   "odds": {
+    "home": 1.97,
+    "draw": 3.52,
+    "away": 3.13,
+    "over25": 1.6,
+    "under25": 2.18
+   },
+   "team_matches": [
+    18,
+    90
+   ],
+   "flags": [
+    "Kelty Hearts relegated"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "SC3|2026-12-26|Spartans|Edinburgh City",
+   "league": "SC3",
+   "league_name": "Scotland · League Two",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Spartans",
+   "away": "Edinburgh City",
+   "expected_goals": [
+    1.83,
+    1.22
+   ],
+   "model_expected_goals": [
+    1.96,
+    1.31
+   ],
+   "rho": -0.0487,
+   "probabilities": {
+    "home": 0.5126,
+    "draw": 0.2393,
+    "away": 0.248,
+    "over25": 0.5868,
+    "under25": 0.4132,
+    "btts": 0.5956,
+    "btts_over25": 0.4846,
+    "dc_1x": 0.752,
+    "dc_x2": 0.4874,
+    "dc_12": 0.7607
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.111
+    ],
+    [
+     "2-1",
+     0.0968
+    ],
+    [
+     "1-0",
+     0.0819
+    ]
+   ],
+   "market": {
+    "home": 0.5138,
+    "draw": 0.2363,
+    "away": 0.2499,
+    "over25": 0.5783
+   },
+   "odds": {
+    "home": 1.82,
+    "draw": 3.66,
+    "away": 3.48,
+    "over25": 1.62,
+    "under25": 2.14
+   },
+   "team_matches": [
+    110,
+    90
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "I2|2026-12-26|Avellino|Juve Stabia",
+   "league": "I2",
+   "league_name": "Italy · Serie B",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T16:15:00+00:00",
+   "home": "Avellino",
+   "away": "Juve Stabia",
+   "expected_goals": [
+    1.68,
+    1.09
+   ],
+   "model_expected_goals": [
+    1.43,
+    1.06
+   ],
+   "rho": -0.0793,
+   "probabilities": {
+    "home": 0.5033,
+    "draw": 0.26,
+    "away": 0.2367,
+    "over25": 0.5233,
+    "under25": 0.4767,
+    "btts": 0.5488,
+    "btts_over25": 0.425,
+    "dc_1x": 0.7633,
+    "dc_x2": 0.4967,
+    "dc_12": 0.74
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1238
+    ],
+    [
+     "2-1",
+     0.0964
+    ],
+    [
+     "1-0",
+     0.0963
+    ]
+   ],
+   "market": {
+    "home": 0.5136,
+    "draw": 0.2559,
+    "away": 0.2305,
+    "over25": 0.5363
+   },
+   "odds": {
+    "home": 1.84,
+    "draw": 3.48,
+    "away": 3.83,
+    "over25": 1.74,
+    "under25": 1.98
+   },
+   "team_matches": [
+    56,
+    94
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "B1|2026-12-26|Oud-Heverlee Leuven|Westerlo",
+   "league": "B1",
+   "league_name": "Belgium · Pro League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T17:15:00+00:00",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Westerlo",
+   "expected_goals": [
+    1.83,
+    1.34
+   ],
+   "model_expected_goals": [
+    1.53,
+    1.32
+   ],
+   "rho": -0.0058,
+   "probabilities": {
+    "home": 0.4911,
+    "draw": 0.2293,
+    "away": 0.2796,
+    "over25": 0.6135,
+    "under25": 0.3865,
+    "btts": 0.6197,
+    "btts_over25": 0.5161,
+    "dc_1x": 0.7204,
+    "dc_x2": 0.5089,
+    "dc_12": 0.7707
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1036
+    ],
+    [
+     "2-1",
+     0.0944
+    ],
+    [
+     "1-0",
+     0.0765
+    ]
+   ],
+   "market": {
+    "home": 0.496,
+    "draw": 0.2409,
+    "away": 0.2631,
+    "over25": 0.6261
+   },
+   "odds": {
+    "home": 1.91,
+    "draw": 3.72,
+    "away": 3.43,
+    "over25": 1.52,
+    "under25": 2.41
+   },
+   "team_matches": [
+    115,
+    114
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E0|2026-12-26|Hull|Liverpool",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T17:30:00+00:00",
+   "home": "Hull",
+   "away": "Liverpool",
+   "expected_goals": [
+    1.03,
+    2.07
+   ],
+   "model_expected_goals": [
+    1.2,
+    1.58
+   ],
+   "rho": -0.0964,
+   "probabilities": {
+    "home": 0.1716,
+    "draw": 0.2248,
+    "away": 0.6036,
+    "over25": 0.5989,
+    "under25": 0.4011,
+    "btts": 0.5713,
+    "btts_over25": 0.466,
+    "dc_1x": 0.3964,
+    "dc_x2": 0.8284,
+    "dc_12": 0.7752
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1053
+    ],
+    [
+     "1-2",
+     0.0994
+    ],
+    [
+     "0-2",
+     0.0964
+    ]
+   ],
+   "market": {
+    "home": 0.1613,
+    "draw": 0.2017,
+    "away": 0.637,
+    "over25": 0.6146
+   },
+   "odds": {
+    "home": 5.44,
+    "draw": 4.42,
+    "away": 1.52,
+    "over25": 1.55,
+    "under25": 2.36
+   },
+   "team_matches": [
+    16,
+    111
+   ],
+   "flags": [
+    "Hull new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "SC0|2026-12-26|Kilmarnock|Rangers",
+   "league": "SC0",
+   "league_name": "Scotland · Premiership",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T17:45:00+00:00",
+   "home": "Kilmarnock",
+   "away": "Rangers",
+   "expected_goals": [
+    0.92,
+    2.55
+   ],
+   "model_expected_goals": [
+    1.28,
+    1.99
+   ],
+   "rho": 0.0248,
+   "probabilities": {
+    "home": 0.1163,
+    "draw": 0.1567,
+    "away": 0.727,
+    "over25": 0.6728,
+    "under25": 0.3272,
+    "btts": 0.5527,
+    "btts_over25": 0.4813,
+    "dc_1x": 0.273,
+    "dc_x2": 0.8837,
+    "dc_12": 0.8433
+   },
+   "top_scores": [
+    [
+     "0-2",
+     0.1012
+    ],
+    [
+     "1-2",
+     0.0932
+    ],
+    [
+     "0-3",
+     0.0859
+    ]
+   ],
+   "market": {
+    "home": 0.0985,
+    "draw": 0.1472,
+    "away": 0.7543,
+    "over25": 0.6843
+   },
+   "odds": {
+    "home": 8.11,
+    "draw": 5.64,
+    "away": 1.29,
+    "over25": 1.4,
+    "under25": 2.78
+   },
+   "team_matches": [
+    114,
+    114
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "B1|2026-12-26|RAAL La Louviere|Beveren",
+   "league": "B1",
+   "league_name": "Belgium · Pro League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T19:45:00+00:00",
+   "home": "RAAL La Louviere",
+   "away": "Beveren",
+   "expected_goals": [
+    1.38,
+    1.42
+   ],
+   "model_expected_goals": [
+    1.64,
+    1.2
+   ],
+   "rho": -0.0058,
+   "probabilities": {
+    "home": 0.3638,
+    "draw": 0.2537,
+    "away": 0.3825,
+    "over25": 0.5325,
+    "under25": 0.4675,
+    "btts": 0.5697,
+    "btts_over25": 0.4501,
+    "dc_1x": 0.6175,
+    "dc_x2": 0.6362,
+    "dc_12": 0.7463
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1196
+    ],
+    [
+     "0-1",
+     0.0852
+    ],
+    [
+     "1-2",
+     0.0847
+    ]
+   ],
+   "market": {
+    "home": 0.3365,
+    "draw": 0.2699,
+    "away": 0.3936,
+    "over25": 0.5332
+   },
+   "odds": {
+    "home": 2.74,
+    "draw": 3.36,
+    "away": 2.37,
+    "over25": 1.75,
+    "under25": 1.97
+   },
+   "team_matches": [
+    50,
+    15
+   ],
+   "flags": [
+    "Beveren new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "B1|2026-12-26|Standard|St. Gilloise",
+   "league": "B1",
+   "league_name": "Belgium · Pro League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T19:45:00+00:00",
+   "home": "Standard",
+   "away": "St. Gilloise",
+   "expected_goals": [
+    0.94,
+    2.01
+   ],
+   "model_expected_goals": [
+    0.99,
+    1.46
+   ],
+   "rho": -0.0058,
+   "probabilities": {
+    "home": 0.1673,
+    "draw": 0.2096,
+    "away": 0.6231,
+    "over25": 0.5662,
+    "under25": 0.4338,
+    "btts": 0.5281,
+    "btts_over25": 0.4289,
+    "dc_1x": 0.3769,
+    "dc_x2": 0.8327,
+    "dc_12": 0.7904
+   },
+   "top_scores": [
+    [
+     "0-2",
+     0.1059
+    ],
+    [
+     "0-1",
+     0.1046
+    ],
+    [
+     "1-2",
+     0.0994
+    ]
+   ],
+   "market": {
+    "home": 0.1499,
+    "draw": 0.2042,
+    "away": 0.6459,
+    "over25": 0.5907
+   },
+   "odds": {
+    "home": 5.65,
+    "draw": 4.26,
+    "away": 1.49,
+    "over25": 1.6,
+    "under25": 2.22
+   },
+   "team_matches": [
+    115,
+    115
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  },
+  {
+   "id": "E0|2026-12-26|Newcastle|Man City",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-26",
+   "kickoff": "2026-12-26T20:00:00+00:00",
+   "home": "Newcastle",
+   "away": "Man City",
+   "expected_goals": [
+    1.31,
+    1.91
+   ],
+   "model_expected_goals": [
+    1.37,
+    1.64
+   ],
+   "rho": -0.0964,
+   "probabilities": {
+    "home": 0.2533,
+    "draw": 0.242,
+    "away": 0.5047,
+    "over25": 0.625,
+    "under25": 0.375,
+    "btts": 0.6324,
+    "btts_over25": 0.5229,
+    "dc_1x": 0.4953,
+    "dc_x2": 0.7467,
+    "dc_12": 0.758
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1095
+    ],
+    [
+     "1-2",
+     0.0954
+    ],
+    [
+     "0-2",
+     0.0727
+    ]
+   ],
+   "market": {
+    "home": 0.2464,
+    "draw": 0.2317,
+    "away": 0.5219,
+    "over25": 0.6339
+   },
+   "odds": {
+    "home": 3.72,
+    "draw": 3.94,
+    "away": 1.84,
+    "over25": 1.51,
+    "under25": 2.48
+   },
+   "team_matches": [
+    111,
+    113
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-24T21:59:17+00:00"
+  }
+ ],
  "picks": {
-  "btts_over25": [],
-  "over25": [],
-  "btts": [],
-  "double_chance": []
+  "btts_over25": [
+   {
+    "market": "btts_over25",
+    "match_id": "E1|2026-12-26|Cardiff|Millwall",
+    "league": "E1",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Cardiff",
+    "away": "Millwall",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5599,
+    "fair_odds": 1.79,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "EC|2026-12-26|Boreham Wood|Wealdstone",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Boreham Wood",
+    "away": "Wealdstone",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5455,
+    "fair_odds": 1.83,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "EC|2026-12-26|Barrow|Fylde",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Barrow",
+    "away": "Fylde",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5419,
+    "fair_odds": 1.85,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC2|2026-12-26|East Kilbride|Queen of Sth",
+    "league": "SC2",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "East Kilbride",
+    "away": "Queen of Sth",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5392,
+    "fair_odds": 1.85,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "EC|2026-12-26|Eastleigh|Worthing",
+    "league": "EC",
+    "kickoff": "2026-12-26T12:30:00+00:00",
+    "home": "Eastleigh",
+    "away": "Worthing",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5391,
+    "fair_odds": 1.85,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC3|2026-12-26|Dumbarton|Clyde",
+    "league": "SC3",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Dumbarton",
+    "away": "Clyde",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5361,
+    "fair_odds": 1.87,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "EC|2026-12-26|Scunthorpe|Altrincham",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Scunthorpe",
+    "away": "Altrincham",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5308,
+    "fair_odds": 1.88,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "B1|2026-12-26|Club Brugge|Charleroi",
+    "league": "B1",
+    "kickoff": "2026-12-26T12:30:00+00:00",
+    "home": "Club Brugge",
+    "away": "Charleroi",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5307,
+    "fair_odds": 1.88,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "EC|2026-12-26|Solihull|Tamworth",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Solihull",
+    "away": "Tamworth",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5304,
+    "fair_odds": 1.89,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "E2|2026-12-26|Peterboro|Wycombe",
+    "league": "E2",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Peterboro",
+    "away": "Wycombe",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5242,
+    "fair_odds": 1.91,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "E0|2026-12-26|Newcastle|Man City",
+    "league": "E0",
+    "kickoff": "2026-12-26T20:00:00+00:00",
+    "home": "Newcastle",
+    "away": "Man City",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5229,
+    "fair_odds": 1.91,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC0|2026-12-26|Falkirk|Dundee United",
+    "league": "SC0",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Falkirk",
+    "away": "Dundee United",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.522,
+    "fair_odds": 1.92,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "E2|2026-12-26|Mansfield|Barnsley",
+    "league": "E2",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Mansfield",
+    "away": "Barnsley",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5214,
+    "fair_odds": 1.92,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "B1|2026-12-26|Oud-Heverlee Leuven|Westerlo",
+    "league": "B1",
+    "kickoff": "2026-12-26T17:15:00+00:00",
+    "home": "Oud-Heverlee Leuven",
+    "away": "Westerlo",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5161,
+    "fair_odds": 1.94,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC3|2026-12-26|Kelty Hearts|Stirling",
+    "league": "SC3",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Kelty Hearts",
+    "away": "Stirling",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4984,
+    "fair_odds": 2.01,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "over25": [
+   {
+    "market": "over25",
+    "match_id": "EC|2026-12-26|Boreham Wood|Wealdstone",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Boreham Wood",
+    "away": "Wealdstone",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.7345,
+    "fair_odds": 1.36,
+    "market_odds": 1.3,
+    "edge": -0.0451,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC2|2026-12-26|East Kilbride|Queen of Sth",
+    "league": "SC2",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "East Kilbride",
+    "away": "Queen of Sth",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.7279,
+    "fair_odds": 1.37,
+    "market_odds": 1.28,
+    "edge": -0.0683,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC0|2026-12-26|Celtic|Motherwell",
+    "league": "SC0",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Celtic",
+    "away": "Motherwell",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.7214,
+    "fair_odds": 1.39,
+    "market_odds": 1.3,
+    "edge": -0.0622,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "B1|2026-12-26|Club Brugge|Charleroi",
+    "league": "B1",
+    "kickoff": "2026-12-26T12:30:00+00:00",
+    "home": "Club Brugge",
+    "away": "Charleroi",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6988,
+    "fair_odds": 1.43,
+    "market_odds": 1.35,
+    "edge": -0.0566,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E2|2026-12-26|Luton|Bromley",
+    "league": "E2",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Luton",
+    "away": "Bromley",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6823,
+    "fair_odds": 1.47,
+    "market_odds": 1.37,
+    "edge": -0.0652,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC0|2026-12-26|Kilmarnock|Rangers",
+    "league": "SC0",
+    "kickoff": "2026-12-26T17:45:00+00:00",
+    "home": "Kilmarnock",
+    "away": "Rangers",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6728,
+    "fair_odds": 1.49,
+    "market_odds": 1.4,
+    "edge": -0.058,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "EC|2026-12-26|Gateshead|Carlisle",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Gateshead",
+    "away": "Carlisle",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6609,
+    "fair_odds": 1.51,
+    "market_odds": 1.41,
+    "edge": -0.0681,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E1|2026-12-26|Cardiff|Millwall",
+    "league": "E1",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Cardiff",
+    "away": "Millwall",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6527,
+    "fair_odds": 1.53,
+    "market_odds": 1.43,
+    "edge": -0.0666,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E2|2026-12-26|Leicester|AFC Wimbledon",
+    "league": "E2",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Leicester",
+    "away": "AFC Wimbledon",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6505,
+    "fair_odds": 1.54,
+    "market_odds": 1.42,
+    "edge": -0.0762,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC3|2026-12-26|Dumbarton|Clyde",
+    "league": "SC3",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Dumbarton",
+    "away": "Clyde",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6446,
+    "fair_odds": 1.55,
+    "market_odds": 1.46,
+    "edge": -0.0588,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "EC|2026-12-26|Barrow|Fylde",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Barrow",
+    "away": "Fylde",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6435,
+    "fair_odds": 1.55,
+    "market_odds": 1.46,
+    "edge": -0.0605,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "EC|2026-12-26|Solihull|Tamworth",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Solihull",
+    "away": "Tamworth",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6333,
+    "fair_odds": 1.58,
+    "market_odds": 1.49,
+    "edge": -0.0564,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "EC|2026-12-26|Southend|Hornchurch",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Southend",
+    "away": "Hornchurch",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6327,
+    "fair_odds": 1.58,
+    "market_odds": 1.48,
+    "edge": -0.0636,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "EC|2026-12-26|Eastleigh|Worthing",
+    "league": "EC",
+    "kickoff": "2026-12-26T12:30:00+00:00",
+    "home": "Eastleigh",
+    "away": "Worthing",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6289,
+    "fair_odds": 1.59,
+    "market_odds": 1.5,
+    "edge": -0.0566,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E0|2026-12-26|Newcastle|Man City",
+    "league": "E0",
+    "kickoff": "2026-12-26T20:00:00+00:00",
+    "home": "Newcastle",
+    "away": "Man City",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.625,
+    "fair_odds": 1.6,
+    "market_odds": 1.51,
+    "edge": -0.0562,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E2|2026-12-26|Huddersfield|Blackpool",
+    "league": "E2",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Huddersfield",
+    "away": "Blackpool",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6217,
+    "fair_odds": 1.61,
+    "market_odds": 1.49,
+    "edge": -0.0737,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "btts": [
+   {
+    "market": "btts",
+    "match_id": "E1|2026-12-26|Cardiff|Millwall",
+    "league": "E1",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Cardiff",
+    "away": "Millwall",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6589,
+    "fair_odds": 1.52,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "EC|2026-12-26|Eastleigh|Worthing",
+    "league": "EC",
+    "kickoff": "2026-12-26T12:30:00+00:00",
+    "home": "Eastleigh",
+    "away": "Worthing",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6404,
+    "fair_odds": 1.56,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "EC|2026-12-26|Barrow|Fylde",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Barrow",
+    "away": "Fylde",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6378,
+    "fair_odds": 1.57,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC3|2026-12-26|Dumbarton|Clyde",
+    "league": "SC3",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Dumbarton",
+    "away": "Clyde",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6356,
+    "fair_odds": 1.57,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "EC|2026-12-26|Scunthorpe|Altrincham",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Scunthorpe",
+    "away": "Altrincham",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6345,
+    "fair_odds": 1.58,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E0|2026-12-26|Newcastle|Man City",
+    "league": "E0",
+    "kickoff": "2026-12-26T20:00:00+00:00",
+    "home": "Newcastle",
+    "away": "Man City",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6324,
+    "fair_odds": 1.58,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E2|2026-12-26|Peterboro|Wycombe",
+    "league": "E2",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Peterboro",
+    "away": "Wycombe",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6316,
+    "fair_odds": 1.58,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "EC|2026-12-26|Solihull|Tamworth",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Solihull",
+    "away": "Tamworth",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6278,
+    "fair_odds": 1.59,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC0|2026-12-26|Falkirk|Dundee United",
+    "league": "SC0",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Falkirk",
+    "away": "Dundee United",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6257,
+    "fair_odds": 1.6,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E2|2026-12-26|Mansfield|Barnsley",
+    "league": "E2",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Mansfield",
+    "away": "Barnsley",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6251,
+    "fair_odds": 1.6,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "B1|2026-12-26|Oud-Heverlee Leuven|Westerlo",
+    "league": "B1",
+    "kickoff": "2026-12-26T17:15:00+00:00",
+    "home": "Oud-Heverlee Leuven",
+    "away": "Westerlo",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6197,
+    "fair_odds": 1.61,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC3|2026-12-26|Kelty Hearts|Stirling",
+    "league": "SC3",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Kelty Hearts",
+    "away": "Stirling",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6104,
+    "fair_odds": 1.64,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC2|2026-12-26|East Kilbride|Queen of Sth",
+    "league": "SC2",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "East Kilbride",
+    "away": "Queen of Sth",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6097,
+    "fair_odds": 1.64,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "EC|2026-12-26|Boreham Wood|Wealdstone",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Boreham Wood",
+    "away": "Wealdstone",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6087,
+    "fair_odds": 1.64,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E1|2026-12-26|Bolton|Burnley",
+    "league": "E1",
+    "kickoff": "2026-12-26T12:30:00+00:00",
+    "home": "Bolton",
+    "away": "Burnley",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6058,
+    "fair_odds": 1.65,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "B1|2026-12-26|Club Brugge|Charleroi",
+    "league": "B1",
+    "kickoff": "2026-12-26T12:30:00+00:00",
+    "home": "Club Brugge",
+    "away": "Charleroi",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6046,
+    "fair_odds": 1.65,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "EC|2026-12-26|Aldershot|Woking",
+    "league": "EC",
+    "kickoff": "2026-12-26T12:30:00+00:00",
+    "home": "Aldershot",
+    "away": "Woking",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6027,
+    "fair_odds": 1.66,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "EC|2026-12-26|Harrogate|Halifax",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Harrogate",
+    "away": "Halifax",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6022,
+    "fair_odds": 1.66,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "double_chance": [
+   {
+    "market": "double_chance",
+    "match_id": "SC1|2026-12-26|Partick|Queens Park",
+    "league": "SC1",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Partick",
+    "away": "Queens Park",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.9217,
+    "fair_odds": 1.08,
+    "market_odds": 1.01,
+    "edge": -0.0698,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC0|2026-12-26|Celtic|Motherwell",
+    "league": "SC0",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Celtic",
+    "away": "Motherwell",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.9203,
+    "fair_odds": 1.09,
+    "market_odds": 1.02,
+    "edge": -0.0611,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E2|2026-12-26|Luton|Bromley",
+    "league": "E2",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Luton",
+    "away": "Bromley",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.9149,
+    "fair_odds": 1.09,
+    "market_odds": 1.03,
+    "edge": -0.0597,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC1|2026-12-26|Livingston|Stenhousemuir",
+    "league": "SC1",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Livingston",
+    "away": "Stenhousemuir",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.9065,
+    "fair_odds": 1.1,
+    "market_odds": 1.02,
+    "edge": -0.0726,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E2|2026-12-26|Leicester|AFC Wimbledon",
+    "league": "E2",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Leicester",
+    "away": "AFC Wimbledon",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.8972,
+    "fair_odds": 1.11,
+    "market_odds": 1.04,
+    "edge": -0.0649,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC2|2026-12-26|East Kilbride|Queen of Sth",
+    "league": "SC2",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "East Kilbride",
+    "away": "Queen of Sth",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.8881,
+    "fair_odds": 1.13,
+    "market_odds": 1.03,
+    "edge": -0.0865,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC0|2026-12-26|Kilmarnock|Rangers",
+    "league": "SC0",
+    "kickoff": "2026-12-26T17:45:00+00:00",
+    "home": "Kilmarnock",
+    "away": "Rangers",
+    "selection": "X2",
+    "tier": "banker",
+    "probability": 0.8837,
+    "fair_odds": 1.13,
+    "market_odds": 1.05,
+    "edge": -0.0722,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "EC|2026-12-26|Boreham Wood|Wealdstone",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Boreham Wood",
+    "away": "Wealdstone",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.8826,
+    "fair_odds": 1.13,
+    "market_odds": 1.04,
+    "edge": -0.0783,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "EC|2026-12-26|Gateshead|Carlisle",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Gateshead",
+    "away": "Carlisle",
+    "selection": "X2",
+    "tier": "banker",
+    "probability": 0.8816,
+    "fair_odds": 1.13,
+    "market_odds": 1.03,
+    "edge": -0.0899,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "EC|2026-12-26|Southend|Hornchurch",
+    "league": "EC",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Southend",
+    "away": "Hornchurch",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8789,
+    "fair_odds": 1.14,
+    "market_odds": 1.05,
+    "edge": -0.0789,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E2|2026-12-26|Huddersfield|Blackpool",
+    "league": "E2",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Huddersfield",
+    "away": "Blackpool",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8744,
+    "fair_odds": 1.14,
+    "market_odds": 1.06,
+    "edge": -0.0725,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "B1|2026-12-26|Club Brugge|Charleroi",
+    "league": "B1",
+    "kickoff": "2026-12-26T12:30:00+00:00",
+    "home": "Club Brugge",
+    "away": "Charleroi",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8618,
+    "fair_odds": 1.16,
+    "market_odds": 1.08,
+    "edge": -0.069,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E1|2026-12-26|Wolves|Swansea",
+    "league": "E1",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Wolves",
+    "away": "Swansea",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8373,
+    "fair_odds": 1.19,
+    "market_odds": 1.12,
+    "edge": -0.062,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "B1|2026-12-26|Standard|St. Gilloise",
+    "league": "B1",
+    "kickoff": "2026-12-26T19:45:00+00:00",
+    "home": "Standard",
+    "away": "St. Gilloise",
+    "selection": "X2",
+    "tier": "strong",
+    "probability": 0.8327,
+    "fair_odds": 1.2,
+    "market_odds": 1.1,
+    "edge": -0.0808,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E0|2026-12-26|Hull|Liverpool",
+    "league": "E0",
+    "kickoff": "2026-12-26T17:30:00+00:00",
+    "home": "Hull",
+    "away": "Liverpool",
+    "selection": "X2",
+    "tier": "strong",
+    "probability": 0.8284,
+    "fair_odds": 1.21,
+    "market_odds": 1.13,
+    "edge": -0.063,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E3|2026-12-26|Barnet|Colchester",
+    "league": "E3",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Barnet",
+    "away": "Colchester",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8256,
+    "fair_odds": 1.21,
+    "market_odds": 1.12,
+    "edge": -0.0759,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC1|2026-12-26|Dunfermline|Raith Rvs",
+    "league": "SC1",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Dunfermline",
+    "away": "Raith Rvs",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8248,
+    "fair_odds": 1.21,
+    "market_odds": 1.12,
+    "edge": -0.0787,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E3|2026-12-26|Chesterfield|Northampton",
+    "league": "E3",
+    "kickoff": "2026-12-26T15:00:00+00:00",
+    "home": "Chesterfield",
+    "away": "Northampton",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8198,
+    "fair_odds": 1.22,
+    "market_odds": 1.13,
+    "edge": -0.0767,
+    "published_at": "2026-12-24T21:59:17+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ]
  },
  "notified": []
 }
