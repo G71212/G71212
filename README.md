@@ -1,75 +1,10 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-24 21:59 UTC · kick-off times in UTC_
+_Generated 2026-12-25 01:48 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
 _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below the usual confidence bar_
-
-## Wednesday 23 December 2026
-
-7 matches analysed across 4 leagues.
-
-**Results:** ✅ 9 won · ❌ 17 lost
-
-### 🔒 Bankers: the day's safest tips
-
-| Kick-off | Match | Market | Tip | Probability | Fair odds | Result |
-|---|---|---|---|---|---|---|
-| 19:45 | Ross County vs Montrose | Double Chance | 1X | 97% | 1.03 | ✅ 0-0 |
-| 19:45 | Ross County vs Montrose | Over 2.5 Goals | Over 2.5 | 76% | 1.32 | ❌ 0-0 |
-
-### 🔥 BTTS & Over 2.5
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 19:45 | Scotland · League Two | Elgin vs Forfar | BTTS & Over 2.5 | 45% ☆ | 2.23 | - | ❌ 0-4 |
-| 19:45 | Scotland · League One | Alloa vs East Fife | BTTS & Over 2.5 | 42% ☆ | 2.38 | - | ❌ 0-1 |
-| 19:45 | Scotland · League Two | Stranraer vs Annan Athletic | BTTS & Over 2.5 | 42% ☆ | 2.40 | - | ✅ 2-4 |
-| 19:30 | Scotland · Championship | Arbroath vs Inverness C | BTTS & Over 2.5 | 42% ☆ | 2.41 | - | ❌ 0-1 |
-| 19:45 | Scotland · Championship | Ayr vs Morton | BTTS & Over 2.5 | 40% ☆ | 2.47 | - | ❌ 1-0 |
-| 18:00 | Greece · Super League | Olympiakos vs AEK | BTTS & Over 2.5 | 40% ☆ | 2.48 | - | ❌ 1-1 |
-
-### ⚽ Over 2.5 Goals
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 19:45 | Scotland · League One | Ross County vs Montrose | Over 2.5 | 76% 🔒 | 1.32 | 1.27 | ❌ 0-0 |
-| 19:45 | Scotland · League Two | Elgin vs Forfar | Over 2.5 | 58% ☆ | 1.73 | 1.59 | ✅ 0-4 |
-| 19:45 | Scotland · League Two | Stranraer vs Annan Athletic | Over 2.5 | 57% ☆ | 1.76 | 1.61 | ✅ 2-4 |
-| 19:45 | Scotland · Championship | Ayr vs Morton | Over 2.5 | 52% ☆ | 1.92 | 1.76 | ❌ 1-0 |
-| 19:45 | Scotland · League One | Alloa vs East Fife | Over 2.5 | 52% ☆ | 1.92 | 1.76 | ❌ 0-1 |
-| 19:30 | Scotland · Championship | Arbroath vs Inverness C | Over 2.5 | 52% ☆ | 1.94 | 1.76 | ❌ 0-1 |
-| 18:00 | Greece · Super League | Olympiakos vs AEK | Over 2.5 | 50% ☆ | 2.00 | 1.82 | ❌ 1-1 |
-
-### 🎯 Both Teams To Score
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 19:45 | Scotland · League Two | Elgin vs Forfar | BTTS Yes | 55% ☆ | 1.81 | - | ❌ 0-4 |
-| 19:45 | Scotland · League One | Alloa vs East Fife | BTTS Yes | 54% ☆ | 1.84 | - | ❌ 0-1 |
-| 19:30 | Scotland · Championship | Arbroath vs Inverness C | BTTS Yes | 54% ☆ | 1.84 | - | ❌ 0-1 |
-| 18:00 | Greece · Super League | Olympiakos vs AEK | BTTS Yes | 54% ☆ | 1.86 | - | ✅ 1-1 |
-| 19:45 | Scotland · Championship | Ayr vs Morton | BTTS Yes | 53% ☆ | 1.90 | - | ❌ 1-0 |
-| 19:45 | Scotland · League Two | Stranraer vs Annan Athletic | BTTS Yes | 52% ☆ | 1.94 | - | ✅ 2-4 |
-
-### 🛡️ Double Chance
-
-| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
-|---|---|---|---|---|---|---|---|
-| 19:45 | Scotland · League One | Ross County vs Montrose | 1X | 97% 🔒 | 1.03 | 0.96 | ✅ 0-0 |
-| 19:45 | Scotland · League Two | Stranraer vs Annan Athletic | 1X | 86% ★★ | 1.17 | 1.07 | ❌ 2-4 |
-| 19:45 | Scotland · League Two | Elgin vs Forfar | 1X | 82% ★ | 1.22 | 1.11 | ❌ 0-4 |
-| 19:45 | Scotland · Championship | Ayr vs Morton | 1X | 82% ★ | 1.22 | 1.13 | ✅ 1-0 |
-| 19:30 | Scotland · Championship | Arbroath vs Inverness C | X2 | 78% ☆ | 1.29 | 1.17 | ✅ 0-1 |
-| 18:00 | Greece · Super League | Olympiakos vs AEK | 1X | 77% ☆ | 1.29 | 1.20 | ✅ 1-1 |
-| 19:45 | Scotland · League One | Alloa vs East Fife | 1X | 77% ☆ | 1.30 | 1.20 | ❌ 0-1 |
-
-
-## Thursday 24 December 2026
-
-_No upcoming matches in the published fixtures for this day._
-
 
 ## Friday 25 December 2026
 
@@ -181,15 +116,95 @@ _No upcoming matches in the published fixtures for this day._
 | 15:00 | Scotland · Championship | Dunfermline vs Raith Rvs | 1X | 82% ★ | 1.21 | 1.12 |  |
 | 15:00 | England · League Two | Chesterfield vs Northampton | 1X | 82% ★ | 1.22 | 1.13 |  |
 
+
+## Sunday 27 December 2026
+
+18 matches analysed across 5 leagues.
+
+### 🔥 BTTS & Over 2.5
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 12:30 | Belgium · Pro League | Anderlecht vs St Truiden | BTTS & Over 2.5 | 52% ★ | 1.93 | - |  |
+| 14:00 | England · Premier League | Coventry vs Chelsea | BTTS & Over 2.5 | 51% ★ | 1.97 | - |  |
+| 15:00 | Belgium · Pro League | Genk vs Lommel SK | BTTS & Over 2.5 | 50% ★ | 1.99 | - |  |
+| 16:30 | England · Premier League | Man United vs Nott'm Forest | BTTS & Over 2.5 | 49% ☆ | 2.04 | - |  |
+| 12:00 | Scotland · Premiership | Hearts vs Hibernian | BTTS & Over 2.5 | 47% ☆ | 2.13 | - |  |
+| 18:15 | Belgium · Pro League | Mechelen vs Waregem | BTTS & Over 2.5 | 47% ☆ | 2.14 | - |  |
+| 14:00 | Italy · Serie B | Cremonese vs Ascoli | BTTS & Over 2.5 | 46% ☆ | 2.17 | - |  |
+| 14:00 | Italy · Serie B | Catanzaro vs Empoli | BTTS & Over 2.5 | 45% ☆ | 2.21 | - |  |
+| 16:15 | Italy · Serie B | Cesena vs Pisa | BTTS & Over 2.5 | 45% ☆ | 2.24 | - |  |
+| 19:00 | England · Premier League | Crystal Palace vs Arsenal | BTTS & Over 2.5 | 44% ☆ | 2.28 | - |  |
+| 11:30 | Italy · Serie B | Modena vs Palermo | BTTS & Over 2.5 | 43% ☆ | 2.33 | - |  |
+| 14:00 | Italy · Serie B | Mantova vs Padova | BTTS & Over 2.5 | 43% ☆ | 2.33 | - |  |
+| 17:30 | Belgium · Pro League | Gent vs Antwerp | BTTS & Over 2.5 | 42% ☆ | 2.39 | - |  |
+
+### ⚽ Over 2.5 Goals
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 15:00 | Belgium · Pro League | Genk vs Lommel SK | Over 2.5 | 68% ★★ | 1.47 | 1.37 |  |
+| 14:00 | England · Premier League | Coventry vs Chelsea | Over 2.5 | 63% ★ | 1.60 | 1.50 |  |
+| 12:30 | Belgium · Pro League | Anderlecht vs St Truiden | Over 2.5 | 62% ★ | 1.61 | 1.51 |  |
+| 12:00 | Scotland · Premiership | Hearts vs Hibernian | Over 2.5 | 60% ☆ | 1.66 | 1.56 |  |
+| 19:00 | England · Premier League | Crystal Palace vs Arsenal | Over 2.5 | 60% ☆ | 1.68 | 1.55 |  |
+| 16:30 | England · Premier League | Man United vs Nott'm Forest | Over 2.5 | 59% ☆ | 1.71 | 1.61 |  |
+| 14:00 | Italy · Serie B | Mantova vs Padova | Over 2.5 | 57% ☆ | 1.76 | 1.61 |  |
+| 14:00 | Italy · Serie B | Catanzaro vs Empoli | Over 2.5 | 56% ☆ | 1.79 | 1.68 |  |
+| 14:00 | Italy · Serie B | Cremonese vs Ascoli | Over 2.5 | 55% ☆ | 1.81 | 1.67 |  |
+| 18:15 | Belgium · Pro League | Mechelen vs Waregem | Over 2.5 | 55% ☆ | 1.81 | 1.71 |  |
+| 16:15 | Italy · Serie B | Cesena vs Pisa | Over 2.5 | 53% ☆ | 1.88 | 1.74 |  |
+| 17:30 | Belgium · Pro League | Gent vs Antwerp | Over 2.5 | 53% ☆ | 1.89 | 1.75 |  |
+| 11:30 | Italy · Serie B | Modena vs Palermo | Over 2.5 | 51% ☆ | 1.95 | 1.79 |  |
+
+### 🎯 Both Teams To Score
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 12:30 | Belgium · Pro League | Anderlecht vs St Truiden | BTTS Yes | 62% ★ | 1.62 | - |  |
+| 14:00 | England · Premier League | Coventry vs Chelsea | BTTS Yes | 61% ★ | 1.64 | - |  |
+| 16:30 | England · Premier League | Man United vs Nott'm Forest | BTTS Yes | 61% ★ | 1.64 | - |  |
+| 18:15 | Belgium · Pro League | Mechelen vs Waregem | BTTS Yes | 58% ☆ | 1.71 | - |  |
+| 14:00 | Italy · Serie B | Cremonese vs Ascoli | BTTS Yes | 58% ☆ | 1.71 | - |  |
+| 15:00 | Belgium · Pro League | Genk vs Lommel SK | BTTS Yes | 58% ☆ | 1.72 | - |  |
+| 16:15 | Italy · Serie B | Cesena vs Pisa | BTTS Yes | 57% ☆ | 1.74 | - |  |
+| 14:00 | Italy · Serie B | Catanzaro vs Empoli | BTTS Yes | 57% ☆ | 1.76 | - |  |
+| 12:00 | Scotland · Premiership | Hearts vs Hibernian | BTTS Yes | 56% ☆ | 1.77 | - |  |
+| 11:30 | Italy · Serie B | Modena vs Palermo | BTTS Yes | 56% ☆ | 1.79 | - |  |
+| 19:00 | England · Premier League | Crystal Palace vs Arsenal | BTTS Yes | 54% ☆ | 1.86 | - |  |
+| 14:00 | Italy · Serie B | Mantova vs Padova | BTTS Yes | 53% ☆ | 1.88 | - |  |
+| 17:30 | Belgium · Pro League | Gent vs Antwerp | BTTS Yes | 53% ☆ | 1.89 | - |  |
+| 18:30 | Italy · Serie B | Sampdoria vs Verona | BTTS Yes | 52% ☆ | 1.94 | - |  |
+
+### 🛡️ Double Chance
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 15:00 | Belgium · Pro League | Genk vs Lommel SK | 1X | 87% ★★ | 1.15 | 1.07 |  |
+| 19:00 | England · Premier League | Crystal Palace vs Arsenal | X2 | 87% ★★ | 1.16 | 1.09 |  |
+| 14:00 | Italy · Serie B | Mantova vs Padova | 1X | 85% ★ | 1.18 | 1.09 |  |
+| 12:00 | Scotland · Premiership | Hearts vs Hibernian | 1X | 81% ★ | 1.23 | 1.14 |  |
+| 14:00 | England · Premier League | Coventry vs Chelsea | X2 | 80% ☆ | 1.25 | 1.18 |  |
+| 17:30 | Belgium · Pro League | Gent vs Antwerp | 1X | 79% ☆ | 1.27 | 1.16 |  |
+| 14:00 | Italy · Serie B | Catanzaro vs Empoli | 1X | 78% ☆ | 1.28 | 1.19 |  |
+| 12:30 | Belgium · Pro League | Anderlecht vs St Truiden | 12 | 78% ☆ | 1.29 | 1.21 |  |
+| 18:15 | Belgium · Pro League | Mechelen vs Waregem | 12 | 75% ☆ | 1.33 | 1.27 |  |
+| 15:30 | Portugal · Primeira Liga | Santa Clara vs Estrela | 12 | 75% ☆ | 1.33 | 1.28 |  |
+| 16:30 | England · Premier League | Man United vs Nott'm Forest | 12 | 74% ☆ | 1.34 | 1.26 |  |
+| 14:00 | Italy · Serie B | Cremonese vs Ascoli | 12 | 74% ☆ | 1.35 | 1.25 |  |
+| 16:15 | Italy · Serie B | Cesena vs Pisa | 12 | 73% ☆ | 1.37 | 1.26 |  |
+| 11:30 | Italy · Serie B | Modena vs Palermo | 12 | 73% ☆ | 1.37 | 1.29 |  |
+| 14:00 | Italy · Serie B | Arezzo vs Vicenza | 1X | 73% ☆ | 1.38 | 1.27 |  |
+
 ## 📊 Track record
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
-| 🔒 Bankers | 17/19 (89%), ROI -8% | 94/104 (90%), ROI -3% | 265/295 (90%), ROI -5% |
-| BTTS & Over 2.5 | 28/53 (53%) | 175/316 (55%) | 484/875 (55%) |
-| Over 2.5 Goals | 36/56 (64%), ROI -10% | 214/324 (66%), ROI -5% | 597/886 (67%), ROI -4% |
-| Both Teams To Score | 31/46 (67%) | 220/335 (66%) | 578/913 (63%) |
-| Double Chance | 48/54 (89%), ROI -3% | 313/373 (84%), ROI -5% | 854/1012 (84%), ROI -5% |
+| 🔒 Bankers | 17/19 (89%), ROI -8% | 92/102 (90%), ROI -3% | 265/295 (90%), ROI -5% |
+| BTTS & Over 2.5 | 28/53 (53%) | 169/305 (55%) | 484/875 (55%) |
+| Over 2.5 Goals | 36/56 (64%), ROI -10% | 207/313 (66%), ROI -5% | 597/886 (67%), ROI -4% |
+| Both Teams To Score | 31/46 (67%) | 209/320 (65%) | 578/913 (63%) |
+| Double Chance | 48/54 (89%), ROI -3% | 301/358 (84%), ROI -5% | 854/1012 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
