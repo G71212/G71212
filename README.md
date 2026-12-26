@@ -1,6 +1,6 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-26 11:44 UTC · kick-off times in UTC_
+_Generated 2026-12-26 20:54 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
@@ -9,6 +9,8 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 ## Saturday 26 December 2026
 
 75 matches analysed across 11 leagues.
+
+**Results:** ✅ 3 won · ❌ 3 lost · 61 pending
 
 ### 🔒 Bankers: the day's safest tips
 
@@ -28,7 +30,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 15:00 | England · Championship | Cardiff vs Millwall | BTTS & Over 2.5 | 56% ★★ | 1.79 | - |  |
+| 15:00 | England · Championship | Cardiff vs Millwall | BTTS & Over 2.5 | 56% ★★ | 1.79 | - | ❌ 0-1 |
 | 15:00 | England · National League | Boreham Wood vs Wealdstone | BTTS & Over 2.5 | 55% ★ | 1.83 | - |  |
 | 15:00 | England · National League | Barrow vs Fylde | BTTS & Over 2.5 | 54% ★ | 1.85 | - |  |
 | 15:00 | Scotland · League One | East Kilbride vs Queen of Sth | BTTS & Over 2.5 | 54% ★ | 1.85 | - |  |
@@ -55,7 +57,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 15:00 | England · League One | Luton vs Bromley | Over 2.5 | 68% ★★ | 1.47 | 1.37 |  |
 | 17:45 | Scotland · Premiership | Kilmarnock vs Rangers | Over 2.5 | 67% ★★ | 1.49 | 1.40 |  |
 | 15:00 | England · National League | Gateshead vs Carlisle | Over 2.5 | 66% ★ | 1.51 | 1.41 |  |
-| 15:00 | England · Championship | Cardiff vs Millwall | Over 2.5 | 65% ★ | 1.53 | 1.43 |  |
+| 15:00 | England · Championship | Cardiff vs Millwall | Over 2.5 | 65% ★ | 1.53 | 1.43 | ❌ 0-1 |
 | 15:00 | England · League One | Leicester vs AFC Wimbledon | Over 2.5 | 65% ★ | 1.54 | 1.42 |  |
 | 15:00 | Scotland · League Two | Dumbarton vs Clyde | Over 2.5 | 64% ★ | 1.55 | 1.46 |  |
 | 15:00 | England · National League | Barrow vs Fylde | Over 2.5 | 64% ★ | 1.55 | 1.46 |  |
@@ -69,7 +71,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 15:00 | England · Championship | Cardiff vs Millwall | BTTS Yes | 66% ★★ | 1.52 | - |  |
+| 15:00 | England · Championship | Cardiff vs Millwall | BTTS Yes | 66% ★★ | 1.52 | - | ❌ 0-1 |
 | 12:30 | England · National League | Eastleigh vs Worthing | BTTS Yes | 64% ★ | 1.56 | - |  |
 | 15:00 | England · National League | Barrow vs Fylde | BTTS Yes | 64% ★ | 1.57 | - |  |
 | 15:00 | Scotland · League Two | Dumbarton vs Clyde | BTTS Yes | 64% ★ | 1.57 | - |  |
@@ -83,7 +85,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 15:00 | Scotland · League Two | Kelty Hearts vs Stirling | BTTS Yes | 61% ★ | 1.64 | - |  |
 | 15:00 | Scotland · League One | East Kilbride vs Queen of Sth | BTTS Yes | 61% ★ | 1.64 | - |  |
 | 15:00 | England · National League | Boreham Wood vs Wealdstone | BTTS Yes | 61% ★ | 1.64 | - |  |
-| 12:30 | England · Championship | Bolton vs Burnley | BTTS Yes | 61% ★ | 1.65 | - |  |
+| 12:30 | England · Championship | Bolton vs Burnley | BTTS Yes | 61% ★ | 1.65 | - | ✅ 2-1 |
 | 12:30 | Belgium · Pro League | Club Brugge vs Charleroi | BTTS Yes | 60% ★ | 1.65 | - |  |
 | 12:30 | England · National League | Aldershot vs Woking | BTTS Yes | 60% ★ | 1.66 | - |  |
 | 15:00 | England · National League | Harrogate vs Halifax | BTTS Yes | 60% ★ | 1.66 | - |  |
@@ -104,9 +106,9 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 15:00 | England · National League | Southend vs Hornchurch | 1X | 88% ★★ | 1.14 | 1.05 |  |
 | 15:00 | England · League One | Huddersfield vs Blackpool | 1X | 87% ★★ | 1.14 | 1.06 |  |
 | 12:30 | Belgium · Pro League | Club Brugge vs Charleroi | 1X | 86% ★★ | 1.16 | 1.08 |  |
-| 15:00 | England · Championship | Wolves vs Swansea | 1X | 84% ★ | 1.19 | 1.12 |  |
+| 15:00 | England · Championship | Wolves vs Swansea | 1X | 84% ★ | 1.19 | 1.12 | ✅ 2-2 |
 | 19:45 | Belgium · Pro League | Standard vs St. Gilloise | X2 | 83% ★ | 1.20 | 1.10 |  |
-| 17:30 | England · Premier League | Hull vs Liverpool | X2 | 83% ★ | 1.21 | 1.13 |  |
+| 17:30 | England · Premier League | Hull vs Liverpool | X2 | 83% ★ | 1.21 | 1.13 | ✅ 1-1 |
 | 15:00 | England · League Two | Barnet vs Colchester | 1X | 83% ★ | 1.21 | 1.12 |  |
 | 15:00 | Scotland · Championship | Dunfermline vs Raith Rvs | 1X | 82% ★ | 1.21 | 1.12 |  |
 | 15:00 | England · League Two | Chesterfield vs Northampton | 1X | 82% ★ | 1.22 | 1.13 |  |
@@ -229,10 +231,10 @@ _No match was likely enough to pick._
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
 | 🔒 Bankers | 10/12 (83%), ROI -16% | 91/101 (90%), ROI -3% | 265/295 (90%), ROI -5% |
-| BTTS & Over 2.5 | 20/34 (59%) | 168/302 (56%) | 484/875 (55%) |
-| Over 2.5 Goals | 26/37 (70%), ROI +2% | 206/310 (66%), ROI -5% | 597/886 (67%), ROI -4% |
-| Both Teams To Score | 17/27 (63%) | 208/317 (66%) | 578/913 (63%) |
-| Double Chance | 29/34 (85%), ROI -7% | 297/353 (84%), ROI -5% | 854/1012 (84%), ROI -5% |
+| BTTS & Over 2.5 | 20/35 (57%) | 168/303 (55%) | 484/876 (55%) |
+| Over 2.5 Goals | 26/38 (68%), ROI -1% | 206/311 (66%), ROI -5% | 597/887 (67%), ROI -4% |
+| Both Teams To Score | 18/29 (62%) | 209/319 (66%) | 579/915 (63%) |
+| Double Chance | 31/36 (86%), ROI -6% | 299/355 (84%), ROI -5% | 856/1014 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 

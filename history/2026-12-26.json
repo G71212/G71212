@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
  "created_at": "2026-12-24T01:54:12+00:00",
- "updated_at": "2026-12-26T11:44:13+00:00",
+ "updated_at": "2026-12-26T20:54:19+00:00",
  "fixtures": [
   {
    "id": "B1|2026-12-26|Club Brugge|Charleroi",
@@ -128,8 +128,12 @@
     54
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    2,
+    0
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-12-26|Bolton|Burnley",
@@ -194,8 +198,12 @@
    "flags": [
     "Bolton new to league"
    ],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    2,
+    1
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-12-26|Sheffield United|Middlesbrough",
@@ -258,8 +266,12 @@
     136
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    1,
+    0
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "EC|2026-12-26|Aldershot|Woking",
@@ -516,8 +528,12 @@
     54
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    0,
+    2
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E0|2026-12-26|Fulham|Brighton",
@@ -580,8 +596,12 @@
     112
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    0,
+    4
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E0|2026-12-26|Ipswich|Brentford",
@@ -644,8 +664,12 @@
     113
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    0,
+    0
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E0|2026-12-26|Tottenham|Bournemouth",
@@ -708,8 +732,12 @@
     112
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    1,
+    0
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-12-26|Blackburn|Birmingham",
@@ -772,8 +800,12 @@
     90
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    0,
+    2
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-12-26|Cardiff|Millwall",
@@ -836,8 +868,12 @@
     136
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    0,
+    1
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-12-26|Charlton|Southampton",
@@ -900,8 +936,12 @@
     90
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    2,
+    1
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-12-26|Lincoln|West Brom",
@@ -966,8 +1006,12 @@
    "flags": [
     "Lincoln new to league"
    ],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    0,
+    0
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-12-26|Portsmouth|Watford",
@@ -1030,8 +1074,12 @@
     136
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    4,
+    4
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-12-26|Preston|Derby",
@@ -1094,8 +1142,12 @@
     114
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    1,
+    1
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-12-26|QPR|Bristol City",
@@ -1158,8 +1210,12 @@
     136
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    1,
+    1
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-12-26|Stoke|Wrexham",
@@ -1222,8 +1278,12 @@
     68
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    1,
+    2
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-12-26|West Ham|Norwich",
@@ -1288,8 +1348,12 @@
    "flags": [
     "West Ham relegated"
    ],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    1,
+    1
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E1|2026-12-26|Wolves|Swansea",
@@ -1354,8 +1418,12 @@
    "flags": [
     "Wolves relegated"
    ],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    2,
+    2
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "E2|2026-12-26|Bradford|Stockport",
@@ -4589,8 +4657,12 @@
    "flags": [
     "Hull new to league"
    ],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    1,
+    1
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   },
   {
    "id": "SC0|2026-12-26|Kilmarnock|Rangers",
@@ -4867,8 +4939,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-24T21:59:17+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     0,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "btts_over25",
@@ -5243,8 +5319,12 @@
     "market_odds": 1.43,
     "edge": -0.0666,
     "published_at": "2026-12-24T21:59:17+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     0,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "over25",
@@ -5398,8 +5478,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-24T21:59:17+00:00",
-    "status": "pending",
-    "result": null
+    "status": "lost",
+    "result": [
+     0,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "btts",
@@ -5636,8 +5720,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-24T21:59:17+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     2,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "btts",
@@ -5910,8 +5998,12 @@
     "market_odds": 1.12,
     "edge": -0.062,
     "published_at": "2026-12-24T21:59:17+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     2,
+     2
+    ],
+    "provisional": true
    },
    {
     "market": "double_chance",
@@ -5944,8 +6036,12 @@
     "market_odds": 1.13,
     "edge": -0.063,
     "published_at": "2026-12-24T21:59:17+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     1,
+     1
+    ],
+    "provisional": true
    },
    {
     "market": "double_chance",
