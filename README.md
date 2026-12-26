@@ -1,15 +1,10 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-25 21:57 UTC · kick-off times in UTC_
+_Generated 2026-12-26 01:45 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
 _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below the usual confidence bar_
-
-## Friday 25 December 2026
-
-_No upcoming matches in the published fixtures for this day._
-
 
 ## Saturday 26 December 2026
 
@@ -196,15 +191,48 @@ _No upcoming matches in the published fixtures for this day._
 | 11:30 | Italy · Serie B | Modena vs Palermo | 12 | 73% ☆ | 1.37 | 1.29 |  |
 | 14:00 | Italy · Serie B | Arezzo vs Vicenza | 1X | 73% ☆ | 1.38 | 1.27 |  |
 
+
+## Monday 28 December 2026
+
+3 matches analysed across 1 leagues.
+
+### 🔒 Bankers: the day's safest tips
+
+| Kick-off | Match | Market | Tip | Probability | Fair odds | Result |
+|---|---|---|---|---|---|---|
+| 20:45 | Porto vs Nacional | Double Chance | 1X | 96% | 1.04 |  |
+
+### 🔥 BTTS & Over 2.5
+
+_No match was likely enough to pick._
+
+### ⚽ Over 2.5 Goals
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 20:45 | Portugal · Primeira Liga | Porto vs Nacional | Over 2.5 | 69% ★★ | 1.44 | 1.32 |  |
+
+### 🎯 Both Teams To Score
+
+_No match was likely enough to pick._
+
+### 🛡️ Double Chance
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 20:45 | Portugal · Primeira Liga | Porto vs Nacional | 1X | 96% 🔒 | 1.04 | 0.98 |  |
+| 18:00 | Portugal · Primeira Liga | Maritimo vs Sp Braga | X2 | 81% ★ | 1.24 | 1.14 |  |
+| 18:45 | Portugal · Primeira Liga | Gil Vicente vs Arouca | 12 | 75% ☆ | 1.34 | 1.29 |  |
+
 ## 📊 Track record
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
-| 🔒 Bankers | 17/19 (89%), ROI -8% | 92/102 (90%), ROI -3% | 265/295 (90%), ROI -5% |
-| BTTS & Over 2.5 | 28/53 (53%) | 169/305 (55%) | 484/875 (55%) |
-| Over 2.5 Goals | 36/56 (64%), ROI -10% | 207/313 (66%), ROI -5% | 597/886 (67%), ROI -4% |
-| Both Teams To Score | 31/46 (67%) | 209/320 (65%) | 578/913 (63%) |
-| Double Chance | 48/54 (89%), ROI -3% | 301/358 (84%), ROI -5% | 854/1012 (84%), ROI -5% |
+| 🔒 Bankers | 10/12 (83%), ROI -16% | 91/101 (90%), ROI -3% | 265/295 (90%), ROI -5% |
+| BTTS & Over 2.5 | 20/34 (59%) | 168/302 (56%) | 484/875 (55%) |
+| Over 2.5 Goals | 26/37 (70%), ROI +2% | 206/310 (66%), ROI -5% | 597/886 (67%), ROI -4% |
+| Both Teams To Score | 17/27 (63%) | 208/317 (66%) | 578/913 (63%) |
+| Double Chance | 29/34 (85%), ROI -7% | 297/353 (84%), ROI -5% | 854/1012 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
