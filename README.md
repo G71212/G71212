@@ -1,6 +1,6 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-27 01:01 UTC · kick-off times in UTC_
+_Generated 2026-12-27 11:51 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
@@ -10,7 +10,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 75 matches analysed across 11 leagues.
 
-**Results:** ✅ 6 won · ❌ 3 lost · 58 pending
+**Results:** ✅ 19 won · ❌ 8 lost · 40 pending
 
 ### 🔒 Bankers: the day's safest tips
 
@@ -23,22 +23,22 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 15:00 | Leicester vs AFC Wimbledon | Double Chance | 1X | 90% | 1.11 |  |
 | 15:00 | East Kilbride vs Queen of Sth | Double Chance | 1X | 89% | 1.13 |  |
 | 17:45 | Kilmarnock vs Rangers | Double Chance | X2 | 88% | 1.13 |  |
-| 15:00 | Boreham Wood vs Wealdstone | Double Chance | 1X | 88% | 1.13 |  |
-| 15:00 | Gateshead vs Carlisle | Double Chance | X2 | 88% | 1.13 |  |
+| 15:00 | Boreham Wood vs Wealdstone | Double Chance | 1X | 88% | 1.13 | ✅ 2-2 |
+| 15:00 | Gateshead vs Carlisle | Double Chance | X2 | 88% | 1.13 | ✅ 2-3 |
 
 ### 🔥 BTTS & Over 2.5
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 15:00 | England · Championship | Cardiff vs Millwall | BTTS & Over 2.5 | 56% ★★ | 1.79 | - | ❌ 0-1 |
-| 15:00 | England · National League | Boreham Wood vs Wealdstone | BTTS & Over 2.5 | 55% ★ | 1.83 | - |  |
+| 15:00 | England · National League | Boreham Wood vs Wealdstone | BTTS & Over 2.5 | 55% ★ | 1.83 | - | ✅ 2-2 |
 | 15:00 | England · National League | Barrow vs Fylde | BTTS & Over 2.5 | 54% ★ | 1.85 | - |  |
 | 15:00 | Scotland · League One | East Kilbride vs Queen of Sth | BTTS & Over 2.5 | 54% ★ | 1.85 | - |  |
-| 12:30 | England · National League | Eastleigh vs Worthing | BTTS & Over 2.5 | 54% ★ | 1.85 | - |  |
+| 12:30 | England · National League | Eastleigh vs Worthing | BTTS & Over 2.5 | 54% ★ | 1.85 | - | ❌ 1-0 |
 | 15:00 | Scotland · League Two | Dumbarton vs Clyde | BTTS & Over 2.5 | 54% ★ | 1.87 | - |  |
-| 15:00 | England · National League | Scunthorpe vs Altrincham | BTTS & Over 2.5 | 53% ★ | 1.88 | - |  |
+| 15:00 | England · National League | Scunthorpe vs Altrincham | BTTS & Over 2.5 | 53% ★ | 1.88 | - | ❌ 0-3 |
 | 12:30 | Belgium · Pro League | Club Brugge vs Charleroi | BTTS & Over 2.5 | 53% ★ | 1.88 | - |  |
-| 15:00 | England · National League | Solihull vs Tamworth | BTTS & Over 2.5 | 53% ★ | 1.89 | - |  |
+| 15:00 | England · National League | Solihull vs Tamworth | BTTS & Over 2.5 | 53% ★ | 1.89 | - | ✅ 3-1 |
 | 15:00 | England · League One | Peterboro vs Wycombe | BTTS & Over 2.5 | 52% ★ | 1.91 | - |  |
 | 20:00 | England · Premier League | Newcastle vs Man City | BTTS & Over 2.5 | 52% ★ | 1.91 | - | ✅ 1-2 |
 | 15:00 | Scotland · Premiership | Falkirk vs Dundee United | BTTS & Over 2.5 | 52% ★ | 1.92 | - |  |
@@ -50,20 +50,20 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 15:00 | England · National League | Boreham Wood vs Wealdstone | Over 2.5 | 73% ★★★ | 1.36 | 1.30 |  |
+| 15:00 | England · National League | Boreham Wood vs Wealdstone | Over 2.5 | 73% ★★★ | 1.36 | 1.30 | ✅ 2-2 |
 | 15:00 | Scotland · League One | East Kilbride vs Queen of Sth | Over 2.5 | 73% ★★★ | 1.37 | 1.28 |  |
 | 15:00 | Scotland · Premiership | Celtic vs Motherwell | Over 2.5 | 72% ★★★ | 1.39 | 1.30 |  |
 | 12:30 | Belgium · Pro League | Club Brugge vs Charleroi | Over 2.5 | 70% ★★ | 1.43 | 1.35 |  |
 | 15:00 | England · League One | Luton vs Bromley | Over 2.5 | 68% ★★ | 1.47 | 1.37 |  |
 | 17:45 | Scotland · Premiership | Kilmarnock vs Rangers | Over 2.5 | 67% ★★ | 1.49 | 1.40 |  |
-| 15:00 | England · National League | Gateshead vs Carlisle | Over 2.5 | 66% ★ | 1.51 | 1.41 |  |
+| 15:00 | England · National League | Gateshead vs Carlisle | Over 2.5 | 66% ★ | 1.51 | 1.41 | ✅ 2-3 |
 | 15:00 | England · Championship | Cardiff vs Millwall | Over 2.5 | 65% ★ | 1.53 | 1.43 | ❌ 0-1 |
 | 15:00 | England · League One | Leicester vs AFC Wimbledon | Over 2.5 | 65% ★ | 1.54 | 1.42 |  |
 | 15:00 | Scotland · League Two | Dumbarton vs Clyde | Over 2.5 | 64% ★ | 1.55 | 1.46 |  |
 | 15:00 | England · National League | Barrow vs Fylde | Over 2.5 | 64% ★ | 1.55 | 1.46 |  |
-| 15:00 | England · National League | Solihull vs Tamworth | Over 2.5 | 63% ★ | 1.58 | 1.49 |  |
-| 15:00 | England · National League | Southend vs Hornchurch | Over 2.5 | 63% ★ | 1.58 | 1.48 |  |
-| 12:30 | England · National League | Eastleigh vs Worthing | Over 2.5 | 63% ★ | 1.59 | 1.50 |  |
+| 15:00 | England · National League | Solihull vs Tamworth | Over 2.5 | 63% ★ | 1.58 | 1.49 | ✅ 3-1 |
+| 15:00 | England · National League | Southend vs Hornchurch | Over 2.5 | 63% ★ | 1.58 | 1.48 | ✅ 2-1 |
+| 12:30 | England · National League | Eastleigh vs Worthing | Over 2.5 | 63% ★ | 1.59 | 1.50 | ❌ 1-0 |
 | 20:00 | England · Premier League | Newcastle vs Man City | Over 2.5 | 62% ★ | 1.60 | 1.51 | ✅ 1-2 |
 | 15:00 | England · League One | Huddersfield vs Blackpool | Over 2.5 | 62% ★ | 1.61 | 1.49 |  |
 
@@ -72,23 +72,23 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 15:00 | England · Championship | Cardiff vs Millwall | BTTS Yes | 66% ★★ | 1.52 | - | ❌ 0-1 |
-| 12:30 | England · National League | Eastleigh vs Worthing | BTTS Yes | 64% ★ | 1.56 | - |  |
+| 12:30 | England · National League | Eastleigh vs Worthing | BTTS Yes | 64% ★ | 1.56 | - | ❌ 1-0 |
 | 15:00 | England · National League | Barrow vs Fylde | BTTS Yes | 64% ★ | 1.57 | - |  |
 | 15:00 | Scotland · League Two | Dumbarton vs Clyde | BTTS Yes | 64% ★ | 1.57 | - |  |
-| 15:00 | England · National League | Scunthorpe vs Altrincham | BTTS Yes | 63% ★ | 1.58 | - |  |
+| 15:00 | England · National League | Scunthorpe vs Altrincham | BTTS Yes | 63% ★ | 1.58 | - | ❌ 0-3 |
 | 20:00 | England · Premier League | Newcastle vs Man City | BTTS Yes | 63% ★ | 1.58 | - | ✅ 1-2 |
 | 15:00 | England · League One | Peterboro vs Wycombe | BTTS Yes | 63% ★ | 1.58 | - |  |
-| 15:00 | England · National League | Solihull vs Tamworth | BTTS Yes | 63% ★ | 1.59 | - |  |
+| 15:00 | England · National League | Solihull vs Tamworth | BTTS Yes | 63% ★ | 1.59 | - | ✅ 3-1 |
 | 15:00 | Scotland · Premiership | Falkirk vs Dundee United | BTTS Yes | 63% ★ | 1.60 | - |  |
 | 15:00 | England · League One | Mansfield vs Barnsley | BTTS Yes | 63% ★ | 1.60 | - |  |
 | 17:15 | Belgium · Pro League | Oud-Heverlee Leuven vs Westerlo | BTTS Yes | 62% ★ | 1.61 | - |  |
 | 15:00 | Scotland · League Two | Kelty Hearts vs Stirling | BTTS Yes | 61% ★ | 1.64 | - |  |
 | 15:00 | Scotland · League One | East Kilbride vs Queen of Sth | BTTS Yes | 61% ★ | 1.64 | - |  |
-| 15:00 | England · National League | Boreham Wood vs Wealdstone | BTTS Yes | 61% ★ | 1.64 | - |  |
+| 15:00 | England · National League | Boreham Wood vs Wealdstone | BTTS Yes | 61% ★ | 1.64 | - | ✅ 2-2 |
 | 12:30 | England · Championship | Bolton vs Burnley | BTTS Yes | 61% ★ | 1.65 | - | ✅ 2-1 |
 | 12:30 | Belgium · Pro League | Club Brugge vs Charleroi | BTTS Yes | 60% ★ | 1.65 | - |  |
-| 12:30 | England · National League | Aldershot vs Woking | BTTS Yes | 60% ★ | 1.66 | - |  |
-| 15:00 | England · National League | Harrogate vs Halifax | BTTS Yes | 60% ★ | 1.66 | - |  |
+| 12:30 | England · National League | Aldershot vs Woking | BTTS Yes | 60% ★ | 1.66 | - | ✅ 1-2 |
+| 15:00 | England · National League | Harrogate vs Halifax | BTTS Yes | 60% ★ | 1.66 | - | ✅ 1-3 |
 
 ### 🛡️ Double Chance
 
@@ -101,9 +101,9 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 15:00 | England · League One | Leicester vs AFC Wimbledon | 1X | 90% 🔒 | 1.11 | 1.04 |  |
 | 15:00 | Scotland · League One | East Kilbride vs Queen of Sth | 1X | 89% 🔒 | 1.13 | 1.03 |  |
 | 17:45 | Scotland · Premiership | Kilmarnock vs Rangers | X2 | 88% 🔒 | 1.13 | 1.05 |  |
-| 15:00 | England · National League | Boreham Wood vs Wealdstone | 1X | 88% 🔒 | 1.13 | 1.04 |  |
-| 15:00 | England · National League | Gateshead vs Carlisle | X2 | 88% 🔒 | 1.13 | 1.03 |  |
-| 15:00 | England · National League | Southend vs Hornchurch | 1X | 88% ★★ | 1.14 | 1.05 |  |
+| 15:00 | England · National League | Boreham Wood vs Wealdstone | 1X | 88% 🔒 | 1.13 | 1.04 | ✅ 2-2 |
+| 15:00 | England · National League | Gateshead vs Carlisle | X2 | 88% 🔒 | 1.13 | 1.03 | ✅ 2-3 |
+| 15:00 | England · National League | Southend vs Hornchurch | 1X | 88% ★★ | 1.14 | 1.05 | ✅ 2-1 |
 | 15:00 | England · League One | Huddersfield vs Blackpool | 1X | 87% ★★ | 1.14 | 1.06 |  |
 | 12:30 | Belgium · Pro League | Club Brugge vs Charleroi | 1X | 86% ★★ | 1.16 | 1.08 |  |
 | 15:00 | England · Championship | Wolves vs Swansea | 1X | 84% ★ | 1.19 | 1.12 | ✅ 2-2 |
@@ -196,7 +196,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 ## Monday 28 December 2026
 
-3 matches analysed across 1 leagues.
+12 matches analysed across 2 leagues.
 
 ### 🔒 Bankers: the day's safest tips
 
@@ -206,40 +206,110 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 ### 🔥 BTTS & Over 2.5
 
-_No match was likely enough to pick._
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 15:00 | England · National League | Worthing vs Aldershot | BTTS & Over 2.5 | 56% ★★ | 1.78 | - |  |
+| 15:00 | England · National League | Woking vs Yeovil | BTTS & Over 2.5 | 54% ★ | 1.85 | - |  |
+| 15:00 | England · National League | Halifax vs Scunthorpe | BTTS & Over 2.5 | 53% ★ | 1.87 | - |  |
+| 15:00 | England · National League | Fylde vs Gateshead | BTTS & Over 2.5 | 52% ★ | 1.92 | - |  |
+| 15:00 | England · National League | Hornchurch vs Boreham Wood | BTTS & Over 2.5 | 48% ☆ | 2.07 | - |  |
+| 15:00 | England · National League | Altrincham vs Barrow | BTTS & Over 2.5 | 48% ☆ | 2.08 | - |  |
+| 15:00 | England · National League | Sutton vs Southend | BTTS & Over 2.5 | 46% ☆ | 2.16 | - |  |
+| 15:00 | England · National League | Tamworth vs Kidderminster | BTTS & Over 2.5 | 46% ☆ | 2.18 | - |  |
+| 15:00 | England · National League | Carlisle vs Hartlepool | BTTS & Over 2.5 | 45% ☆ | 2.24 | - |  |
 
 ### ⚽ Over 2.5 Goals
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
+| 15:00 | England · National League | Fylde vs Gateshead | Over 2.5 | 69% ★★ | 1.44 | 1.35 |  |
 | 20:45 | Portugal · Primeira Liga | Porto vs Nacional | Over 2.5 | 69% ★★ | 1.44 | 1.32 |  |
+| 15:00 | England · National League | Worthing vs Aldershot | Over 2.5 | 68% ★★ | 1.46 | 1.38 |  |
+| 15:00 | England · National League | Halifax vs Scunthorpe | Over 2.5 | 66% ★ | 1.52 | 1.42 |  |
+| 15:00 | England · National League | Woking vs Yeovil | Over 2.5 | 63% ★ | 1.59 | 1.47 |  |
+| 15:00 | England · National League | Carlisle vs Hartlepool | Over 2.5 | 61% ☆ | 1.63 | 1.52 |  |
+| 15:00 | England · National League | Hornchurch vs Boreham Wood | Over 2.5 | 61% ☆ | 1.63 | 1.54 |  |
+| 15:00 | England · National League | Altrincham vs Barrow | Over 2.5 | 57% ☆ | 1.77 | 1.63 |  |
+| 15:00 | England · National League | Sutton vs Southend | Over 2.5 | 56% ☆ | 1.77 | 1.65 |  |
+| 15:00 | England · National League | Tamworth vs Kidderminster | Over 2.5 | 54% ☆ | 1.84 | 1.71 |  |
 
 ### 🎯 Both Teams To Score
 
-_No match was likely enough to pick._
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 15:00 | England · National League | Worthing vs Aldershot | BTTS Yes | 65% ★ | 1.55 | - |  |
+| 15:00 | England · National League | Woking vs Yeovil | BTTS Yes | 64% ★ | 1.56 | - |  |
+| 15:00 | England · National League | Halifax vs Scunthorpe | BTTS Yes | 62% ★ | 1.61 | - |  |
+| 15:00 | England · National League | Fylde vs Gateshead | BTTS Yes | 59% ☆ | 1.68 | - |  |
+| 15:00 | England · National League | Altrincham vs Barrow | BTTS Yes | 59% ☆ | 1.69 | - |  |
+| 15:00 | England · National League | Hornchurch vs Boreham Wood | BTTS Yes | 58% ☆ | 1.73 | - |  |
+| 15:00 | England · National League | Tamworth vs Kidderminster | BTTS Yes | 58% ☆ | 1.74 | - |  |
+| 15:00 | England · National League | Sutton vs Southend | BTTS Yes | 57% ☆ | 1.75 | - |  |
+| 15:00 | England · National League | Carlisle vs Hartlepool | BTTS Yes | 53% ☆ | 1.88 | - |  |
 
 ### 🛡️ Double Chance
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 20:45 | Portugal · Primeira Liga | Porto vs Nacional | 1X | 96% 🔒 | 1.04 | 0.98 |  |
+| 15:00 | England · National League | Fylde vs Gateshead | 1X | 87% ★★ | 1.16 | 1.05 |  |
+| 15:00 | England · National League | Carlisle vs Hartlepool | 1X | 86% ★★ | 1.16 | 1.06 |  |
+| 15:00 | England · National League | Hornchurch vs Boreham Wood | X2 | 81% ★ | 1.24 | 1.13 |  |
 | 18:00 | Portugal · Primeira Liga | Maritimo vs Sp Braga | X2 | 81% ★ | 1.24 | 1.14 |  |
+| 15:00 | England · National League | Worthing vs Aldershot | 12 | 80% ★ | 1.25 | 1.16 |  |
+| 15:00 | England · National League | Halifax vs Scunthorpe | 12 | 80% ☆ | 1.25 | 1.16 |  |
+| 15:00 | England · National League | Woking vs Yeovil | 12 | 77% ☆ | 1.30 | 1.21 |  |
+| 15:00 | England · National League | Sutton vs Southend | 12 | 77% ☆ | 1.30 | 1.22 |  |
+| 15:00 | England · National League | Altrincham vs Barrow | 12 | 76% ☆ | 1.32 | 1.23 |  |
+| 15:00 | England · National League | Tamworth vs Kidderminster | 12 | 75% ☆ | 1.33 | 1.25 |  |
 | 18:45 | Portugal · Primeira Liga | Gil Vicente vs Arouca | 12 | 75% ☆ | 1.34 | 1.29 |  |
 
 
 ## Tuesday 29 December 2026
 
-_No upcoming matches in the published fixtures for this day._
+3 matches analysed across 1 leagues.
+
+### 🔥 BTTS & Over 2.5
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 19:00 | England · National League | Forest Green vs Solihull | BTTS & Over 2.5 | 54% ★ | 1.85 | - |  |
+| 19:45 | England · National League | Wealdstone vs Eastleigh | BTTS & Over 2.5 | 48% ☆ | 2.07 | - |  |
+| 19:45 | England · National League | Boston Utd vs Harrogate | BTTS & Over 2.5 | 46% ☆ | 2.18 | - |  |
+
+### ⚽ Over 2.5 Goals
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 19:00 | England · National League | Forest Green vs Solihull | Over 2.5 | 66% ★ | 1.52 | 1.43 |  |
+| 19:45 | England · National League | Wealdstone vs Eastleigh | Over 2.5 | 59% ☆ | 1.69 | 1.59 |  |
+| 19:45 | England · National League | Boston Utd vs Harrogate | Over 2.5 | 56% ☆ | 1.80 | 1.70 |  |
+
+### 🎯 Both Teams To Score
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 19:00 | England · National League | Forest Green vs Solihull | BTTS Yes | 63% ★ | 1.59 | - |  |
+| 19:45 | England · National League | Wealdstone vs Eastleigh | BTTS Yes | 58% ☆ | 1.71 | - |  |
+| 19:45 | England · National League | Boston Utd vs Harrogate | BTTS Yes | 57% ☆ | 1.75 | - |  |
+
+### 🛡️ Double Chance
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 19:00 | England · National League | Forest Green vs Solihull | 12 | 80% ☆ | 1.26 | 1.17 |  |
+| 19:45 | England · National League | Wealdstone vs Eastleigh | 12 | 78% ☆ | 1.28 | 1.19 |  |
+| 19:45 | England · National League | Boston Utd vs Harrogate | 12 | 76% ☆ | 1.31 | 1.22 |  |
 
 ## 📊 Track record
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
-| 🔒 Bankers | 4/5 (80%), ROI -20% | 90/100 (90%), ROI -3% | 265/295 (90%), ROI -5% |
-| BTTS & Over 2.5 | 7/16 (44%) | 161/290 (56%) | 485/877 (55%) |
-| Over 2.5 Goals | 10/19 (53%), ROI -21% | 198/297 (67%), ROI -5% | 598/888 (67%), ROI -4% |
-| Both Teams To Score | 8/15 (53%) | 198/303 (65%) | 580/916 (63%) |
-| Double Chance | 14/19 (74%), ROI -17% | 285/338 (84%), ROI -5% | 856/1014 (84%), ROI -5% |
+| 🔒 Bankers | 6/7 (86%), ROI -13% | 92/102 (90%), ROI -3% | 267/297 (90%), ROI -5% |
+| BTTS & Over 2.5 | 9/20 (45%) | 163/294 (55%) | 487/881 (55%) |
+| Over 2.5 Goals | 14/24 (58%), ROI -14% | 202/302 (67%), ROI -5% | 602/893 (67%), ROI -4% |
+| Both Teams To Score | 12/21 (57%) | 202/309 (65%) | 584/922 (63%) |
+| Double Chance | 17/22 (77%), ROI -15% | 288/341 (84%), ROI -5% | 859/1017 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
