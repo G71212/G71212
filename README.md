@@ -1,6 +1,6 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-27 11:51 UTC · kick-off times in UTC_
+_Generated 2026-12-27 21:27 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
@@ -118,20 +118,22 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 18 matches analysed across 5 leagues.
 
+**Results:** ✅ 8 won · ❌ 5 lost · 42 pending
+
 ### 🔥 BTTS & Over 2.5
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 12:30 | Belgium · Pro League | Anderlecht vs St Truiden | BTTS & Over 2.5 | 52% ★ | 1.93 | - |  |
-| 14:00 | England · Premier League | Coventry vs Chelsea | BTTS & Over 2.5 | 51% ★ | 1.97 | - |  |
+| 14:00 | England · Premier League | Coventry vs Chelsea | BTTS & Over 2.5 | 51% ★ | 1.97 | - | ✅ 1-3 |
 | 15:00 | Belgium · Pro League | Genk vs Lommel SK | BTTS & Over 2.5 | 50% ★ | 1.99 | - |  |
-| 16:30 | England · Premier League | Man United vs Nott'm Forest | BTTS & Over 2.5 | 49% ☆ | 2.04 | - |  |
+| 16:30 | England · Premier League | Man United vs Nott'm Forest | BTTS & Over 2.5 | 49% ☆ | 2.04 | - | ❌ 2-0 |
 | 12:00 | Scotland · Premiership | Hearts vs Hibernian | BTTS & Over 2.5 | 47% ☆ | 2.13 | - |  |
 | 18:15 | Belgium · Pro League | Mechelen vs Waregem | BTTS & Over 2.5 | 47% ☆ | 2.14 | - |  |
 | 14:00 | Italy · Serie B | Cremonese vs Ascoli | BTTS & Over 2.5 | 46% ☆ | 2.17 | - |  |
 | 14:00 | Italy · Serie B | Catanzaro vs Empoli | BTTS & Over 2.5 | 45% ☆ | 2.21 | - |  |
 | 16:15 | Italy · Serie B | Cesena vs Pisa | BTTS & Over 2.5 | 45% ☆ | 2.24 | - |  |
-| 19:00 | England · Premier League | Crystal Palace vs Arsenal | BTTS & Over 2.5 | 44% ☆ | 2.28 | - |  |
+| 19:00 | England · Premier League | Crystal Palace vs Arsenal | BTTS & Over 2.5 | 44% ☆ | 2.28 | - | ❌ 1-1 |
 | 11:30 | Italy · Serie B | Modena vs Palermo | BTTS & Over 2.5 | 43% ☆ | 2.33 | - |  |
 | 14:00 | Italy · Serie B | Mantova vs Padova | BTTS & Over 2.5 | 43% ☆ | 2.33 | - |  |
 | 17:30 | Belgium · Pro League | Gent vs Antwerp | BTTS & Over 2.5 | 42% ☆ | 2.39 | - |  |
@@ -141,11 +143,11 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 15:00 | Belgium · Pro League | Genk vs Lommel SK | Over 2.5 | 68% ★★ | 1.47 | 1.37 |  |
-| 14:00 | England · Premier League | Coventry vs Chelsea | Over 2.5 | 63% ★ | 1.60 | 1.50 |  |
+| 14:00 | England · Premier League | Coventry vs Chelsea | Over 2.5 | 63% ★ | 1.60 | 1.50 | ✅ 1-3 |
 | 12:30 | Belgium · Pro League | Anderlecht vs St Truiden | Over 2.5 | 62% ★ | 1.61 | 1.51 |  |
 | 12:00 | Scotland · Premiership | Hearts vs Hibernian | Over 2.5 | 60% ☆ | 1.66 | 1.56 |  |
-| 19:00 | England · Premier League | Crystal Palace vs Arsenal | Over 2.5 | 60% ☆ | 1.68 | 1.55 |  |
-| 16:30 | England · Premier League | Man United vs Nott'm Forest | Over 2.5 | 59% ☆ | 1.71 | 1.61 |  |
+| 19:00 | England · Premier League | Crystal Palace vs Arsenal | Over 2.5 | 60% ☆ | 1.68 | 1.55 | ❌ 1-1 |
+| 16:30 | England · Premier League | Man United vs Nott'm Forest | Over 2.5 | 59% ☆ | 1.71 | 1.61 | ❌ 2-0 |
 | 14:00 | Italy · Serie B | Mantova vs Padova | Over 2.5 | 57% ☆ | 1.76 | 1.61 |  |
 | 14:00 | Italy · Serie B | Catanzaro vs Empoli | Over 2.5 | 56% ☆ | 1.79 | 1.68 |  |
 | 14:00 | Italy · Serie B | Cremonese vs Ascoli | Over 2.5 | 55% ☆ | 1.81 | 1.67 |  |
@@ -159,8 +161,8 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 12:30 | Belgium · Pro League | Anderlecht vs St Truiden | BTTS Yes | 62% ★ | 1.62 | - |  |
-| 14:00 | England · Premier League | Coventry vs Chelsea | BTTS Yes | 61% ★ | 1.64 | - |  |
-| 16:30 | England · Premier League | Man United vs Nott'm Forest | BTTS Yes | 61% ★ | 1.64 | - |  |
+| 14:00 | England · Premier League | Coventry vs Chelsea | BTTS Yes | 61% ★ | 1.64 | - | ✅ 1-3 |
+| 16:30 | England · Premier League | Man United vs Nott'm Forest | BTTS Yes | 61% ★ | 1.64 | - | ❌ 2-0 |
 | 18:15 | Belgium · Pro League | Mechelen vs Waregem | BTTS Yes | 58% ☆ | 1.71 | - |  |
 | 14:00 | Italy · Serie B | Cremonese vs Ascoli | BTTS Yes | 58% ☆ | 1.71 | - |  |
 | 15:00 | Belgium · Pro League | Genk vs Lommel SK | BTTS Yes | 58% ☆ | 1.72 | - |  |
@@ -168,7 +170,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 14:00 | Italy · Serie B | Catanzaro vs Empoli | BTTS Yes | 57% ☆ | 1.76 | - |  |
 | 12:00 | Scotland · Premiership | Hearts vs Hibernian | BTTS Yes | 56% ☆ | 1.77 | - |  |
 | 11:30 | Italy · Serie B | Modena vs Palermo | BTTS Yes | 56% ☆ | 1.79 | - |  |
-| 19:00 | England · Premier League | Crystal Palace vs Arsenal | BTTS Yes | 54% ☆ | 1.86 | - |  |
+| 19:00 | England · Premier League | Crystal Palace vs Arsenal | BTTS Yes | 54% ☆ | 1.86 | - | ✅ 1-1 |
 | 14:00 | Italy · Serie B | Mantova vs Padova | BTTS Yes | 53% ☆ | 1.88 | - |  |
 | 17:30 | Belgium · Pro League | Gent vs Antwerp | BTTS Yes | 53% ☆ | 1.89 | - |  |
 | 18:30 | Italy · Serie B | Sampdoria vs Verona | BTTS Yes | 52% ☆ | 1.94 | - |  |
@@ -178,16 +180,16 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
 | 15:00 | Belgium · Pro League | Genk vs Lommel SK | 1X | 87% ★★ | 1.15 | 1.07 |  |
-| 19:00 | England · Premier League | Crystal Palace vs Arsenal | X2 | 87% ★★ | 1.16 | 1.09 |  |
+| 19:00 | England · Premier League | Crystal Palace vs Arsenal | X2 | 87% ★★ | 1.16 | 1.09 | ✅ 1-1 |
 | 14:00 | Italy · Serie B | Mantova vs Padova | 1X | 85% ★ | 1.18 | 1.09 |  |
 | 12:00 | Scotland · Premiership | Hearts vs Hibernian | 1X | 81% ★ | 1.23 | 1.14 |  |
-| 14:00 | England · Premier League | Coventry vs Chelsea | X2 | 80% ☆ | 1.25 | 1.18 |  |
+| 14:00 | England · Premier League | Coventry vs Chelsea | X2 | 80% ☆ | 1.25 | 1.18 | ✅ 1-3 |
 | 17:30 | Belgium · Pro League | Gent vs Antwerp | 1X | 79% ☆ | 1.27 | 1.16 |  |
 | 14:00 | Italy · Serie B | Catanzaro vs Empoli | 1X | 78% ☆ | 1.28 | 1.19 |  |
 | 12:30 | Belgium · Pro League | Anderlecht vs St Truiden | 12 | 78% ☆ | 1.29 | 1.21 |  |
 | 18:15 | Belgium · Pro League | Mechelen vs Waregem | 12 | 75% ☆ | 1.33 | 1.27 |  |
-| 15:30 | Portugal · Primeira Liga | Santa Clara vs Estrela | 12 | 75% ☆ | 1.33 | 1.28 |  |
-| 16:30 | England · Premier League | Man United vs Nott'm Forest | 12 | 74% ☆ | 1.34 | 1.26 |  |
+| 15:30 | Portugal · Primeira Liga | Santa Clara vs Estrela | 12 | 75% ☆ | 1.33 | 1.28 | ✅ 4-0 |
+| 16:30 | England · Premier League | Man United vs Nott'm Forest | 12 | 74% ☆ | 1.34 | 1.26 | ✅ 2-0 |
 | 14:00 | Italy · Serie B | Cremonese vs Ascoli | 12 | 74% ☆ | 1.35 | 1.25 |  |
 | 16:15 | Italy · Serie B | Cesena vs Pisa | 12 | 73% ☆ | 1.37 | 1.26 |  |
 | 11:30 | Italy · Serie B | Modena vs Palermo | 12 | 73% ☆ | 1.37 | 1.29 |  |
@@ -306,10 +308,10 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
 | 🔒 Bankers | 6/7 (86%), ROI -13% | 92/102 (90%), ROI -3% | 267/297 (90%), ROI -5% |
-| BTTS & Over 2.5 | 9/20 (45%) | 163/294 (55%) | 487/881 (55%) |
-| Over 2.5 Goals | 14/24 (58%), ROI -14% | 202/302 (67%), ROI -5% | 602/893 (67%), ROI -4% |
-| Both Teams To Score | 12/21 (57%) | 202/309 (65%) | 584/922 (63%) |
-| Double Chance | 17/22 (77%), ROI -15% | 288/341 (84%), ROI -5% | 859/1017 (84%), ROI -5% |
+| BTTS & Over 2.5 | 10/23 (43%) | 164/297 (55%) | 488/884 (55%) |
+| Over 2.5 Goals | 15/27 (56%), ROI -18% | 203/305 (67%), ROI -5% | 603/896 (67%), ROI -4% |
+| Both Teams To Score | 14/24 (58%) | 204/312 (65%) | 586/925 (63%) |
+| Double Chance | 21/26 (81%), ROI -9% | 292/345 (85%), ROI -5% | 863/1021 (85%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
