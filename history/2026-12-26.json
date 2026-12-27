@@ -4919,8 +4919,12 @@
     113
    ],
    "flags": [],
-   "result": null,
-   "predicted_at": "2026-12-24T21:59:17+00:00"
+   "result": [
+    1,
+    2
+   ],
+   "predicted_at": "2026-12-24T21:59:17+00:00",
+   "provisional": true
   }
  ],
  "picks": {
@@ -5113,8 +5117,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-24T21:59:17+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     1,
+     2
+    ],
+    "provisional": true
    },
    {
     "market": "btts_over25",
@@ -5442,8 +5450,12 @@
     "market_odds": 1.51,
     "edge": -0.0562,
     "published_at": "2026-12-24T21:59:17+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     1,
+     2
+    ],
+    "provisional": true
    },
    {
     "market": "over25",
@@ -5567,8 +5579,12 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-24T21:59:17+00:00",
-    "status": "pending",
-    "result": null
+    "status": "won",
+    "result": [
+     1,
+     2
+    ],
+    "provisional": true
    },
    {
     "market": "btts",

@@ -1,6 +1,6 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-26 20:54 UTC · kick-off times in UTC_
+_Generated 2026-12-27 01:01 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
@@ -10,7 +10,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 75 matches analysed across 11 leagues.
 
-**Results:** ✅ 3 won · ❌ 3 lost · 61 pending
+**Results:** ✅ 6 won · ❌ 3 lost · 58 pending
 
 ### 🔒 Bankers: the day's safest tips
 
@@ -40,7 +40,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 12:30 | Belgium · Pro League | Club Brugge vs Charleroi | BTTS & Over 2.5 | 53% ★ | 1.88 | - |  |
 | 15:00 | England · National League | Solihull vs Tamworth | BTTS & Over 2.5 | 53% ★ | 1.89 | - |  |
 | 15:00 | England · League One | Peterboro vs Wycombe | BTTS & Over 2.5 | 52% ★ | 1.91 | - |  |
-| 20:00 | England · Premier League | Newcastle vs Man City | BTTS & Over 2.5 | 52% ★ | 1.91 | - |  |
+| 20:00 | England · Premier League | Newcastle vs Man City | BTTS & Over 2.5 | 52% ★ | 1.91 | - | ✅ 1-2 |
 | 15:00 | Scotland · Premiership | Falkirk vs Dundee United | BTTS & Over 2.5 | 52% ★ | 1.92 | - |  |
 | 15:00 | England · League One | Mansfield vs Barnsley | BTTS & Over 2.5 | 52% ★ | 1.92 | - |  |
 | 17:15 | Belgium · Pro League | Oud-Heverlee Leuven vs Westerlo | BTTS & Over 2.5 | 52% ★ | 1.94 | - |  |
@@ -64,7 +64,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 15:00 | England · National League | Solihull vs Tamworth | Over 2.5 | 63% ★ | 1.58 | 1.49 |  |
 | 15:00 | England · National League | Southend vs Hornchurch | Over 2.5 | 63% ★ | 1.58 | 1.48 |  |
 | 12:30 | England · National League | Eastleigh vs Worthing | Over 2.5 | 63% ★ | 1.59 | 1.50 |  |
-| 20:00 | England · Premier League | Newcastle vs Man City | Over 2.5 | 62% ★ | 1.60 | 1.51 |  |
+| 20:00 | England · Premier League | Newcastle vs Man City | Over 2.5 | 62% ★ | 1.60 | 1.51 | ✅ 1-2 |
 | 15:00 | England · League One | Huddersfield vs Blackpool | Over 2.5 | 62% ★ | 1.61 | 1.49 |  |
 
 ### 🎯 Both Teams To Score
@@ -76,7 +76,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 15:00 | England · National League | Barrow vs Fylde | BTTS Yes | 64% ★ | 1.57 | - |  |
 | 15:00 | Scotland · League Two | Dumbarton vs Clyde | BTTS Yes | 64% ★ | 1.57 | - |  |
 | 15:00 | England · National League | Scunthorpe vs Altrincham | BTTS Yes | 63% ★ | 1.58 | - |  |
-| 20:00 | England · Premier League | Newcastle vs Man City | BTTS Yes | 63% ★ | 1.58 | - |  |
+| 20:00 | England · Premier League | Newcastle vs Man City | BTTS Yes | 63% ★ | 1.58 | - | ✅ 1-2 |
 | 15:00 | England · League One | Peterboro vs Wycombe | BTTS Yes | 63% ★ | 1.58 | - |  |
 | 15:00 | England · National League | Solihull vs Tamworth | BTTS Yes | 63% ★ | 1.59 | - |  |
 | 15:00 | Scotland · Premiership | Falkirk vs Dundee United | BTTS Yes | 63% ★ | 1.60 | - |  |
@@ -226,15 +226,20 @@ _No match was likely enough to pick._
 | 18:00 | Portugal · Primeira Liga | Maritimo vs Sp Braga | X2 | 81% ★ | 1.24 | 1.14 |  |
 | 18:45 | Portugal · Primeira Liga | Gil Vicente vs Arouca | 12 | 75% ☆ | 1.34 | 1.29 |  |
 
+
+## Tuesday 29 December 2026
+
+_No upcoming matches in the published fixtures for this day._
+
 ## 📊 Track record
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
-| 🔒 Bankers | 10/12 (83%), ROI -16% | 91/101 (90%), ROI -3% | 265/295 (90%), ROI -5% |
-| BTTS & Over 2.5 | 20/35 (57%) | 168/303 (55%) | 484/876 (55%) |
-| Over 2.5 Goals | 26/38 (68%), ROI -1% | 206/311 (66%), ROI -5% | 597/887 (67%), ROI -4% |
-| Both Teams To Score | 18/29 (62%) | 209/319 (66%) | 579/915 (63%) |
-| Double Chance | 31/36 (86%), ROI -6% | 299/355 (84%), ROI -5% | 856/1014 (84%), ROI -5% |
+| 🔒 Bankers | 4/5 (80%), ROI -20% | 90/100 (90%), ROI -3% | 265/295 (90%), ROI -5% |
+| BTTS & Over 2.5 | 7/16 (44%) | 161/290 (56%) | 485/877 (55%) |
+| Over 2.5 Goals | 10/19 (53%), ROI -21% | 198/297 (67%), ROI -5% | 598/888 (67%), ROI -4% |
+| Both Teams To Score | 8/15 (53%) | 198/303 (65%) | 580/916 (63%) |
+| Double Chance | 14/19 (74%), ROI -17% | 285/338 (84%), ROI -5% | 856/1014 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
