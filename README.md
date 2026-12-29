@@ -1,6 +1,6 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2026-12-29 13:36 UTC · kick-off times in UTC_
+_Generated 2026-12-29 22:43 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
@@ -83,13 +83,15 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 44 matches analysed across 6 leagues.
 
+**Results:** ✅ 14 won · ❌ 6 lost · 45 pending
+
 ### 🔥 BTTS & Over 2.5
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 20:00 | England · Championship | Birmingham vs Cardiff | BTTS & Over 2.5 | 60% ★★★ | 1.66 | - |  |
+| 20:00 | England · Championship | Birmingham vs Cardiff | BTTS & Over 2.5 | 60% ★★★ | 1.66 | - | ✅ 3-4 |
 | 19:00 | England · National League | Forest Green vs Solihull | BTTS & Over 2.5 | 54% ★ | 1.85 | - |  |
-| 20:15 | England · Championship | Southampton vs West Ham | BTTS & Over 2.5 | 53% ★ | 1.89 | - |  |
+| 20:15 | England · Championship | Southampton vs West Ham | BTTS & Over 2.5 | 53% ★ | 1.89 | - | ❌ 0-3 |
 | 19:45 | England · League One | Leyton Orient vs Leicester | BTTS & Over 2.5 | 53% ★ | 1.89 | - |  |
 | 19:45 | England · League Two | Walsall vs Chesterfield | BTTS & Over 2.5 | 53% ★ | 1.90 | - |  |
 | 19:45 | England · League One | Sheffield Weds vs Mansfield | BTTS & Over 2.5 | 51% ★ | 1.95 | - |  |
@@ -98,9 +100,9 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 19:45 | England · League One | Plymouth vs Milton Keynes Dons | BTTS & Over 2.5 | 49% ☆ | 2.04 | - |  |
 | 19:45 | England · League One | Barnsley vs Burton | BTTS & Over 2.5 | 49% ☆ | 2.04 | - |  |
 | 19:45 | England · League Two | Rochdale vs Salford | BTTS & Over 2.5 | 49% ☆ | 2.04 | - |  |
-| 19:45 | England · Championship | Middlesbrough vs Bolton | BTTS & Over 2.5 | 49% ☆ | 2.06 | - |  |
+| 19:45 | England · Championship | Middlesbrough vs Bolton | BTTS & Over 2.5 | 49% ☆ | 2.06 | - | ✅ 3-2 |
 | 19:45 | England · National League | Wealdstone vs Eastleigh | BTTS & Over 2.5 | 48% ☆ | 2.07 | - |  |
-| 19:45 | England · Championship | Swansea vs QPR | BTTS & Over 2.5 | 48% ☆ | 2.08 | - |  |
+| 19:45 | England · Championship | Swansea vs QPR | BTTS & Over 2.5 | 48% ☆ | 2.08 | - | ✅ 2-2 |
 | 19:45 | England · League Two | Grimsby vs Oldham | BTTS & Over 2.5 | 48% ☆ | 2.10 | - |  |
 | 19:45 | England · National League | Boston Utd vs Harrogate | BTTS & Over 2.5 | 46% ☆ | 2.18 | - |  |
 
@@ -108,18 +110,18 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 20:00 | England · Championship | Birmingham vs Cardiff | Over 2.5 | 71% ★★ | 1.42 | 1.33 |  |
+| 20:00 | England · Championship | Birmingham vs Cardiff | Over 2.5 | 71% ★★ | 1.42 | 1.33 | ✅ 3-4 |
 | 19:00 | England · National League | Forest Green vs Solihull | Over 2.5 | 66% ★ | 1.52 | 1.43 |  |
-| 19:45 | England · Championship | Middlesbrough vs Bolton | Over 2.5 | 66% ★ | 1.53 | 1.44 |  |
+| 19:45 | England · Championship | Middlesbrough vs Bolton | Over 2.5 | 66% ★ | 1.53 | 1.44 | ✅ 3-2 |
 | 19:45 | England · League One | Leyton Orient vs Leicester | Over 2.5 | 63% ★ | 1.58 | 1.46 |  |
-| 20:15 | England · Championship | Southampton vs West Ham | Over 2.5 | 62% ☆ | 1.62 | 1.54 |  |
+| 20:15 | England · Championship | Southampton vs West Ham | Over 2.5 | 62% ☆ | 1.62 | 1.54 | ✅ 0-3 |
 | 19:45 | England · League One | AFC Wimbledon vs Luton | Over 2.5 | 62% ☆ | 1.62 | 1.50 |  |
 | 19:45 | England · League Two | Walsall vs Chesterfield | Over 2.5 | 61% ☆ | 1.63 | 1.51 |  |
 | 20:00 | England · League One | Reading vs Peterboro | Over 2.5 | 61% ☆ | 1.63 | 1.54 |  |
 | 20:45 | Portugal · Primeira Liga | Benfica vs Sp Lisbon | Over 2.5 | 61% ☆ | 1.63 | 1.56 |  |
 | 19:45 | England · League One | Barnsley vs Burton | Over 2.5 | 61% ☆ | 1.64 | 1.53 |  |
 | 19:45 | England · League One | Sheffield Weds vs Mansfield | Over 2.5 | 60% ☆ | 1.67 | 1.54 |  |
-| 20:15 | England · Premier League | Everton vs Man City | Over 2.5 | 60% ☆ | 1.67 | 1.55 |  |
+| 20:15 | England · Premier League | Everton vs Man City | Over 2.5 | 60% ☆ | 1.67 | 1.55 | ❌ 0-0 |
 | 19:45 | England · National League | Wealdstone vs Eastleigh | Over 2.5 | 59% ☆ | 1.69 | 1.59 |  |
 | 19:45 | England · League Two | York vs Fleetwood Town | Over 2.5 | 59% ☆ | 1.69 | 1.56 |  |
 | 19:45 | England · League Two | Rochdale vs Salford | Over 2.5 | 59% ☆ | 1.70 | 1.57 |  |
@@ -129,8 +131,8 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 20:00 | England · Championship | Birmingham vs Cardiff | BTTS Yes | 69% ★★ | 1.45 | - |  |
-| 20:15 | England · Championship | Southampton vs West Ham | BTTS Yes | 64% ★ | 1.57 | - |  |
+| 20:00 | England · Championship | Birmingham vs Cardiff | BTTS Yes | 69% ★★ | 1.45 | - | ✅ 3-4 |
+| 20:15 | England · Championship | Southampton vs West Ham | BTTS Yes | 64% ★ | 1.57 | - | ❌ 0-3 |
 | 19:45 | England · League Two | Walsall vs Chesterfield | BTTS Yes | 63% ★ | 1.58 | - |  |
 | 19:00 | England · National League | Forest Green vs Solihull | BTTS Yes | 63% ★ | 1.59 | - |  |
 | 19:45 | England · League One | Leyton Orient vs Leicester | BTTS Yes | 63% ★ | 1.59 | - |  |
@@ -139,32 +141,32 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 19:45 | England · League One | Plymouth vs Milton Keynes Dons | BTTS Yes | 60% ★ | 1.65 | - |  |
 | 19:45 | England · League Two | Rochdale vs Salford | BTTS Yes | 60% ☆ | 1.67 | - |  |
 | 20:45 | Portugal · Primeira Liga | Benfica vs Sp Lisbon | BTTS Yes | 59% ☆ | 1.69 | - |  |
-| 19:45 | England · Championship | Swansea vs QPR | BTTS Yes | 59% ☆ | 1.69 | - |  |
+| 19:45 | England · Championship | Swansea vs QPR | BTTS Yes | 59% ☆ | 1.69 | - | ✅ 2-2 |
 | 19:45 | England · League One | Barnsley vs Burton | BTTS Yes | 59% ☆ | 1.69 | - |  |
 | 19:45 | England · National League | Wealdstone vs Eastleigh | BTTS Yes | 58% ☆ | 1.71 | - |  |
 | 19:45 | England · League Two | Grimsby vs Oldham | BTTS Yes | 58% ☆ | 1.72 | - |  |
-| 20:15 | England · Premier League | Everton vs Man City | BTTS Yes | 58% ☆ | 1.72 | - |  |
+| 20:15 | England · Premier League | Everton vs Man City | BTTS Yes | 58% ☆ | 1.72 | - | ❌ 0-0 |
 | 19:45 | England · National League | Boston Utd vs Harrogate | BTTS Yes | 57% ☆ | 1.75 | - |  |
 
 ### 🛡️ Double Chance
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 19:45 | England · Championship | Middlesbrough vs Bolton | 1X | 87% ★★ | 1.15 | 1.09 |  |
-| 19:45 | England · Championship | West Brom vs Preston | 1X | 86% ★★ | 1.16 | 1.09 |  |
+| 19:45 | England · Championship | Middlesbrough vs Bolton | 1X | 87% ★★ | 1.15 | 1.09 | ✅ 3-2 |
+| 19:45 | England · Championship | West Brom vs Preston | 1X | 86% ★★ | 1.16 | 1.09 | ❌ 0-6 |
 | 19:45 | England · League One | AFC Wimbledon vs Luton | X2 | 84% ★ | 1.19 | 1.11 |  |
 | 20:00 | England · League One | Reading vs Peterboro | 1X | 83% ★ | 1.21 | 1.13 |  |
-| 19:45 | England · Championship | Norwich vs Charlton | 1X | 83% ★ | 1.21 | 1.14 |  |
-| 20:15 | England · Premier League | Everton vs Man City | X2 | 82% ★ | 1.23 | 1.16 |  |
-| 19:45 | England · Championship | Watford vs Wolves | X2 | 80% ☆ | 1.25 | 1.17 |  |
+| 19:45 | England · Championship | Norwich vs Charlton | 1X | 83% ★ | 1.21 | 1.14 | ✅ 1-0 |
+| 20:15 | England · Premier League | Everton vs Man City | X2 | 82% ★ | 1.23 | 1.16 | ✅ 0-0 |
+| 19:45 | England · Championship | Watford vs Wolves | X2 | 80% ☆ | 1.25 | 1.17 | ✅ 0-0 |
 | 19:45 | England · League One | Bromley vs Oxford | X2 | 80% ☆ | 1.25 | 1.17 |  |
 | 19:00 | England · National League | Forest Green vs Solihull | 12 | 80% ☆ | 1.26 | 1.17 |  |
 | 20:45 | Portugal · Primeira Liga | Benfica vs Sp Lisbon | 12 | 79% ☆ | 1.27 | 1.22 |  |
-| 19:30 | England · Premier League | Hull vs Leeds | X2 | 79% ☆ | 1.27 | 1.19 |  |
-| 20:00 | England · Championship | Birmingham vs Cardiff | 12 | 79% ☆ | 1.27 | 1.22 |  |
+| 19:30 | England · Premier League | Hull vs Leeds | X2 | 79% ☆ | 1.27 | 1.19 | ✅ 0-5 |
+| 20:00 | England · Championship | Birmingham vs Cardiff | 12 | 79% ☆ | 1.27 | 1.22 | ✅ 3-4 |
 | 19:45 | England · League One | Barnsley vs Burton | 1X | 79% ☆ | 1.27 | 1.18 |  |
 | 19:45 | England · League Two | Port Vale vs Bristol Rvs | 1X | 79% ☆ | 1.27 | 1.18 |  |
-| 18:00 | England · Championship | Wrexham vs Blackburn | 1X | 78% ☆ | 1.27 | 1.19 |  |
+| 18:00 | England · Championship | Wrexham vs Blackburn | 1X | 78% ☆ | 1.27 | 1.19 | ❌ 0-1 |
 | 19:45 | England · National League | Wealdstone vs Eastleigh | 12 | 78% ☆ | 1.28 | 1.19 |  |
 | 19:45 | England · National League | Boston Utd vs Harrogate | 12 | 76% ☆ | 1.31 | 1.22 |  |
 
@@ -263,10 +265,10 @@ _No upcoming matches in the published fixtures for this day._
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
 | 🔒 Bankers | 11/12 (92%), ROI -7% | 81/89 (91%), ROI -3% | 275/305 (90%), ROI -5% |
-| BTTS & Over 2.5 | 16/42 (38%) | 153/285 (54%) | 499/911 (55%) |
-| Over 2.5 Goals | 25/45 (56%), ROI -18% | 192/293 (66%), ROI -7% | 620/924 (67%), ROI -4% |
-| Both Teams To Score | 26/46 (57%) | 196/300 (65%) | 602/953 (63%) |
-| Double Chance | 42/52 (81%), ROI -9% | 288/341 (84%), ROI -4% | 892/1057 (84%), ROI -5% |
+| BTTS & Over 2.5 | 19/46 (41%) | 156/289 (54%) | 502/915 (55%) |
+| Over 2.5 Goals | 28/49 (57%), ROI -16% | 195/297 (66%), ROI -6% | 623/928 (67%), ROI -4% |
+| Both Teams To Score | 28/50 (56%) | 198/304 (65%) | 604/957 (63%) |
+| Double Chance | 48/60 (80%), ROI -10% | 294/349 (84%), ROI -5% | 898/1065 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
