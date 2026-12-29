@@ -1,13 +1,1834 @@
 {
  "date": "2026-12-30",
  "created_at": "2026-12-28T01:41:42+00:00",
- "updated_at": "2026-12-29T03:59:03+00:00",
- "fixtures": [],
+ "updated_at": "2026-12-29T13:36:51+00:00",
+ "fixtures": [
+  {
+   "id": "E0|2026-12-30|Coventry|Brentford",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-30",
+   "kickoff": "2026-12-30T19:30:00+00:00",
+   "home": "Coventry",
+   "away": "Brentford",
+   "expected_goals": [
+    1.18,
+    1.92
+   ],
+   "model_expected_goals": [
+    1.21,
+    1.73
+   ],
+   "rho": -0.1044,
+   "probabilities": {
+    "home": 0.22,
+    "draw": 0.2428,
+    "away": 0.5373,
+    "over25": 0.5983,
+    "under25": 0.4017,
+    "btts": 0.6008,
+    "btts_over25": 0.4881,
+    "dc_1x": 0.4627,
+    "dc_x2": 0.78,
+    "dc_12": 0.7572
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1127
+    ],
+    [
+     "1-2",
+     0.0981
+    ],
+    [
+     "0-2",
+     0.0835
+    ]
+   ],
+   "market": {
+    "home": 0.217,
+    "draw": 0.2324,
+    "away": 0.5506,
+    "over25": 0.6048
+   },
+   "odds": {
+    "home": 4.19,
+    "draw": 3.93,
+    "away": 1.75,
+    "over25": 1.57,
+    "under25": 2.3
+   },
+   "team_matches": [
+    17,
+    112
+   ],
+   "flags": [
+    "Coventry new to league"
+   ],
+   "result": null,
+   "predicted_at": "2026-12-29T13:36:51+00:00"
+  },
+  {
+   "id": "E0|2026-12-30|Crystal Palace|Bournemouth",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-30",
+   "kickoff": "2026-12-30T19:30:00+00:00",
+   "home": "Crystal Palace",
+   "away": "Bournemouth",
+   "expected_goals": [
+    1.28,
+    1.71
+   ],
+   "model_expected_goals": [
+    1.38,
+    1.45
+   ],
+   "rho": -0.1044,
+   "probabilities": {
+    "home": 0.2753,
+    "draw": 0.2606,
+    "away": 0.4641,
+    "over25": 0.5737,
+    "under25": 0.4263,
+    "btts": 0.6021,
+    "btts_over25": 0.4805,
+    "dc_1x": 0.5359,
+    "dc_x2": 0.7247,
+    "dc_12": 0.7394
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1217
+    ],
+    [
+     "1-2",
+     0.0941
+    ],
+    [
+     "0-1",
+     0.0748
+    ]
+   ],
+   "market": {
+    "home": 0.2671,
+    "draw": 0.2494,
+    "away": 0.4836,
+    "over25": 0.5813
+   },
+   "odds": {
+    "home": 3.46,
+    "draw": 3.69,
+    "away": 1.98,
+    "over25": 1.63,
+    "under25": 2.19
+   },
+   "team_matches": [
+    111,
+    113
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-29T13:36:51+00:00"
+  },
+  {
+   "id": "E0|2026-12-30|Fulham|Arsenal",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-30",
+   "kickoff": "2026-12-30T19:30:00+00:00",
+   "home": "Fulham",
+   "away": "Arsenal",
+   "expected_goals": [
+    0.84,
+    1.97
+   ],
+   "model_expected_goals": [
+    1.03,
+    1.56
+   ],
+   "rho": -0.1044,
+   "probabilities": {
+    "home": 0.1426,
+    "draw": 0.2302,
+    "away": 0.6272,
+    "over25": 0.5345,
+    "under25": 0.4655,
+    "btts": 0.5013,
+    "btts_over25": 0.3913,
+    "dc_1x": 0.3728,
+    "dc_x2": 0.8574,
+    "dc_12": 0.7698
+   },
+   "top_scores": [
+    [
+     "0-2",
+     0.1163
+    ],
+    [
+     "1-1",
+     0.11
+    ],
+    [
+     "0-1",
+     0.1075
+    ]
+   ],
+   "market": {
+    "home": 0.1365,
+    "draw": 0.2039,
+    "away": 0.6596,
+    "over25": 0.5473
+   },
+   "odds": {
+    "home": 6.32,
+    "draw": 4.36,
+    "away": 1.47,
+    "over25": 1.72,
+    "under25": 2.04
+   },
+   "team_matches": [
+    112,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-29T13:36:51+00:00"
+  },
+  {
+   "id": "E0|2026-12-30|Man United|Sunderland",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-30",
+   "kickoff": "2026-12-30T19:30:00+00:00",
+   "home": "Man United",
+   "away": "Sunderland",
+   "expected_goals": [
+    1.98,
+    0.99
+   ],
+   "model_expected_goals": [
+    1.62,
+    1.2
+   ],
+   "rho": -0.1044,
+   "probabilities": {
+    "home": 0.594,
+    "draw": 0.2342,
+    "away": 0.1718,
+    "over25": 0.5696,
+    "under25": 0.4304,
+    "btts": 0.5515,
+    "btts_over25": 0.4404,
+    "dc_1x": 0.8282,
+    "dc_x2": 0.406,
+    "dc_12": 0.7658
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.111
+    ],
+    [
+     "2-0",
+     0.1008
+    ],
+    [
+     "2-1",
+     0.0996
+    ]
+   ],
+   "market": {
+    "home": 0.625,
+    "draw": 0.2098,
+    "away": 0.1652,
+    "over25": 0.5782
+   },
+   "odds": {
+    "home": 1.55,
+    "draw": 4.29,
+    "away": 5.36,
+    "over25": 1.64,
+    "under25": 2.18
+   },
+   "team_matches": [
+    111,
+    55
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-29T13:36:51+00:00"
+  },
+  {
+   "id": "E0|2026-12-30|Newcastle|Nott'm Forest",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-30",
+   "kickoff": "2026-12-30T19:30:00+00:00",
+   "home": "Newcastle",
+   "away": "Nott'm Forest",
+   "expected_goals": [
+    1.59,
+    1.19
+   ],
+   "model_expected_goals": [
+    1.54,
+    1.25
+   ],
+   "rho": -0.1044,
+   "probabilities": {
+    "home": 0.453,
+    "draw": 0.273,
+    "away": 0.274,
+    "over25": 0.5246,
+    "under25": 0.4754,
+    "btts": 0.5655,
+    "btts_over25": 0.4356,
+    "dc_1x": 0.726,
+    "dc_x2": 0.547,
+    "dc_12": 0.727
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1299
+    ],
+    [
+     "2-1",
+     0.0932
+    ],
+    [
+     "1-0",
+     0.0866
+    ]
+   ],
+   "market": {
+    "home": 0.4614,
+    "draw": 0.2647,
+    "away": 0.2739,
+    "over25": 0.5238
+   },
+   "odds": {
+    "home": 2.07,
+    "draw": 3.49,
+    "away": 3.38,
+    "over25": 1.79,
+    "under25": 1.95
+   },
+   "team_matches": [
+    112,
+    111
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-29T13:36:51+00:00"
+  },
+  {
+   "id": "SC0|2026-12-30|Aberdeen|Motherwell",
+   "league": "SC0",
+   "league_name": "Scotland · Premiership",
+   "date": "2026-12-30",
+   "kickoff": "2026-12-30T19:45:00+00:00",
+   "home": "Aberdeen",
+   "away": "Motherwell",
+   "expected_goals": [
+    1.56,
+    1.33
+   ],
+   "model_expected_goals": [
+    1.29,
+    1.31
+   ],
+   "rho": 0.034,
+   "probabilities": {
+    "home": 0.4333,
+    "draw": 0.2385,
+    "away": 0.3281,
+    "over25": 0.5515,
+    "under25": 0.4485,
+    "btts": 0.5767,
+    "btts_over25": 0.4654,
+    "dc_1x": 0.6719,
+    "dc_x2": 0.5667,
+    "dc_12": 0.7615
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1114
+    ],
+    [
+     "1-0",
+     0.0908
+    ],
+    [
+     "2-1",
+     0.0901
+    ]
+   ],
+   "market": {
+    "home": 0.4349,
+    "draw": 0.257,
+    "away": 0.3081,
+    "over25": 0.5648
+   },
+   "odds": {
+    "home": 2.17,
+    "draw": 3.54,
+    "away": 2.99,
+    "over25": 1.67,
+    "under25": 2.11
+   },
+   "team_matches": [
+    117,
+    114
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-29T13:36:51+00:00"
+  },
+  {
+   "id": "SC0|2026-12-30|Dundee United|Celtic",
+   "league": "SC0",
+   "league_name": "Scotland · Premiership",
+   "date": "2026-12-30",
+   "kickoff": "2026-12-30T19:45:00+00:00",
+   "home": "Dundee United",
+   "away": "Celtic",
+   "expected_goals": [
+    1.22,
+    2.4
+   ],
+   "model_expected_goals": [
+    1.17,
+    1.94
+   ],
+   "rho": 0.034,
+   "probabilities": {
+    "home": 0.1824,
+    "draw": 0.1796,
+    "away": 0.638,
+    "over25": 0.7012,
+    "under25": 0.2988,
+    "btts": 0.6383,
+    "btts_over25": 0.5626,
+    "dc_1x": 0.362,
+    "dc_x2": 0.8176,
+    "dc_12": 0.8204
+   },
+   "top_scores": [
+    [
+     "1-2",
+     0.0941
+    ],
+    [
+     "0-2",
+     0.0771
+    ],
+    [
+     "1-1",
+     0.0756
+    ]
+   ],
+   "market": {
+    "home": 0.1662,
+    "draw": 0.1886,
+    "away": 0.6452,
+    "over25": 0.7188
+   },
+   "odds": {
+    "home": 5.26,
+    "draw": 4.68,
+    "away": 1.5,
+    "over25": 1.34,
+    "under25": 3.08
+   },
+   "team_matches": [
+    95,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-29T13:36:51+00:00"
+  },
+  {
+   "id": "SC0|2026-12-30|Hibernian|St Mirren",
+   "league": "SC0",
+   "league_name": "Scotland · Premiership",
+   "date": "2026-12-30",
+   "kickoff": "2026-12-30T19:45:00+00:00",
+   "home": "Hibernian",
+   "away": "St Mirren",
+   "expected_goals": [
+    1.9,
+    1.05
+   ],
+   "model_expected_goals": [
+    1.71,
+    1.03
+   ],
+   "rho": 0.034,
+   "probabilities": {
+    "home": 0.5755,
+    "draw": 0.2152,
+    "away": 0.2093,
+    "over25": 0.5637,
+    "under25": 0.4363,
+    "btts": 0.5478,
+    "btts_over25": 0.4467,
+    "dc_1x": 0.7907,
+    "dc_x2": 0.4245,
+    "dc_12": 0.7848
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1036
+    ],
+    [
+     "1-1",
+     0.1011
+    ],
+    [
+     "2-1",
+     0.0992
+    ]
+   ],
+   "market": {
+    "home": 0.5744,
+    "draw": 0.2284,
+    "away": 0.1972,
+    "over25": 0.572
+   },
+   "odds": {
+    "home": 1.67,
+    "draw": 3.92,
+    "away": 4.49,
+    "over25": 1.65,
+    "under25": 2.14
+   },
+   "team_matches": [
+    114,
+    113
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-29T13:36:51+00:00"
+  },
+  {
+   "id": "SC0|2026-12-30|Kilmarnock|Falkirk",
+   "league": "SC0",
+   "league_name": "Scotland · Premiership",
+   "date": "2026-12-30",
+   "kickoff": "2026-12-30T19:45:00+00:00",
+   "home": "Kilmarnock",
+   "away": "Falkirk",
+   "expected_goals": [
+    1.67,
+    1.35
+   ],
+   "model_expected_goals": [
+    1.57,
+    1.42
+   ],
+   "rho": 0.034,
+   "probabilities": {
+    "home": 0.4549,
+    "draw": 0.2312,
+    "away": 0.3139,
+    "over25": 0.5817,
+    "under25": 0.4183,
+    "btts": 0.5978,
+    "btts_over25": 0.4916,
+    "dc_1x": 0.6861,
+    "dc_x2": 0.5451,
+    "dc_12": 0.7688
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1062
+    ],
+    [
+     "2-1",
+     0.0919
+    ],
+    [
+     "1-0",
+     0.0852
+    ]
+   ],
+   "market": {
+    "home": 0.4507,
+    "draw": 0.2526,
+    "away": 0.2966,
+    "over25": 0.5834
+   },
+   "odds": {
+    "home": 2.1,
+    "draw": 3.6,
+    "away": 3.1,
+    "over25": 1.62,
+    "under25": 2.19
+   },
+   "team_matches": [
+    113,
+    58
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-29T13:36:51+00:00"
+  },
+  {
+   "id": "SC0|2026-12-30|Rangers|Dundee",
+   "league": "SC0",
+   "league_name": "Scotland · Premiership",
+   "date": "2026-12-30",
+   "kickoff": "2026-12-30T19:45:00+00:00",
+   "home": "Rangers",
+   "away": "Dundee",
+   "expected_goals": [
+    3.11,
+    0.68
+   ],
+   "model_expected_goals": [
+    2.51,
+    1.0
+   ],
+   "rho": 0.034,
+   "probabilities": {
+    "home": 0.8482,
+    "draw": 0.0992,
+    "away": 0.0526,
+    "over25": 0.7305,
+    "under25": 0.2695,
+    "btts": 0.4712,
+    "btts_over25": 0.4251,
+    "dc_1x": 0.9474,
+    "dc_x2": 0.1518,
+    "dc_12": 0.9008
+   },
+   "top_scores": [
+    [
+     "3-0",
+     0.1129
+    ],
+    [
+     "2-0",
+     0.1088
+    ],
+    [
+     "4-0",
+     0.0879
+    ]
+   ],
+   "market": {
+    "home": 0.8685,
+    "draw": 0.0866,
+    "away": 0.0449,
+    "over25": 0.7427
+   },
+   "odds": {
+    "home": 1.13,
+    "draw": 8.34,
+    "away": 14.75,
+    "over25": 1.3,
+    "under25": 3.31
+   },
+   "team_matches": [
+    114,
+    116
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-29T13:36:51+00:00"
+  },
+  {
+   "id": "SC0|2026-12-30|St Johnstone|Hearts",
+   "league": "SC0",
+   "league_name": "Scotland · Premiership",
+   "date": "2026-12-30",
+   "kickoff": "2026-12-30T19:45:00+00:00",
+   "home": "St Johnstone",
+   "away": "Hearts",
+   "expected_goals": [
+    1.13,
+    2.12
+   ],
+   "model_expected_goals": [
+    1.26,
+    1.78
+   ],
+   "rho": 0.034,
+   "probabilities": {
+    "home": 0.1989,
+    "draw": 0.1982,
+    "away": 0.6028,
+    "over25": 0.6315,
+    "under25": 0.3685,
+    "btts": 0.5938,
+    "btts_over25": 0.5042,
+    "dc_1x": 0.3972,
+    "dc_x2": 0.8011,
+    "dc_12": 0.8018
+   },
+   "top_scores": [
+    [
+     "1-2",
+     0.0984
+    ],
+    [
+     "1-1",
+     0.0896
+    ],
+    [
+     "0-2",
+     0.0868
+    ]
+   ],
+   "market": {
+    "home": 0.1796,
+    "draw": 0.2064,
+    "away": 0.6139,
+    "over25": 0.6406
+   },
+   "odds": {
+    "home": 4.89,
+    "draw": 4.3,
+    "away": 1.57,
+    "over25": 1.49,
+    "under25": 2.5
+   },
+   "team_matches": [
+    75,
+    113
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-29T13:36:51+00:00"
+  },
+  {
+   "id": "E0|2026-12-30|Aston Villa|Liverpool",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-30",
+   "kickoff": "2026-12-30T20:15:00+00:00",
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "expected_goals": [
+    1.7,
+    1.71
+   ],
+   "model_expected_goals": [
+    1.54,
+    1.5
+   ],
+   "rho": -0.1044,
+   "probabilities": {
+    "home": 0.3749,
+    "draw": 0.2463,
+    "away": 0.3788,
+    "over25": 0.6614,
+    "under25": 0.3386,
+    "btts": 0.6789,
+    "btts_over25": 0.5727,
+    "dc_1x": 0.6212,
+    "dc_x2": 0.6251,
+    "dc_12": 0.7537
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1063
+    ],
+    [
+     "1-2",
+     0.0821
+    ],
+    [
+     "2-1",
+     0.0817
+    ]
+   ],
+   "market": {
+    "home": 0.3746,
+    "draw": 0.2428,
+    "away": 0.3826,
+    "over25": 0.6747
+   },
+   "odds": {
+    "home": 2.52,
+    "draw": 3.79,
+    "away": 2.47,
+    "over25": 1.42,
+    "under25": 2.72
+   },
+   "team_matches": [
+    111,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-29T13:36:51+00:00"
+  },
+  {
+   "id": "E0|2026-12-30|Ipswich|Chelsea",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2026-12-30",
+   "kickoff": "2026-12-30T20:15:00+00:00",
+   "home": "Ipswich",
+   "away": "Chelsea",
+   "expected_goals": [
+    1.08,
+    2.0
+   ],
+   "model_expected_goals": [
+    1.32,
+    1.74
+   ],
+   "rho": -0.1044,
+   "probabilities": {
+    "home": 0.1892,
+    "draw": 0.2342,
+    "away": 0.5765,
+    "over25": 0.595,
+    "under25": 0.405,
+    "btts": 0.5818,
+    "btts_over25": 0.4723,
+    "dc_1x": 0.4235,
+    "dc_x2": 0.8108,
+    "dc_12": 0.7658
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1095
+    ],
+    [
+     "1-2",
+     0.0993
+    ],
+    [
+     "0-2",
+     0.0918
+    ]
+   ],
+   "market": {
+    "home": 0.1811,
+    "draw": 0.2173,
+    "away": 0.6016,
+    "over25": 0.5976
+   },
+   "odds": {
+    "home": 4.96,
+    "draw": 4.18,
+    "away": 1.61,
+    "over25": 1.59,
+    "under25": 2.27
+   },
+   "team_matches": [
+    55,
+    111
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-29T13:36:51+00:00"
+  },
+  {
+   "id": "P1|2026-12-30|Estoril|Alverca",
+   "league": "P1",
+   "league_name": "Portugal · Primeira Liga",
+   "date": "2026-12-30",
+   "kickoff": "2026-12-30T20:15:00+00:00",
+   "home": "Estoril",
+   "away": "Alverca",
+   "expected_goals": [
+    1.41,
+    1.34
+   ],
+   "model_expected_goals": [
+    1.5,
+    1.32
+   ],
+   "rho": 0.0329,
+   "probabilities": {
+    "home": 0.3921,
+    "draw": 0.2471,
+    "away": 0.3607,
+    "over25": 0.5194,
+    "under25": 0.4806,
+    "btts": 0.5547,
+    "btts_over25": 0.438,
+    "dc_1x": 0.6393,
+    "dc_x2": 0.6079,
+    "dc_12": 0.7529
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1167
+    ],
+    [
+     "1-0",
+     0.0939
+    ],
+    [
+     "0-1",
+     0.0895
+    ]
+   ],
+   "market": {
+    "home": 0.3736,
+    "draw": 0.2755,
+    "away": 0.3509,
+    "over25": 0.5164
+   },
+   "odds": {
+    "home": 2.5,
+    "draw": 3.32,
+    "away": 2.65,
+    "over25": 1.81,
+    "under25": 1.92
+   },
+   "team_matches": [
+    101,
+    49
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2026-12-29T13:36:51+00:00"
+  }
+ ],
  "picks": {
-  "btts_over25": [],
-  "over25": [],
-  "btts": [],
-  "double_chance": []
+  "btts_over25": [
+   {
+    "market": "btts_over25",
+    "match_id": "E0|2026-12-30|Aston Villa|Liverpool",
+    "league": "E0",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5727,
+    "fair_odds": 1.75,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC0|2026-12-30|Dundee United|Celtic",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Dundee United",
+    "away": "Celtic",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5626,
+    "fair_odds": 1.78,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC0|2026-12-30|St Johnstone|Hearts",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "St Johnstone",
+    "away": "Hearts",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5042,
+    "fair_odds": 1.98,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC0|2026-12-30|Kilmarnock|Falkirk",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Kilmarnock",
+    "away": "Falkirk",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4916,
+    "fair_odds": 2.03,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "E0|2026-12-30|Coventry|Brentford",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Coventry",
+    "away": "Brentford",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4881,
+    "fair_odds": 2.05,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "E0|2026-12-30|Crystal Palace|Bournemouth",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Crystal Palace",
+    "away": "Bournemouth",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4805,
+    "fair_odds": 2.08,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "E0|2026-12-30|Ipswich|Chelsea",
+    "league": "E0",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "home": "Ipswich",
+    "away": "Chelsea",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4723,
+    "fair_odds": 2.12,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC0|2026-12-30|Aberdeen|Motherwell",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Aberdeen",
+    "away": "Motherwell",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4654,
+    "fair_odds": 2.15,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC0|2026-12-30|Hibernian|St Mirren",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Hibernian",
+    "away": "St Mirren",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4467,
+    "fair_odds": 2.24,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "E0|2026-12-30|Man United|Sunderland",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Man United",
+    "away": "Sunderland",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4404,
+    "fair_odds": 2.27,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "P1|2026-12-30|Estoril|Alverca",
+    "league": "P1",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "home": "Estoril",
+    "away": "Alverca",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.438,
+    "fair_odds": 2.28,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "E0|2026-12-30|Newcastle|Nott'm Forest",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Newcastle",
+    "away": "Nott'm Forest",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4356,
+    "fair_odds": 2.3,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC0|2026-12-30|Rangers|Dundee",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Rangers",
+    "away": "Dundee",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4251,
+    "fair_odds": 2.35,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "over25": [
+   {
+    "market": "over25",
+    "match_id": "SC0|2026-12-30|Rangers|Dundee",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Rangers",
+    "away": "Dundee",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.7305,
+    "fair_odds": 1.37,
+    "market_odds": 1.3,
+    "edge": -0.0503,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC0|2026-12-30|Dundee United|Celtic",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Dundee United",
+    "away": "Celtic",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.7012,
+    "fair_odds": 1.43,
+    "market_odds": 1.34,
+    "edge": -0.0603,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E0|2026-12-30|Aston Villa|Liverpool",
+    "league": "E0",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6614,
+    "fair_odds": 1.51,
+    "market_odds": 1.42,
+    "edge": -0.0608,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC0|2026-12-30|St Johnstone|Hearts",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "St Johnstone",
+    "away": "Hearts",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6315,
+    "fair_odds": 1.58,
+    "market_odds": 1.49,
+    "edge": -0.059,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E0|2026-12-30|Coventry|Brentford",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Coventry",
+    "away": "Brentford",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5983,
+    "fair_odds": 1.67,
+    "market_odds": 1.57,
+    "edge": -0.0606,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E0|2026-12-30|Ipswich|Chelsea",
+    "league": "E0",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "home": "Ipswich",
+    "away": "Chelsea",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.595,
+    "fair_odds": 1.68,
+    "market_odds": 1.59,
+    "edge": -0.0539,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC0|2026-12-30|Kilmarnock|Falkirk",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Kilmarnock",
+    "away": "Falkirk",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5817,
+    "fair_odds": 1.72,
+    "market_odds": 1.62,
+    "edge": -0.0577,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E0|2026-12-30|Crystal Palace|Bournemouth",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Crystal Palace",
+    "away": "Bournemouth",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5737,
+    "fair_odds": 1.74,
+    "market_odds": 1.63,
+    "edge": -0.0648,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E0|2026-12-30|Man United|Sunderland",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Man United",
+    "away": "Sunderland",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5696,
+    "fair_odds": 1.76,
+    "market_odds": 1.64,
+    "edge": -0.0658,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC0|2026-12-30|Hibernian|St Mirren",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Hibernian",
+    "away": "St Mirren",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5637,
+    "fair_odds": 1.77,
+    "market_odds": 1.65,
+    "edge": -0.0699,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC0|2026-12-30|Aberdeen|Motherwell",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Aberdeen",
+    "away": "Motherwell",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5515,
+    "fair_odds": 1.81,
+    "market_odds": 1.67,
+    "edge": -0.0789,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E0|2026-12-30|Fulham|Arsenal",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5345,
+    "fair_odds": 1.87,
+    "market_odds": 1.72,
+    "edge": -0.0806,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E0|2026-12-30|Newcastle|Nott'm Forest",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Newcastle",
+    "away": "Nott'm Forest",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5246,
+    "fair_odds": 1.91,
+    "market_odds": 1.79,
+    "edge": -0.0609,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "P1|2026-12-30|Estoril|Alverca",
+    "league": "P1",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "home": "Estoril",
+    "away": "Alverca",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5194,
+    "fair_odds": 1.93,
+    "market_odds": 1.81,
+    "edge": -0.0598,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "btts": [
+   {
+    "market": "btts",
+    "match_id": "E0|2026-12-30|Aston Villa|Liverpool",
+    "league": "E0",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6789,
+    "fair_odds": 1.47,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC0|2026-12-30|Dundee United|Celtic",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Dundee United",
+    "away": "Celtic",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6383,
+    "fair_odds": 1.57,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E0|2026-12-30|Crystal Palace|Bournemouth",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Crystal Palace",
+    "away": "Bournemouth",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6021,
+    "fair_odds": 1.66,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E0|2026-12-30|Coventry|Brentford",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Coventry",
+    "away": "Brentford",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6008,
+    "fair_odds": 1.66,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC0|2026-12-30|Kilmarnock|Falkirk",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Kilmarnock",
+    "away": "Falkirk",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5978,
+    "fair_odds": 1.67,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC0|2026-12-30|St Johnstone|Hearts",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "St Johnstone",
+    "away": "Hearts",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5938,
+    "fair_odds": 1.68,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E0|2026-12-30|Ipswich|Chelsea",
+    "league": "E0",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "home": "Ipswich",
+    "away": "Chelsea",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5818,
+    "fair_odds": 1.72,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC0|2026-12-30|Aberdeen|Motherwell",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Aberdeen",
+    "away": "Motherwell",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5767,
+    "fair_odds": 1.73,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E0|2026-12-30|Newcastle|Nott'm Forest",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Newcastle",
+    "away": "Nott'm Forest",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5655,
+    "fair_odds": 1.77,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "P1|2026-12-30|Estoril|Alverca",
+    "league": "P1",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "home": "Estoril",
+    "away": "Alverca",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5547,
+    "fair_odds": 1.8,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E0|2026-12-30|Man United|Sunderland",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Man United",
+    "away": "Sunderland",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5515,
+    "fair_odds": 1.81,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC0|2026-12-30|Hibernian|St Mirren",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Hibernian",
+    "away": "St Mirren",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5478,
+    "fair_odds": 1.83,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E0|2026-12-30|Fulham|Arsenal",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5013,
+    "fair_odds": 1.99,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "double_chance": [
+   {
+    "market": "double_chance",
+    "match_id": "SC0|2026-12-30|Rangers|Dundee",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Rangers",
+    "away": "Dundee",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.9474,
+    "fair_odds": 1.06,
+    "market_odds": 1.0,
+    "edge": -0.0572,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E0|2026-12-30|Fulham|Arsenal",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "selection": "X2",
+    "tier": "strong",
+    "probability": 0.8574,
+    "fair_odds": 1.17,
+    "market_odds": 1.1,
+    "edge": -0.0574,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E0|2026-12-30|Man United|Sunderland",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Man United",
+    "away": "Sunderland",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8282,
+    "fair_odds": 1.21,
+    "market_odds": 1.14,
+    "edge": -0.057,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC0|2026-12-30|Dundee United|Celtic",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Dundee United",
+    "away": "Celtic",
+    "selection": "12",
+    "tier": "strong",
+    "probability": 0.8204,
+    "fair_odds": 1.22,
+    "market_odds": 1.17,
+    "edge": -0.0424,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E0|2026-12-30|Ipswich|Chelsea",
+    "league": "E0",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "home": "Ipswich",
+    "away": "Chelsea",
+    "selection": "X2",
+    "tier": "strong",
+    "probability": 0.8108,
+    "fair_odds": 1.23,
+    "market_odds": 1.16,
+    "edge": -0.0577,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC0|2026-12-30|St Johnstone|Hearts",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "St Johnstone",
+    "away": "Hearts",
+    "selection": "12",
+    "tier": "strong",
+    "probability": 0.8018,
+    "fair_odds": 1.25,
+    "market_odds": 1.19,
+    "edge": -0.0471,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC0|2026-12-30|Hibernian|St Mirren",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Hibernian",
+    "away": "St Mirren",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7907,
+    "fair_odds": 1.26,
+    "market_odds": 1.17,
+    "edge": -0.074,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E0|2026-12-30|Coventry|Brentford",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Coventry",
+    "away": "Brentford",
+    "selection": "X2",
+    "tier": "extra",
+    "probability": 0.78,
+    "fair_odds": 1.28,
+    "market_odds": 1.21,
+    "edge": -0.0555,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC0|2026-12-30|Kilmarnock|Falkirk",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Kilmarnock",
+    "away": "Falkirk",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7688,
+    "fair_odds": 1.3,
+    "market_odds": 1.25,
+    "edge": -0.0375,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC0|2026-12-30|Aberdeen|Motherwell",
+    "league": "SC0",
+    "kickoff": "2026-12-30T19:45:00+00:00",
+    "home": "Aberdeen",
+    "away": "Motherwell",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7615,
+    "fair_odds": 1.31,
+    "market_odds": 1.26,
+    "edge": -0.0425,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E0|2026-12-30|Aston Villa|Liverpool",
+    "league": "E0",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7537,
+    "fair_odds": 1.33,
+    "market_odds": 1.25,
+    "edge": -0.0599,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "P1|2026-12-30|Estoril|Alverca",
+    "league": "P1",
+    "kickoff": "2026-12-30T20:15:00+00:00",
+    "home": "Estoril",
+    "away": "Alverca",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7529,
+    "fair_odds": 1.33,
+    "market_odds": 1.29,
+    "edge": -0.0315,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E0|2026-12-30|Crystal Palace|Bournemouth",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Crystal Palace",
+    "away": "Bournemouth",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7394,
+    "fair_odds": 1.35,
+    "market_odds": 1.26,
+    "edge": -0.0688,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E0|2026-12-30|Newcastle|Nott'm Forest",
+    "league": "E0",
+    "kickoff": "2026-12-30T19:30:00+00:00",
+    "home": "Newcastle",
+    "away": "Nott'm Forest",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.727,
+    "fair_odds": 1.38,
+    "market_odds": 1.28,
+    "edge": -0.0667,
+    "published_at": "2026-12-29T13:36:51+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ]
  },
  "notified": []
 }
