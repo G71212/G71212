@@ -8551,7 +8551,7 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-18T21:09:33+00:00",
-    "status": "pending",
+    "status": "void",
     "result": null
    },
    {
@@ -9110,7 +9110,7 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-18T21:09:33+00:00",
-    "status": "pending",
+    "status": "void",
     "result": null
    }
   ],
@@ -9349,7 +9349,7 @@
     "market_odds": null,
     "edge": null,
     "published_at": "2026-12-18T21:09:33+00:00",
-    "status": "pending",
+    "status": "void",
     "result": null
    },
    {
