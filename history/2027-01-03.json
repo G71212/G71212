@@ -1,0 +1,2650 @@
+{
+ "date": "2027-01-03",
+ "created_at": "2027-01-01T02:07:20+00:00",
+ "updated_at": "2027-01-01T02:07:20+00:00",
+ "fixtures": [
+  {
+   "id": "I1|2027-01-03|Inter|Sassuolo",
+   "league": "I1",
+   "league_name": "Italy · Serie A",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T11:30:00+00:00",
+   "home": "Inter",
+   "away": "Sassuolo",
+   "expected_goals": [
+    2.94,
+    0.89
+   ],
+   "model_expected_goals": [
+    2.53,
+    1.07
+   ],
+   "rho": 0.0126,
+   "probabilities": {
+    "home": 0.7887,
+    "draw": 0.1271,
+    "away": 0.0842,
+    "over25": 0.7361,
+    "under25": 0.2639,
+    "btts": 0.5581,
+    "btts_over25": 0.502,
+    "dc_1x": 0.9158,
+    "dc_x2": 0.2113,
+    "dc_12": 0.8729
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.0937
+    ],
+    [
+     "3-0",
+     0.0918
+    ],
+    [
+     "2-1",
+     0.0835
+    ]
+   ],
+   "market": {
+    "home": 0.8033,
+    "draw": 0.1213,
+    "away": 0.0754,
+    "over25": 0.744
+   },
+   "odds": {
+    "home": 1.22,
+    "draw": 6.79,
+    "away": 10.45,
+    "over25": 1.3,
+    "under25": 3.35
+   },
+   "team_matches": [
+    112,
+    74
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "SC0|2027-01-03|Rangers|Celtic",
+   "league": "SC0",
+   "league_name": "Scotland · Premiership",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T12:00:00+00:00",
+   "home": "Rangers",
+   "away": "Celtic",
+   "expected_goals": [
+    1.94,
+    1.26
+   ],
+   "model_expected_goals": [
+    1.72,
+    1.56
+   ],
+   "rho": 0.0199,
+   "probabilities": {
+    "home": 0.5352,
+    "draw": 0.2167,
+    "away": 0.2481,
+    "over25": 0.6191,
+    "under25": 0.3809,
+    "btts": 0.6103,
+    "btts_over25": 0.5125,
+    "dc_1x": 0.7519,
+    "dc_x2": 0.4648,
+    "dc_12": 0.7833
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.0978
+    ],
+    [
+     "2-1",
+     0.0967
+    ],
+    [
+     "1-0",
+     0.0814
+    ]
+   ],
+   "market": {
+    "home": 0.5468,
+    "draw": 0.2297,
+    "away": 0.2235,
+    "over25": 0.6179
+   },
+   "odds": {
+    "home": 1.75,
+    "draw": 3.91,
+    "away": 4.01,
+    "over25": 1.54,
+    "under25": 2.37
+   },
+   "team_matches": [
+    114,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "SP1|2027-01-03|Villarreal|Sevilla",
+   "league": "SP1",
+   "league_name": "Spain · La Liga",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T13:00:00+00:00",
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "expected_goals": [
+    1.87,
+    1.24
+   ],
+   "model_expected_goals": [
+    1.97,
+    1.1
+   ],
+   "rho": -0.0374,
+   "probabilities": {
+    "home": 0.518,
+    "draw": 0.2334,
+    "away": 0.2486,
+    "over25": 0.6016,
+    "under25": 0.3984,
+    "btts": 0.6053,
+    "btts_over25": 0.4982,
+    "dc_1x": 0.7514,
+    "dc_x2": 0.482,
+    "dc_12": 0.7666
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1071
+    ],
+    [
+     "2-1",
+     0.0967
+    ],
+    [
+     "1-0",
+     0.0794
+    ]
+   ],
+   "market": {
+    "home": 0.5045,
+    "draw": 0.2424,
+    "away": 0.2531,
+    "over25": 0.604
+   },
+   "odds": {
+    "home": 1.9,
+    "draw": 3.78,
+    "away": 3.63,
+    "over25": 1.57,
+    "under25": 2.29
+   },
+   "team_matches": [
+    112,
+    113
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "SP2|2027-01-03|Cordoba|Andorra",
+   "league": "SP2",
+   "league_name": "Spain · Segunda División",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T13:00:00+00:00",
+   "home": "Cordoba",
+   "away": "Andorra",
+   "expected_goals": [
+    1.92,
+    1.29
+   ],
+   "model_expected_goals": [
+    1.72,
+    1.32
+   ],
+   "rho": -0.0201,
+   "probabilities": {
+    "home": 0.5183,
+    "draw": 0.2264,
+    "away": 0.2553,
+    "over25": 0.6219,
+    "under25": 0.3781,
+    "btts": 0.6206,
+    "btts_over25": 0.5185,
+    "dc_1x": 0.7447,
+    "dc_x2": 0.4817,
+    "dc_12": 0.7736
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1021
+    ],
+    [
+     "2-1",
+     0.0959
+    ],
+    [
+     "1-0",
+     0.0754
+    ]
+   ],
+   "market": {
+    "home": 0.5195,
+    "draw": 0.2399,
+    "away": 0.2406,
+    "over25": 0.6287
+   },
+   "odds": {
+    "home": 1.82,
+    "draw": 3.69,
+    "away": 3.68,
+    "over25": 1.51,
+    "under25": 2.41
+   },
+   "team_matches": [
+    103,
+    82
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "E0|2027-01-03|Chelsea|Newcastle",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T14:00:00+00:00",
+   "home": "Chelsea",
+   "away": "Newcastle",
+   "expected_goals": [
+    1.94,
+    1.23
+   ],
+   "model_expected_goals": [
+    1.7,
+    1.37
+   ],
+   "rho": -0.1129,
+   "probabilities": {
+    "home": 0.5277,
+    "draw": 0.2431,
+    "away": 0.2292,
+    "over25": 0.614,
+    "under25": 0.386,
+    "btts": 0.6175,
+    "btts_over25": 0.506,
+    "dc_1x": 0.7708,
+    "dc_x2": 0.4723,
+    "dc_12": 0.7569
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1115
+    ],
+    [
+     "2-1",
+     0.0972
+    ],
+    [
+     "2-0",
+     0.079
+    ]
+   ],
+   "market": {
+    "home": 0.5475,
+    "draw": 0.2307,
+    "away": 0.2218,
+    "over25": 0.6187
+   },
+   "odds": {
+    "home": 1.76,
+    "draw": 3.96,
+    "away": 4.11,
+    "over25": 1.54,
+    "under25": 2.38
+   },
+   "team_matches": [
+    112,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "F1|2027-01-03|Le Mans|Lyon",
+   "league": "F1",
+   "league_name": "France · Ligue 1",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T14:00:00+00:00",
+   "home": "Le Mans",
+   "away": "Lyon",
+   "expected_goals": [
+    1.09,
+    1.59
+   ],
+   "model_expected_goals": [
+    1.23,
+    1.58
+   ],
+   "rho": -0.0061,
+   "probabilities": {
+    "home": 0.2602,
+    "draw": 0.2516,
+    "away": 0.4882,
+    "over25": 0.5007,
+    "under25": 0.4993,
+    "btts": 0.5287,
+    "btts_over25": 0.409,
+    "dc_1x": 0.5118,
+    "dc_x2": 0.7398,
+    "dc_12": 0.7484
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1197
+    ],
+    [
+     "0-1",
+     0.1084
+    ],
+    [
+     "1-2",
+     0.0944
+    ]
+   ],
+   "market": {
+    "home": 0.2472,
+    "draw": 0.2655,
+    "away": 0.4873,
+    "over25": 0.4955
+   },
+   "odds": {
+    "home": 3.7,
+    "draw": 3.46,
+    "away": 1.96,
+    "over25": 1.88,
+    "under25": 1.85
+   },
+   "team_matches": [
+    14,
+    99
+   ],
+   "flags": [
+    "Le Mans new to league"
+   ],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "I1|2027-01-03|Como|Lecce",
+   "league": "I1",
+   "league_name": "Italy · Serie A",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T14:00:00+00:00",
+   "home": "Como",
+   "away": "Lecce",
+   "expected_goals": [
+    2.48,
+    0.74
+   ],
+   "model_expected_goals": [
+    1.72,
+    0.81
+   ],
+   "rho": 0.0126,
+   "probabilities": {
+    "home": 0.7557,
+    "draw": 0.1526,
+    "away": 0.0917,
+    "over25": 0.6252,
+    "under25": 0.3748,
+    "btts": 0.479,
+    "btts_over25": 0.4067,
+    "dc_1x": 0.9083,
+    "dc_x2": 0.2443,
+    "dc_12": 0.8474
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1226
+    ],
+    [
+     "3-0",
+     0.1015
+    ],
+    [
+     "1-0",
+     0.0997
+    ]
+   ],
+   "market": {
+    "home": 0.7828,
+    "draw": 0.1375,
+    "away": 0.0797,
+    "over25": 0.6562
+   },
+   "odds": {
+    "home": 1.25,
+    "draw": 6.1,
+    "away": 10.03,
+    "over25": 1.46,
+    "under25": 2.61
+   },
+   "team_matches": [
+    92,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "I1|2027-01-03|Udinese|Atalanta",
+   "league": "I1",
+   "league_name": "Italy · Serie A",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T14:00:00+00:00",
+   "home": "Udinese",
+   "away": "Atalanta",
+   "expected_goals": [
+    1.3,
+    1.71
+   ],
+   "model_expected_goals": [
+    1.2,
+    1.6
+   ],
+   "rho": 0.0126,
+   "probabilities": {
+    "home": 0.2922,
+    "draw": 0.2343,
+    "away": 0.4735,
+    "over25": 0.5787,
+    "under25": 0.4213,
+    "btts": 0.594,
+    "btts_over25": 0.4858,
+    "dc_1x": 0.5265,
+    "dc_x2": 0.7078,
+    "dc_12": 0.7657
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1082
+    ],
+    [
+     "1-2",
+     0.0938
+    ],
+    [
+     "0-1",
+     0.0859
+    ]
+   ],
+   "market": {
+    "home": 0.282,
+    "draw": 0.2541,
+    "away": 0.4639,
+    "over25": 0.5873
+   },
+   "odds": {
+    "home": 3.29,
+    "draw": 3.63,
+    "away": 2.06,
+    "over25": 1.62,
+    "under25": 2.23
+   },
+   "team_matches": [
+    112,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "SC0|2027-01-03|St Mirren|Aberdeen",
+   "league": "SC0",
+   "league_name": "Scotland · Premiership",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T14:30:00+00:00",
+   "home": "St Mirren",
+   "away": "Aberdeen",
+   "expected_goals": [
+    1.49,
+    1.37
+   ],
+   "model_expected_goals": [
+    1.39,
+    1.21
+   ],
+   "rho": 0.0199,
+   "probabilities": {
+    "home": 0.4049,
+    "draw": 0.2445,
+    "away": 0.3506,
+    "over25": 0.5452,
+    "under25": 0.4548,
+    "btts": 0.5758,
+    "btts_over25": 0.4613,
+    "dc_1x": 0.6494,
+    "dc_x2": 0.5951,
+    "dc_12": 0.7555
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1145
+    ],
+    [
+     "1-0",
+     0.0876
+    ],
+    [
+     "2-1",
+     0.0871
+    ]
+   ],
+   "market": {
+    "home": 0.3903,
+    "draw": 0.2685,
+    "away": 0.3412,
+    "over25": 0.5564
+   },
+   "odds": {
+    "home": 2.4,
+    "draw": 3.4,
+    "away": 2.72,
+    "over25": 1.69,
+    "under25": 2.07
+   },
+   "team_matches": [
+    113,
+    117
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "SP1|2027-01-03|Real Madrid|Getafe",
+   "league": "SP1",
+   "league_name": "Spain · La Liga",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T15:15:00+00:00",
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "expected_goals": [
+    3.16,
+    0.49
+   ],
+   "model_expected_goals": [
+    2.0,
+    0.69
+   ],
+   "rho": -0.0374,
+   "probabilities": {
+    "home": 0.882,
+    "draw": 0.088,
+    "away": 0.03,
+    "over25": 0.7058,
+    "under25": 0.2942,
+    "btts": 0.3729,
+    "btts_over25": 0.331,
+    "dc_1x": 0.97,
+    "dc_x2": 0.118,
+    "dc_12": 0.912
+   },
+   "top_scores": [
+    [
+     "3-0",
+     0.1366
+    ],
+    [
+     "2-0",
+     0.1298
+    ],
+    [
+     "4-0",
+     0.1078
+    ]
+   ],
+   "market": {
+    "home": 0.9134,
+    "draw": 0.0579,
+    "away": 0.0287,
+    "over25": 0.7443
+   },
+   "odds": {
+    "home": 1.08,
+    "draw": 11.25,
+    "away": 20.44,
+    "over25": 1.3,
+    "under25": 3.36
+   },
+   "team_matches": [
+    113,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "SP2|2027-01-03|Cadiz|Albacete",
+   "league": "SP2",
+   "league_name": "Spain · Segunda División",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T15:15:00+00:00",
+   "home": "Cadiz",
+   "away": "Albacete",
+   "expected_goals": [
+    1.39,
+    1.33
+   ],
+   "model_expected_goals": [
+    1.38,
+    1.2
+   ],
+   "rho": -0.0201,
+   "probabilities": {
+    "home": 0.3817,
+    "draw": 0.2618,
+    "away": 0.3565,
+    "over25": 0.5115,
+    "under25": 0.4885,
+    "btts": 0.555,
+    "btts_over25": 0.4308,
+    "dc_1x": 0.6435,
+    "dc_x2": 0.6183,
+    "dc_12": 0.7382
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1242
+    ],
+    [
+     "1-0",
+     0.0889
+    ],
+    [
+     "0-1",
+     0.0853
+    ]
+   ],
+   "market": {
+    "home": 0.3697,
+    "draw": 0.2746,
+    "away": 0.3557,
+    "over25": 0.518
+   },
+   "odds": {
+    "home": 2.49,
+    "draw": 3.27,
+    "away": 2.58,
+    "over25": 1.8,
+    "under25": 1.92
+   },
+   "team_matches": [
+    103,
+    124
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "P1|2027-01-03|Moreirense|Academico Viseu",
+   "league": "P1",
+   "league_name": "Portugal · Primeira Liga",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T15:30:00+00:00",
+   "home": "Moreirense",
+   "away": "Academico Viseu",
+   "expected_goals": [
+    1.31,
+    1.23
+   ],
+   "model_expected_goals": [
+    1.49,
+    1.17
+   ],
+   "rho": 0.0278,
+   "probabilities": {
+    "home": 0.3891,
+    "draw": 0.2603,
+    "away": 0.3506,
+    "over25": 0.466,
+    "under25": 0.534,
+    "btts": 0.5129,
+    "btts_over25": 0.3893,
+    "dc_1x": 0.6494,
+    "dc_x2": 0.6109,
+    "dc_12": 0.7397
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1236
+    ],
+    [
+     "1-0",
+     0.107
+    ],
+    [
+     "0-1",
+     0.1006
+    ]
+   ],
+   "market": {
+    "home": 0.3662,
+    "draw": 0.288,
+    "away": 0.3458,
+    "over25": 0.4612
+   },
+   "odds": {
+    "home": 2.55,
+    "draw": 3.19,
+    "away": 2.69,
+    "over25": 2.0,
+    "under25": 1.74
+   },
+   "team_matches": [
+    102,
+    15
+   ],
+   "flags": [
+    "Academico Viseu new to league"
+   ],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "F1|2027-01-03|Lille|Strasbourg",
+   "league": "F1",
+   "league_name": "France · Ligue 1",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T16:15:00+00:00",
+   "home": "Lille",
+   "away": "Strasbourg",
+   "expected_goals": [
+    1.63,
+    1.07
+   ],
+   "model_expected_goals": [
+    1.57,
+    1.18
+   ],
+   "rho": -0.0061,
+   "probabilities": {
+    "home": 0.5012,
+    "draw": 0.2484,
+    "away": 0.2504,
+    "over25": 0.5063,
+    "under25": 0.4937,
+    "btts": 0.5295,
+    "btts_over25": 0.4114,
+    "dc_1x": 0.7496,
+    "dc_x2": 0.4988,
+    "dc_12": 0.7516
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1181
+    ],
+    [
+     "1-0",
+     0.1086
+    ],
+    [
+     "2-1",
+     0.0954
+    ]
+   ],
+   "market": {
+    "home": 0.5004,
+    "draw": 0.2626,
+    "away": 0.237,
+    "over25": 0.5045
+   },
+   "odds": {
+    "home": 1.91,
+    "draw": 3.49,
+    "away": 3.84,
+    "over25": 1.85,
+    "under25": 1.88
+   },
+   "team_matches": [
+    99,
+    99
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "F1|2027-01-03|Paris FC|Le Havre",
+   "league": "F1",
+   "league_name": "France · Ligue 1",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T16:15:00+00:00",
+   "home": "Paris FC",
+   "away": "Le Havre",
+   "expected_goals": [
+    2.32,
+    0.83
+   ],
+   "model_expected_goals": [
+    1.74,
+    1.0
+   ],
+   "rho": -0.0061,
+   "probabilities": {
+    "home": 0.707,
+    "draw": 0.176,
+    "away": 0.117,
+    "over25": 0.6082,
+    "under25": 0.3918,
+    "btts": 0.508,
+    "btts_over25": 0.4248,
+    "dc_1x": 0.883,
+    "dc_x2": 0.293,
+    "dc_12": 0.824
+   },
+   "top_scores": [
+    [
+     "2-0",
+     0.1156
+    ],
+    [
+     "1-0",
+     0.0994
+    ],
+    [
+     "2-1",
+     0.0957
+    ]
+   ],
+   "market": {
+    "home": 0.7328,
+    "draw": 0.1651,
+    "away": 0.1021,
+    "over25": 0.6276
+   },
+   "odds": {
+    "home": 1.33,
+    "draw": 5.22,
+    "away": 8.11,
+    "over25": 1.52,
+    "under25": 2.43
+   },
+   "team_matches": [
+    48,
+    99
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "E0|2027-01-03|Man City|Tottenham",
+   "league": "E0",
+   "league_name": "England · Premier League",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T16:30:00+00:00",
+   "home": "Man City",
+   "away": "Tottenham",
+   "expected_goals": [
+    2.04,
+    1.1
+   ],
+   "model_expected_goals": [
+    1.93,
+    1.03
+   ],
+   "rho": -0.1129,
+   "probabilities": {
+    "home": 0.5779,
+    "draw": 0.233,
+    "away": 0.1891,
+    "over25": 0.6074,
+    "under25": 0.3926,
+    "btts": 0.5921,
+    "btts_over25": 0.4838,
+    "dc_1x": 0.8109,
+    "dc_x2": 0.4221,
+    "dc_12": 0.767
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1083
+    ],
+    [
+     "2-1",
+     0.099
+    ],
+    [
+     "2-0",
+     0.0897
+    ]
+   ],
+   "market": {
+    "home": 0.5853,
+    "draw": 0.2188,
+    "away": 0.1959,
+    "over25": 0.6146
+   },
+   "odds": {
+    "home": 1.65,
+    "draw": 4.14,
+    "away": 4.59,
+    "over25": 1.55,
+    "under25": 2.36
+   },
+   "team_matches": [
+    113,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "I1|2027-01-03|Parma|Napoli",
+   "league": "I1",
+   "league_name": "Italy · Serie A",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T17:00:00+00:00",
+   "home": "Parma",
+   "away": "Napoli",
+   "expected_goals": [
+    0.81,
+    2.1
+   ],
+   "model_expected_goals": [
+    0.91,
+    1.49
+   ],
+   "rho": 0.0126,
+   "probabilities": {
+    "home": 0.1343,
+    "draw": 0.1923,
+    "away": 0.6734,
+    "over25": 0.557,
+    "under25": 0.443,
+    "btts": 0.4864,
+    "btts_over25": 0.395,
+    "dc_1x": 0.3266,
+    "dc_x2": 0.8657,
+    "dc_12": 0.8077
+   },
+   "top_scores": [
+    [
+     "0-2",
+     0.12
+    ],
+    [
+     "0-1",
+     0.1153
+    ],
+    [
+     "1-2",
+     0.0973
+    ]
+   ],
+   "market": {
+    "home": 0.1174,
+    "draw": 0.1827,
+    "away": 0.6999,
+    "over25": 0.5832
+   },
+   "odds": {
+    "home": 7.22,
+    "draw": 4.8,
+    "away": 1.39,
+    "over25": 1.63,
+    "under25": 2.21
+   },
+   "team_matches": [
+    92,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "SP1|2027-01-03|Malaga|Elche",
+   "league": "SP1",
+   "league_name": "Spain · La Liga",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T17:30:00+00:00",
+   "home": "Malaga",
+   "away": "Elche",
+   "expected_goals": [
+    1.46,
+    1.44
+   ],
+   "model_expected_goals": [
+    1.33,
+    1.5
+   ],
+   "rho": -0.0374,
+   "probabilities": {
+    "home": 0.3762,
+    "draw": 0.2563,
+    "away": 0.3675,
+    "over25": 0.5544,
+    "under25": 0.4456,
+    "btts": 0.5905,
+    "btts_over25": 0.4705,
+    "dc_1x": 0.6325,
+    "dc_x2": 0.6238,
+    "dc_12": 0.7437
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.12
+    ],
+    [
+     "2-1",
+     0.0844
+    ],
+    [
+     "1-2",
+     0.0833
+    ]
+   ],
+   "market": {
+    "home": 0.3799,
+    "draw": 0.2648,
+    "away": 0.3554,
+    "over25": 0.5575
+   },
+   "odds": {
+    "home": 2.48,
+    "draw": 3.48,
+    "away": 2.64,
+    "over25": 1.69,
+    "under25": 2.08
+   },
+   "team_matches": [
+    17,
+    55
+   ],
+   "flags": [
+    "Malaga new to league"
+   ],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "SP1|2027-01-03|Santander|Ath Bilbao",
+   "league": "SP1",
+   "league_name": "Spain · La Liga",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T17:30:00+00:00",
+   "home": "Santander",
+   "away": "Ath Bilbao",
+   "expected_goals": [
+    1.29,
+    2.1
+   ],
+   "model_expected_goals": [
+    1.3,
+    1.69
+   ],
+   "rho": -0.0374,
+   "probabilities": {
+    "home": 0.2279,
+    "draw": 0.2161,
+    "away": 0.556,
+    "over25": 0.6577,
+    "under25": 0.3423,
+    "btts": 0.6392,
+    "btts_over25": 0.5443,
+    "dc_1x": 0.444,
+    "dc_x2": 0.7721,
+    "dc_12": 0.7839
+   },
+   "top_scores": [
+    [
+     "1-2",
+     0.0959
+    ],
+    [
+     "1-1",
+     0.0949
+    ],
+    [
+     "0-2",
+     0.0743
+    ]
+   ],
+   "market": {
+    "home": 0.2141,
+    "draw": 0.2152,
+    "away": 0.5707,
+    "over25": 0.673
+   },
+   "odds": {
+    "home": 4.23,
+    "draw": 4.21,
+    "away": 1.69,
+    "over25": 1.42,
+    "under25": 2.69
+   },
+   "team_matches": [
+    17,
+    113
+   ],
+   "flags": [
+    "Santander new to league"
+   ],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "SP2|2027-01-03|Las Palmas|Tenerife",
+   "league": "SP2",
+   "league_name": "Spain · Segunda División",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T17:30:00+00:00",
+   "home": "Las Palmas",
+   "away": "Tenerife",
+   "expected_goals": [
+    1.45,
+    1.0
+   ],
+   "model_expected_goals": [
+    1.42,
+    0.9
+   ],
+   "rho": -0.0201,
+   "probabilities": {
+    "home": 0.4717,
+    "draw": 0.27,
+    "away": 0.2583,
+    "over25": 0.4429,
+    "under25": 0.5571,
+    "btts": 0.4862,
+    "btts_over25": 0.3585,
+    "dc_1x": 0.7417,
+    "dc_x2": 0.5283,
+    "dc_12": 0.73
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1277
+    ],
+    [
+     "1-0",
+     0.1226
+    ],
+    [
+     "2-1",
+     0.0906
+    ]
+   ],
+   "market": {
+    "home": 0.4635,
+    "draw": 0.2793,
+    "away": 0.2573,
+    "over25": 0.449
+   },
+   "odds": {
+    "home": 2.02,
+    "draw": 3.21,
+    "away": 3.46,
+    "over25": 2.04,
+    "under25": 1.7
+   },
+   "team_matches": [
+    61,
+    82
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "SP2|2027-01-03|Oviedo|Castellon",
+   "league": "SP2",
+   "league_name": "Spain · Segunda División",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T17:30:00+00:00",
+   "home": "Oviedo",
+   "away": "Castellon",
+   "expected_goals": [
+    1.07,
+    1.55
+   ],
+   "model_expected_goals": [
+    1.29,
+    1.31
+   ],
+   "rho": -0.0201,
+   "probabilities": {
+    "home": 0.2617,
+    "draw": 0.2591,
+    "away": 0.4793,
+    "over25": 0.4866,
+    "under25": 0.5134,
+    "btts": 0.5206,
+    "btts_over25": 0.3973,
+    "dc_1x": 0.5207,
+    "dc_x2": 0.7383,
+    "dc_12": 0.7409
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1233
+    ],
+    [
+     "0-1",
+     0.1101
+    ],
+    [
+     "1-2",
+     0.0934
+    ]
+   ],
+   "market": {
+    "home": 0.2417,
+    "draw": 0.2629,
+    "away": 0.4954,
+    "over25": 0.4894
+   },
+   "odds": {
+    "home": 3.66,
+    "draw": 3.39,
+    "away": 1.9,
+    "over25": 1.89,
+    "under25": 1.82
+   },
+   "team_matches": [
+    82,
+    103
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "F1|2027-01-03|Lens|Paris SG",
+   "league": "F1",
+   "league_name": "France · Ligue 1",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T19:45:00+00:00",
+   "home": "Lens",
+   "away": "Paris SG",
+   "expected_goals": [
+    1.24,
+    2.17
+   ],
+   "model_expected_goals": [
+    1.39,
+    1.63
+   ],
+   "rho": -0.0061,
+   "probabilities": {
+    "home": 0.2095,
+    "draw": 0.2038,
+    "away": 0.5868,
+    "over25": 0.6619,
+    "under25": 0.3381,
+    "btts": 0.6291,
+    "btts_over25": 0.5397,
+    "dc_1x": 0.4132,
+    "dc_x2": 0.7905,
+    "dc_12": 0.7962
+   },
+   "top_scores": [
+    [
+     "1-2",
+     0.0965
+    ],
+    [
+     "1-1",
+     0.0894
+    ],
+    [
+     "0-2",
+     0.0781
+    ]
+   ],
+   "market": {
+    "home": 0.1866,
+    "draw": 0.2026,
+    "away": 0.6108,
+    "over25": 0.6784
+   },
+   "odds": {
+    "home": 4.75,
+    "draw": 4.4,
+    "away": 1.58,
+    "over25": 1.41,
+    "under25": 2.73
+   },
+   "team_matches": [
+    99,
+    99
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "I1|2027-01-03|Bologna|Juventus",
+   "league": "I1",
+   "league_name": "Italy · Serie A",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T19:45:00+00:00",
+   "home": "Bologna",
+   "away": "Juventus",
+   "expected_goals": [
+    0.99,
+    1.45
+   ],
+   "model_expected_goals": [
+    1.18,
+    1.32
+   ],
+   "rho": 0.0126,
+   "probabilities": {
+    "home": 0.2593,
+    "draw": 0.2614,
+    "away": 0.4793,
+    "over25": 0.4425,
+    "under25": 0.5575,
+    "btts": 0.4809,
+    "btts_over25": 0.3575,
+    "dc_1x": 0.5207,
+    "dc_x2": 0.7407,
+    "dc_12": 0.7386
+   },
+   "top_scores": [
+    [
+     "0-1",
+     0.1274
+    ],
+    [
+     "1-1",
+     0.1234
+    ],
+    [
+     "0-2",
+     0.0915
+    ]
+   ],
+   "market": {
+    "home": 0.24,
+    "draw": 0.2742,
+    "away": 0.4858,
+    "over25": 0.4413
+   },
+   "odds": {
+    "home": 3.82,
+    "draw": 3.37,
+    "away": 1.97,
+    "over25": 2.09,
+    "under25": 1.69
+   },
+   "team_matches": [
+    112,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "SP1|2027-01-03|Celta|La Coruna",
+   "league": "SP1",
+   "league_name": "Spain · La Liga",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T20:00:00+00:00",
+   "home": "Celta",
+   "away": "La Coruna",
+   "expected_goals": [
+    1.58,
+    0.97
+   ],
+   "model_expected_goals": [
+    1.72,
+    0.97
+   ],
+   "rho": -0.0374,
+   "probabilities": {
+    "home": 0.5109,
+    "draw": 0.2612,
+    "away": 0.2279,
+    "over25": 0.4691,
+    "under25": 0.5309,
+    "btts": 0.4978,
+    "btts_over25": 0.3736,
+    "dc_1x": 0.7721,
+    "dc_x2": 0.4891,
+    "dc_12": 0.7388
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1242
+    ],
+    [
+     "1-0",
+     0.1188
+    ],
+    [
+     "2-0",
+     0.0974
+    ]
+   ],
+   "market": {
+    "home": 0.5035,
+    "draw": 0.2669,
+    "away": 0.2296,
+    "over25": 0.463
+   },
+   "odds": {
+    "home": 1.9,
+    "draw": 3.44,
+    "away": 3.96,
+    "over25": 2.0,
+    "under25": 1.75
+   },
+   "team_matches": [
+    112,
+    17
+   ],
+   "flags": [
+    "La Coruna new to league"
+   ],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "SP2|2027-01-03|Mallorca|Sp Gijon",
+   "league": "SP2",
+   "league_name": "Spain · Segunda División",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T20:00:00+00:00",
+   "home": "Mallorca",
+   "away": "Sp Gijon",
+   "expected_goals": [
+    1.55,
+    0.86
+   ],
+   "model_expected_goals": [
+    1.45,
+    0.91
+   ],
+   "rho": -0.0201,
+   "probabilities": {
+    "home": 0.5336,
+    "draw": 0.2602,
+    "away": 0.2062,
+    "over25": 0.4346,
+    "under25": 0.5654,
+    "btts": 0.4582,
+    "btts_over25": 0.3362,
+    "dc_1x": 0.7938,
+    "dc_x2": 0.4664,
+    "dc_12": 0.7398
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1362
+    ],
+    [
+     "1-1",
+     0.122
+    ],
+    [
+     "2-0",
+     0.1077
+    ]
+   ],
+   "market": {
+    "home": 0.5405,
+    "draw": 0.2579,
+    "away": 0.2016,
+    "over25": 0.4374
+   },
+   "odds": {
+    "home": 1.75,
+    "draw": 3.43,
+    "away": 4.29,
+    "over25": 2.09,
+    "under25": 1.67
+   },
+   "team_matches": [
+    19,
+    124
+   ],
+   "flags": [
+    "Mallorca relegated"
+   ],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  },
+  {
+   "id": "P1|2027-01-03|Guimaraes|Rio Ave",
+   "league": "P1",
+   "league_name": "Portugal · Primeira Liga",
+   "date": "2027-01-03",
+   "kickoff": "2027-01-03T20:30:00+00:00",
+   "home": "Guimaraes",
+   "away": "Rio Ave",
+   "expected_goals": [
+    1.96,
+    0.92
+   ],
+   "model_expected_goals": [
+    1.62,
+    1.0
+   ],
+   "rho": 0.0278,
+   "probabilities": {
+    "home": 0.6179,
+    "draw": 0.2079,
+    "away": 0.1742,
+    "over25": 0.5498,
+    "under25": 0.4502,
+    "btts": 0.5151,
+    "btts_over25": 0.4166,
+    "dc_1x": 0.8258,
+    "dc_x2": 0.3821,
+    "dc_12": 0.7921
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.1125
+    ],
+    [
+     "2-0",
+     0.1074
+    ],
+    [
+     "2-1",
+     0.0992
+    ]
+   ],
+   "market": {
+    "home": 0.6288,
+    "draw": 0.2134,
+    "away": 0.1579,
+    "over25": 0.5626
+   },
+   "odds": {
+    "home": 1.53,
+    "draw": 4.12,
+    "away": 5.43,
+    "over25": 1.67,
+    "under25": 2.09
+   },
+   "team_matches": [
+    102,
+    102
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-01T02:07:20+00:00"
+  }
+ ],
+ "picks": {
+  "btts_over25": [
+   {
+    "market": "btts_over25",
+    "match_id": "SP1|2027-01-03|Santander|Ath Bilbao",
+    "league": "SP1",
+    "kickoff": "2027-01-03T17:30:00+00:00",
+    "home": "Santander",
+    "away": "Ath Bilbao",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5443,
+    "fair_odds": 1.84,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "F1|2027-01-03|Lens|Paris SG",
+    "league": "F1",
+    "kickoff": "2027-01-03T19:45:00+00:00",
+    "home": "Lens",
+    "away": "Paris SG",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5397,
+    "fair_odds": 1.85,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SP2|2027-01-03|Cordoba|Andorra",
+    "league": "SP2",
+    "kickoff": "2027-01-03T13:00:00+00:00",
+    "home": "Cordoba",
+    "away": "Andorra",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5185,
+    "fair_odds": 1.93,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC0|2027-01-03|Rangers|Celtic",
+    "league": "SC0",
+    "kickoff": "2027-01-03T12:00:00+00:00",
+    "home": "Rangers",
+    "away": "Celtic",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.5125,
+    "fair_odds": 1.95,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "E0|2027-01-03|Chelsea|Newcastle",
+    "league": "E0",
+    "kickoff": "2027-01-03T14:00:00+00:00",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.506,
+    "fair_odds": 1.98,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "I1|2027-01-03|Inter|Sassuolo",
+    "league": "I1",
+    "kickoff": "2027-01-03T11:30:00+00:00",
+    "home": "Inter",
+    "away": "Sassuolo",
+    "selection": "BTTS & Over 2.5",
+    "tier": "strong",
+    "probability": 0.502,
+    "fair_odds": 1.99,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SP1|2027-01-03|Villarreal|Sevilla",
+    "league": "SP1",
+    "kickoff": "2027-01-03T13:00:00+00:00",
+    "home": "Villarreal",
+    "away": "Sevilla",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4982,
+    "fair_odds": 2.01,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "I1|2027-01-03|Udinese|Atalanta",
+    "league": "I1",
+    "kickoff": "2027-01-03T14:00:00+00:00",
+    "home": "Udinese",
+    "away": "Atalanta",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4858,
+    "fair_odds": 2.06,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "E0|2027-01-03|Man City|Tottenham",
+    "league": "E0",
+    "kickoff": "2027-01-03T16:30:00+00:00",
+    "home": "Man City",
+    "away": "Tottenham",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4838,
+    "fair_odds": 2.07,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SP1|2027-01-03|Malaga|Elche",
+    "league": "SP1",
+    "kickoff": "2027-01-03T17:30:00+00:00",
+    "home": "Malaga",
+    "away": "Elche",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4705,
+    "fair_odds": 2.13,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SC0|2027-01-03|St Mirren|Aberdeen",
+    "league": "SC0",
+    "kickoff": "2027-01-03T14:30:00+00:00",
+    "home": "St Mirren",
+    "away": "Aberdeen",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4613,
+    "fair_odds": 2.17,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SP2|2027-01-03|Cadiz|Albacete",
+    "league": "SP2",
+    "kickoff": "2027-01-03T15:15:00+00:00",
+    "home": "Cadiz",
+    "away": "Albacete",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4308,
+    "fair_odds": 2.32,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "F1|2027-01-03|Paris FC|Le Havre",
+    "league": "F1",
+    "kickoff": "2027-01-03T16:15:00+00:00",
+    "home": "Paris FC",
+    "away": "Le Havre",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4248,
+    "fair_odds": 2.35,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "P1|2027-01-03|Guimaraes|Rio Ave",
+    "league": "P1",
+    "kickoff": "2027-01-03T20:30:00+00:00",
+    "home": "Guimaraes",
+    "away": "Rio Ave",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4166,
+    "fair_odds": 2.4,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "F1|2027-01-03|Lille|Strasbourg",
+    "league": "F1",
+    "kickoff": "2027-01-03T16:15:00+00:00",
+    "home": "Lille",
+    "away": "Strasbourg",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4114,
+    "fair_odds": 2.43,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "over25": [
+   {
+    "market": "over25",
+    "match_id": "I1|2027-01-03|Inter|Sassuolo",
+    "league": "I1",
+    "kickoff": "2027-01-03T11:30:00+00:00",
+    "home": "Inter",
+    "away": "Sassuolo",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.7361,
+    "fair_odds": 1.36,
+    "market_odds": 1.3,
+    "edge": -0.0431,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SP1|2027-01-03|Real Madrid|Getafe",
+    "league": "SP1",
+    "kickoff": "2027-01-03T15:15:00+00:00",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.7058,
+    "fair_odds": 1.42,
+    "market_odds": 1.3,
+    "edge": -0.0825,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "F1|2027-01-03|Lens|Paris SG",
+    "league": "F1",
+    "kickoff": "2027-01-03T19:45:00+00:00",
+    "home": "Lens",
+    "away": "Paris SG",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6619,
+    "fair_odds": 1.51,
+    "market_odds": 1.41,
+    "edge": -0.0667,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SP1|2027-01-03|Santander|Ath Bilbao",
+    "league": "SP1",
+    "kickoff": "2027-01-03T17:30:00+00:00",
+    "home": "Santander",
+    "away": "Ath Bilbao",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6577,
+    "fair_odds": 1.52,
+    "market_odds": 1.42,
+    "edge": -0.066,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "I1|2027-01-03|Como|Lecce",
+    "league": "I1",
+    "kickoff": "2027-01-03T14:00:00+00:00",
+    "home": "Como",
+    "away": "Lecce",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6252,
+    "fair_odds": 1.6,
+    "market_odds": 1.46,
+    "edge": -0.0871,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SP2|2027-01-03|Cordoba|Andorra",
+    "league": "SP2",
+    "kickoff": "2027-01-03T13:00:00+00:00",
+    "home": "Cordoba",
+    "away": "Andorra",
+    "selection": "Over 2.5",
+    "tier": "strong",
+    "probability": 0.6219,
+    "fair_odds": 1.61,
+    "market_odds": 1.51,
+    "edge": -0.0609,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SC0|2027-01-03|Rangers|Celtic",
+    "league": "SC0",
+    "kickoff": "2027-01-03T12:00:00+00:00",
+    "home": "Rangers",
+    "away": "Celtic",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.6191,
+    "fair_odds": 1.62,
+    "market_odds": 1.54,
+    "edge": -0.0467,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E0|2027-01-03|Chelsea|Newcastle",
+    "league": "E0",
+    "kickoff": "2027-01-03T14:00:00+00:00",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.614,
+    "fair_odds": 1.63,
+    "market_odds": 1.54,
+    "edge": -0.0545,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "F1|2027-01-03|Paris FC|Le Havre",
+    "league": "F1",
+    "kickoff": "2027-01-03T16:15:00+00:00",
+    "home": "Paris FC",
+    "away": "Le Havre",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.6082,
+    "fair_odds": 1.64,
+    "market_odds": 1.52,
+    "edge": -0.0755,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "E0|2027-01-03|Man City|Tottenham",
+    "league": "E0",
+    "kickoff": "2027-01-03T16:30:00+00:00",
+    "home": "Man City",
+    "away": "Tottenham",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.6074,
+    "fair_odds": 1.65,
+    "market_odds": 1.55,
+    "edge": -0.0586,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SP1|2027-01-03|Villarreal|Sevilla",
+    "league": "SP1",
+    "kickoff": "2027-01-03T13:00:00+00:00",
+    "home": "Villarreal",
+    "away": "Sevilla",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.6016,
+    "fair_odds": 1.66,
+    "market_odds": 1.57,
+    "edge": -0.0554,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "I1|2027-01-03|Udinese|Atalanta",
+    "league": "I1",
+    "kickoff": "2027-01-03T14:00:00+00:00",
+    "home": "Udinese",
+    "away": "Atalanta",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5787,
+    "fair_odds": 1.73,
+    "market_odds": 1.62,
+    "edge": -0.0626,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "I1|2027-01-03|Parma|Napoli",
+    "league": "I1",
+    "kickoff": "2027-01-03T17:00:00+00:00",
+    "home": "Parma",
+    "away": "Napoli",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.557,
+    "fair_odds": 1.8,
+    "market_odds": 1.63,
+    "edge": -0.092,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SP1|2027-01-03|Malaga|Elche",
+    "league": "SP1",
+    "kickoff": "2027-01-03T17:30:00+00:00",
+    "home": "Malaga",
+    "away": "Elche",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5544,
+    "fair_odds": 1.8,
+    "market_odds": 1.69,
+    "edge": -0.0631,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "P1|2027-01-03|Guimaraes|Rio Ave",
+    "league": "P1",
+    "kickoff": "2027-01-03T20:30:00+00:00",
+    "home": "Guimaraes",
+    "away": "Rio Ave",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5498,
+    "fair_odds": 1.82,
+    "market_odds": 1.67,
+    "edge": -0.0818,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "btts": [
+   {
+    "market": "btts",
+    "match_id": "SP1|2027-01-03|Santander|Ath Bilbao",
+    "league": "SP1",
+    "kickoff": "2027-01-03T17:30:00+00:00",
+    "home": "Santander",
+    "away": "Ath Bilbao",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6392,
+    "fair_odds": 1.56,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "F1|2027-01-03|Lens|Paris SG",
+    "league": "F1",
+    "kickoff": "2027-01-03T19:45:00+00:00",
+    "home": "Lens",
+    "away": "Paris SG",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6291,
+    "fair_odds": 1.59,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SP2|2027-01-03|Cordoba|Andorra",
+    "league": "SP2",
+    "kickoff": "2027-01-03T13:00:00+00:00",
+    "home": "Cordoba",
+    "away": "Andorra",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6206,
+    "fair_odds": 1.61,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E0|2027-01-03|Chelsea|Newcastle",
+    "league": "E0",
+    "kickoff": "2027-01-03T14:00:00+00:00",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6175,
+    "fair_odds": 1.62,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC0|2027-01-03|Rangers|Celtic",
+    "league": "SC0",
+    "kickoff": "2027-01-03T12:00:00+00:00",
+    "home": "Rangers",
+    "away": "Celtic",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6103,
+    "fair_odds": 1.64,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SP1|2027-01-03|Villarreal|Sevilla",
+    "league": "SP1",
+    "kickoff": "2027-01-03T13:00:00+00:00",
+    "home": "Villarreal",
+    "away": "Sevilla",
+    "selection": "BTTS Yes",
+    "tier": "strong",
+    "probability": 0.6053,
+    "fair_odds": 1.65,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "I1|2027-01-03|Udinese|Atalanta",
+    "league": "I1",
+    "kickoff": "2027-01-03T14:00:00+00:00",
+    "home": "Udinese",
+    "away": "Atalanta",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.594,
+    "fair_odds": 1.68,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "E0|2027-01-03|Man City|Tottenham",
+    "league": "E0",
+    "kickoff": "2027-01-03T16:30:00+00:00",
+    "home": "Man City",
+    "away": "Tottenham",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5921,
+    "fair_odds": 1.69,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SP1|2027-01-03|Malaga|Elche",
+    "league": "SP1",
+    "kickoff": "2027-01-03T17:30:00+00:00",
+    "home": "Malaga",
+    "away": "Elche",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5905,
+    "fair_odds": 1.69,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SC0|2027-01-03|St Mirren|Aberdeen",
+    "league": "SC0",
+    "kickoff": "2027-01-03T14:30:00+00:00",
+    "home": "St Mirren",
+    "away": "Aberdeen",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5758,
+    "fair_odds": 1.74,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "I1|2027-01-03|Inter|Sassuolo",
+    "league": "I1",
+    "kickoff": "2027-01-03T11:30:00+00:00",
+    "home": "Inter",
+    "away": "Sassuolo",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5581,
+    "fair_odds": 1.79,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SP2|2027-01-03|Cadiz|Albacete",
+    "league": "SP2",
+    "kickoff": "2027-01-03T15:15:00+00:00",
+    "home": "Cadiz",
+    "away": "Albacete",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.555,
+    "fair_odds": 1.8,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "F1|2027-01-03|Lille|Strasbourg",
+    "league": "F1",
+    "kickoff": "2027-01-03T16:15:00+00:00",
+    "home": "Lille",
+    "away": "Strasbourg",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5295,
+    "fair_odds": 1.89,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "F1|2027-01-03|Le Mans|Lyon",
+    "league": "F1",
+    "kickoff": "2027-01-03T14:00:00+00:00",
+    "home": "Le Mans",
+    "away": "Lyon",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5287,
+    "fair_odds": 1.89,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SP2|2027-01-03|Oviedo|Castellon",
+    "league": "SP2",
+    "kickoff": "2027-01-03T17:30:00+00:00",
+    "home": "Oviedo",
+    "away": "Castellon",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5206,
+    "fair_odds": 1.92,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "double_chance": [
+   {
+    "market": "double_chance",
+    "match_id": "SP1|2027-01-03|Real Madrid|Getafe",
+    "league": "SP1",
+    "kickoff": "2027-01-03T15:15:00+00:00",
+    "home": "Real Madrid",
+    "away": "Getafe",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.97,
+    "fair_odds": 1.03,
+    "market_odds": 0.99,
+    "edge": -0.0442,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "I1|2027-01-03|Inter|Sassuolo",
+    "league": "I1",
+    "kickoff": "2027-01-03T11:30:00+00:00",
+    "home": "Inter",
+    "away": "Sassuolo",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.9158,
+    "fair_odds": 1.09,
+    "market_odds": 1.03,
+    "edge": -0.0529,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "I1|2027-01-03|Como|Lecce",
+    "league": "I1",
+    "kickoff": "2027-01-03T14:00:00+00:00",
+    "home": "Como",
+    "away": "Lecce",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.9083,
+    "fair_odds": 1.1,
+    "market_odds": 1.04,
+    "edge": -0.0577,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "F1|2027-01-03|Paris FC|Le Havre",
+    "league": "F1",
+    "kickoff": "2027-01-03T16:15:00+00:00",
+    "home": "Paris FC",
+    "away": "Le Havre",
+    "selection": "1X",
+    "tier": "banker",
+    "probability": 0.883,
+    "fair_odds": 1.13,
+    "market_odds": 1.06,
+    "edge": -0.0641,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "I1|2027-01-03|Parma|Napoli",
+    "league": "I1",
+    "kickoff": "2027-01-03T17:00:00+00:00",
+    "home": "Parma",
+    "away": "Napoli",
+    "selection": "X2",
+    "tier": "strong",
+    "probability": 0.8657,
+    "fair_odds": 1.16,
+    "market_odds": 1.08,
+    "edge": -0.0669,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "P1|2027-01-03|Guimaraes|Rio Ave",
+    "league": "P1",
+    "kickoff": "2027-01-03T20:30:00+00:00",
+    "home": "Guimaraes",
+    "away": "Rio Ave",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8258,
+    "fair_odds": 1.21,
+    "market_odds": 1.12,
+    "edge": -0.0786,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E0|2027-01-03|Man City|Tottenham",
+    "league": "E0",
+    "kickoff": "2027-01-03T16:30:00+00:00",
+    "home": "Man City",
+    "away": "Tottenham",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8109,
+    "fair_odds": 1.23,
+    "market_odds": 1.18,
+    "edge": -0.0433,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "F1|2027-01-03|Lens|Paris SG",
+    "league": "F1",
+    "kickoff": "2027-01-03T19:45:00+00:00",
+    "home": "Lens",
+    "away": "Paris SG",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7962,
+    "fair_odds": 1.26,
+    "market_odds": 1.19,
+    "edge": -0.056,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SP2|2027-01-03|Mallorca|Sp Gijon",
+    "league": "SP2",
+    "kickoff": "2027-01-03T20:00:00+00:00",
+    "home": "Mallorca",
+    "away": "Sp Gijon",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7938,
+    "fair_odds": 1.26,
+    "market_odds": 1.16,
+    "edge": -0.0801,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SP1|2027-01-03|Santander|Ath Bilbao",
+    "league": "SP1",
+    "kickoff": "2027-01-03T17:30:00+00:00",
+    "home": "Santander",
+    "away": "Ath Bilbao",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7839,
+    "fair_odds": 1.28,
+    "market_odds": 1.21,
+    "edge": -0.0534,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SC0|2027-01-03|Rangers|Celtic",
+    "league": "SC0",
+    "kickoff": "2027-01-03T12:00:00+00:00",
+    "home": "Rangers",
+    "away": "Celtic",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7833,
+    "fair_odds": 1.28,
+    "market_odds": 1.22,
+    "edge": -0.0457,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SP2|2027-01-03|Cordoba|Andorra",
+    "league": "SP2",
+    "kickoff": "2027-01-03T13:00:00+00:00",
+    "home": "Cordoba",
+    "away": "Andorra",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7736,
+    "fair_odds": 1.29,
+    "market_odds": 1.22,
+    "edge": -0.0579,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SP1|2027-01-03|Celta|La Coruna",
+    "league": "SP1",
+    "kickoff": "2027-01-03T20:00:00+00:00",
+    "home": "Celta",
+    "away": "La Coruna",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7721,
+    "fair_odds": 1.3,
+    "market_odds": 1.22,
+    "edge": -0.055,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "E0|2027-01-03|Chelsea|Newcastle",
+    "league": "E0",
+    "kickoff": "2027-01-03T14:00:00+00:00",
+    "home": "Chelsea",
+    "away": "Newcastle",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7708,
+    "fair_odds": 1.3,
+    "market_odds": 1.22,
+    "edge": -0.0608,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SP1|2027-01-03|Villarreal|Sevilla",
+    "league": "SP1",
+    "kickoff": "2027-01-03T13:00:00+00:00",
+    "home": "Villarreal",
+    "away": "Sevilla",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7666,
+    "fair_odds": 1.3,
+    "market_odds": 1.25,
+    "edge": -0.0439,
+    "published_at": "2027-01-01T02:07:20+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ]
+ },
+ "notified": []
+}
