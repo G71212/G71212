@@ -1,0 +1,912 @@
+{
+ "date": "2027-01-04",
+ "created_at": "2027-01-02T02:12:06+00:00",
+ "updated_at": "2027-01-02T02:12:06+00:00",
+ "fixtures": [
+  {
+   "id": "SP2|2027-01-04|Leganes|Celta B",
+   "league": "SP2",
+   "league_name": "Spain · Segunda División",
+   "date": "2027-01-04",
+   "kickoff": "2027-01-04T18:00:00+00:00",
+   "home": "Leganes",
+   "away": "Celta B",
+   "expected_goals": [
+    1.8,
+    1.03
+   ],
+   "model_expected_goals": [
+    1.62,
+    1.02
+   ],
+   "rho": -0.0201,
+   "probabilities": {
+    "home": 0.5509,
+    "draw": 0.2357,
+    "away": 0.2134,
+    "over25": 0.5367,
+    "under25": 0.4633,
+    "btts": 0.5386,
+    "btts_over25": 0.4268,
+    "dc_1x": 0.7866,
+    "dc_x2": 0.4491,
+    "dc_12": 0.7643
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1118
+    ],
+    [
+     "1-0",
+     0.1042
+    ],
+    [
+     "2-1",
+     0.0984
+    ]
+   ],
+   "market": {
+    "home": 0.5537,
+    "draw": 0.2416,
+    "away": 0.2047,
+    "over25": 0.5449
+   },
+   "odds": {
+    "home": 1.71,
+    "draw": 3.63,
+    "away": 4.22,
+    "over25": 1.72,
+    "under25": 2.02
+   },
+   "team_matches": [
+    82,
+    19
+   ],
+   "flags": [
+    "Celta B new to league"
+   ],
+   "result": null,
+   "predicted_at": "2027-01-02T02:12:06+00:00"
+  },
+  {
+   "id": "F2|2027-01-04|Annecy|St Etienne",
+   "league": "F2",
+   "league_name": "France · Ligue 2",
+   "date": "2027-01-04",
+   "kickoff": "2027-01-04T19:45:00+00:00",
+   "home": "Annecy",
+   "away": "St Etienne",
+   "expected_goals": [
+    1.06,
+    1.84
+   ],
+   "model_expected_goals": [
+    1.26,
+    1.46
+   ],
+   "rho": 0.0137,
+   "probabilities": {
+    "home": 0.2178,
+    "draw": 0.2246,
+    "away": 0.5576,
+    "over25": 0.5541,
+    "under25": 0.4459,
+    "btts": 0.5484,
+    "btts_over25": 0.4426,
+    "dc_1x": 0.4424,
+    "dc_x2": 0.7822,
+    "dc_12": 0.7754
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1058
+    ],
+    [
+     "0-1",
+     0.1027
+    ],
+    [
+     "1-2",
+     0.0987
+    ]
+   ],
+   "market": {
+    "home": 0.1935,
+    "draw": 0.2312,
+    "away": 0.5754,
+    "over25": 0.5646
+   },
+   "odds": {
+    "home": 4.43,
+    "draw": 3.77,
+    "away": 1.65,
+    "over25": 1.66,
+    "under25": 2.09
+   },
+   "team_matches": [
+    102,
+    68
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-02T02:12:06+00:00"
+  },
+  {
+   "id": "F2|2027-01-04|Metz|Nancy",
+   "league": "F2",
+   "league_name": "France · Ligue 2",
+   "date": "2027-01-04",
+   "kickoff": "2027-01-04T19:45:00+00:00",
+   "home": "Metz",
+   "away": "Nancy",
+   "expected_goals": [
+    1.24,
+    1.41
+   ],
+   "model_expected_goals": [
+    1.54,
+    1.18
+   ],
+   "rho": 0.0137,
+   "probabilities": {
+    "home": 0.333,
+    "draw": 0.2565,
+    "away": 0.4105,
+    "over25": 0.4942,
+    "under25": 0.5058,
+    "btts": 0.5356,
+    "btts_over25": 0.4138,
+    "dc_1x": 0.5895,
+    "dc_x2": 0.667,
+    "dc_12": 0.7435
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1218
+    ],
+    [
+     "0-1",
+     0.1012
+    ],
+    [
+     "1-0",
+     0.0894
+    ]
+   ],
+   "market": {
+    "home": 0.3037,
+    "draw": 0.2724,
+    "away": 0.4239,
+    "over25": 0.4939
+   },
+   "odds": {
+    "home": 2.97,
+    "draw": 3.28,
+    "away": 2.19,
+    "over25": 1.87,
+    "under25": 1.83
+   },
+   "team_matches": [
+    49,
+    49
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-02T02:12:06+00:00"
+  },
+  {
+   "id": "F2|2027-01-04|Reims|Laval",
+   "league": "F2",
+   "league_name": "France · Ligue 2",
+   "date": "2027-01-04",
+   "kickoff": "2027-01-04T19:45:00+00:00",
+   "home": "Reims",
+   "away": "Laval",
+   "expected_goals": [
+    1.81,
+    1.06
+   ],
+   "model_expected_goals": [
+    1.65,
+    1.04
+   ],
+   "rho": 0.0137,
+   "probabilities": {
+    "home": 0.5508,
+    "draw": 0.2269,
+    "away": 0.2223,
+    "over25": 0.549,
+    "under25": 0.451,
+    "btts": 0.5468,
+    "btts_over25": 0.4397,
+    "dc_1x": 0.7777,
+    "dc_x2": 0.4492,
+    "dc_12": 0.7731
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1071
+    ],
+    [
+     "1-0",
+     0.1035
+    ],
+    [
+     "2-1",
+     0.0985
+    ]
+   ],
+   "market": {
+    "home": 0.55,
+    "draw": 0.2378,
+    "away": 0.2122,
+    "over25": 0.5572
+   },
+   "odds": {
+    "home": 1.72,
+    "draw": 3.68,
+    "away": 4.08,
+    "over25": 1.68,
+    "under25": 2.06
+   },
+   "team_matches": [
+    49,
+    102
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-02T02:12:06+00:00"
+  },
+  {
+   "id": "SP1|2027-01-04|Betis|Alaves",
+   "league": "SP1",
+   "league_name": "Spain · La Liga",
+   "date": "2027-01-04",
+   "kickoff": "2027-01-04T20:00:00+00:00",
+   "home": "Betis",
+   "away": "Alaves",
+   "expected_goals": [
+    1.94,
+    1.09
+   ],
+   "model_expected_goals": [
+    1.69,
+    1.16
+   ],
+   "rho": -0.038,
+   "probabilities": {
+    "home": 0.5669,
+    "draw": 0.2268,
+    "away": 0.2064,
+    "over25": 0.5845,
+    "under25": 0.4155,
+    "btts": 0.5735,
+    "btts_over25": 0.4675,
+    "dc_1x": 0.7936,
+    "dc_x2": 0.4331,
+    "dc_12": 0.7732
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.106
+    ],
+    [
+     "2-1",
+     0.0991
+    ],
+    [
+     "2-0",
+     0.0906
+    ]
+   ],
+   "market": {
+    "home": 0.578,
+    "draw": 0.226,
+    "away": 0.1961,
+    "over25": 0.5926
+   },
+   "odds": {
+    "home": 1.67,
+    "draw": 4.02,
+    "away": 4.59,
+    "over25": 1.6,
+    "under25": 2.24
+   },
+   "team_matches": [
+    112,
+    112
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-02T02:12:06+00:00"
+  },
+  {
+   "id": "SP2|2027-01-04|Eldense|Ceuta",
+   "league": "SP2",
+   "league_name": "Spain · Segunda División",
+   "date": "2027-01-04",
+   "kickoff": "2027-01-04T20:00:00+00:00",
+   "home": "Eldense",
+   "away": "Ceuta",
+   "expected_goals": [
+    1.78,
+    0.94
+   ],
+   "model_expected_goals": [
+    1.69,
+    1.07
+   ],
+   "rho": -0.0201,
+   "probabilities": {
+    "home": 0.5694,
+    "draw": 0.2361,
+    "away": 0.1945,
+    "over25": 0.5115,
+    "under25": 0.4885,
+    "btts": 0.509,
+    "btts_over25": 0.3966,
+    "dc_1x": 0.8055,
+    "dc_x2": 0.4306,
+    "dc_12": 0.7639
+   },
+   "top_scores": [
+    [
+     "1-0",
+     0.115
+    ],
+    [
+     "1-1",
+     0.1124
+    ],
+    [
+     "2-0",
+     0.1043
+    ]
+   ],
+   "market": {
+    "home": 0.5752,
+    "draw": 0.2408,
+    "away": 0.184,
+    "over25": 0.5106
+   },
+   "odds": {
+    "home": 1.65,
+    "draw": 3.63,
+    "away": 4.63,
+    "over25": 1.82,
+    "under25": 1.89
+   },
+   "team_matches": [
+    82,
+    61
+   ],
+   "flags": [],
+   "result": null,
+   "predicted_at": "2027-01-02T02:12:06+00:00"
+  },
+  {
+   "id": "P1|2027-01-04|Estoril|Maritimo",
+   "league": "P1",
+   "league_name": "Portugal · Primeira Liga",
+   "date": "2027-01-04",
+   "kickoff": "2027-01-04T20:15:00+00:00",
+   "home": "Estoril",
+   "away": "Maritimo",
+   "expected_goals": [
+    1.56,
+    1.16
+   ],
+   "model_expected_goals": [
+    1.74,
+    1.15
+   ],
+   "rho": 0.0278,
+   "probabilities": {
+    "home": 0.468,
+    "draw": 0.2444,
+    "away": 0.2876,
+    "over25": 0.5126,
+    "under25": 0.4874,
+    "btts": 0.5402,
+    "btts_over25": 0.4244,
+    "dc_1x": 0.7124,
+    "dc_x2": 0.532,
+    "dc_12": 0.7556
+   },
+   "top_scores": [
+    [
+     "1-1",
+     0.1158
+    ],
+    [
+     "1-0",
+     0.1056
+    ],
+    [
+     "2-1",
+     0.0929
+    ]
+   ],
+   "market": {
+    "home": 0.4497,
+    "draw": 0.2676,
+    "away": 0.2828,
+    "over25": 0.506
+   },
+   "odds": {
+    "home": 2.1,
+    "draw": 3.4,
+    "away": 3.23,
+    "over25": 1.84,
+    "under25": 1.88
+   },
+   "team_matches": [
+    102,
+    15
+   ],
+   "flags": [
+    "Maritimo new to league"
+   ],
+   "result": null,
+   "predicted_at": "2027-01-02T02:12:06+00:00"
+  }
+ ],
+ "picks": {
+  "btts_over25": [
+   {
+    "market": "btts_over25",
+    "match_id": "SP1|2027-01-04|Betis|Alaves",
+    "league": "SP1",
+    "kickoff": "2027-01-04T20:00:00+00:00",
+    "home": "Betis",
+    "away": "Alaves",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4675,
+    "fair_odds": 2.14,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "F2|2027-01-04|Annecy|St Etienne",
+    "league": "F2",
+    "kickoff": "2027-01-04T19:45:00+00:00",
+    "home": "Annecy",
+    "away": "St Etienne",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4426,
+    "fair_odds": 2.26,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "F2|2027-01-04|Reims|Laval",
+    "league": "F2",
+    "kickoff": "2027-01-04T19:45:00+00:00",
+    "home": "Reims",
+    "away": "Laval",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4397,
+    "fair_odds": 2.27,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "SP2|2027-01-04|Leganes|Celta B",
+    "league": "SP2",
+    "kickoff": "2027-01-04T18:00:00+00:00",
+    "home": "Leganes",
+    "away": "Celta B",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4268,
+    "fair_odds": 2.34,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "P1|2027-01-04|Estoril|Maritimo",
+    "league": "P1",
+    "kickoff": "2027-01-04T20:15:00+00:00",
+    "home": "Estoril",
+    "away": "Maritimo",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4244,
+    "fair_odds": 2.36,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts_over25",
+    "match_id": "F2|2027-01-04|Metz|Nancy",
+    "league": "F2",
+    "kickoff": "2027-01-04T19:45:00+00:00",
+    "home": "Metz",
+    "away": "Nancy",
+    "selection": "BTTS & Over 2.5",
+    "tier": "extra",
+    "probability": 0.4138,
+    "fair_odds": 2.42,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "over25": [
+   {
+    "market": "over25",
+    "match_id": "SP1|2027-01-04|Betis|Alaves",
+    "league": "SP1",
+    "kickoff": "2027-01-04T20:00:00+00:00",
+    "home": "Betis",
+    "away": "Alaves",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5845,
+    "fair_odds": 1.71,
+    "market_odds": 1.6,
+    "edge": -0.0648,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "F2|2027-01-04|Annecy|St Etienne",
+    "league": "F2",
+    "kickoff": "2027-01-04T19:45:00+00:00",
+    "home": "Annecy",
+    "away": "St Etienne",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5541,
+    "fair_odds": 1.8,
+    "market_odds": 1.66,
+    "edge": -0.0801,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "F2|2027-01-04|Reims|Laval",
+    "league": "F2",
+    "kickoff": "2027-01-04T19:45:00+00:00",
+    "home": "Reims",
+    "away": "Laval",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.549,
+    "fair_odds": 1.82,
+    "market_odds": 1.68,
+    "edge": -0.0777,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SP2|2027-01-04|Leganes|Celta B",
+    "league": "SP2",
+    "kickoff": "2027-01-04T18:00:00+00:00",
+    "home": "Leganes",
+    "away": "Celta B",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5367,
+    "fair_odds": 1.86,
+    "market_odds": 1.72,
+    "edge": -0.0768,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "P1|2027-01-04|Estoril|Maritimo",
+    "league": "P1",
+    "kickoff": "2027-01-04T20:15:00+00:00",
+    "home": "Estoril",
+    "away": "Maritimo",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5126,
+    "fair_odds": 1.95,
+    "market_odds": 1.84,
+    "edge": -0.0568,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "over25",
+    "match_id": "SP2|2027-01-04|Eldense|Ceuta",
+    "league": "SP2",
+    "kickoff": "2027-01-04T20:00:00+00:00",
+    "home": "Eldense",
+    "away": "Ceuta",
+    "selection": "Over 2.5",
+    "tier": "extra",
+    "probability": 0.5115,
+    "fair_odds": 1.96,
+    "market_odds": 1.82,
+    "edge": -0.0691,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "btts": [
+   {
+    "market": "btts",
+    "match_id": "SP1|2027-01-04|Betis|Alaves",
+    "league": "SP1",
+    "kickoff": "2027-01-04T20:00:00+00:00",
+    "home": "Betis",
+    "away": "Alaves",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5735,
+    "fair_odds": 1.74,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "F2|2027-01-04|Annecy|St Etienne",
+    "league": "F2",
+    "kickoff": "2027-01-04T19:45:00+00:00",
+    "home": "Annecy",
+    "away": "St Etienne",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5484,
+    "fair_odds": 1.82,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "F2|2027-01-04|Reims|Laval",
+    "league": "F2",
+    "kickoff": "2027-01-04T19:45:00+00:00",
+    "home": "Reims",
+    "away": "Laval",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5468,
+    "fair_odds": 1.83,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "P1|2027-01-04|Estoril|Maritimo",
+    "league": "P1",
+    "kickoff": "2027-01-04T20:15:00+00:00",
+    "home": "Estoril",
+    "away": "Maritimo",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5402,
+    "fair_odds": 1.85,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SP2|2027-01-04|Leganes|Celta B",
+    "league": "SP2",
+    "kickoff": "2027-01-04T18:00:00+00:00",
+    "home": "Leganes",
+    "away": "Celta B",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5386,
+    "fair_odds": 1.86,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "F2|2027-01-04|Metz|Nancy",
+    "league": "F2",
+    "kickoff": "2027-01-04T19:45:00+00:00",
+    "home": "Metz",
+    "away": "Nancy",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.5356,
+    "fair_odds": 1.87,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "btts",
+    "match_id": "SP2|2027-01-04|Eldense|Ceuta",
+    "league": "SP2",
+    "kickoff": "2027-01-04T20:00:00+00:00",
+    "home": "Eldense",
+    "away": "Ceuta",
+    "selection": "BTTS Yes",
+    "tier": "extra",
+    "probability": 0.509,
+    "fair_odds": 1.96,
+    "market_odds": null,
+    "edge": null,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ],
+  "double_chance": [
+   {
+    "market": "double_chance",
+    "match_id": "SP2|2027-01-04|Eldense|Ceuta",
+    "league": "SP2",
+    "kickoff": "2027-01-04T20:00:00+00:00",
+    "home": "Eldense",
+    "away": "Ceuta",
+    "selection": "1X",
+    "tier": "strong",
+    "probability": 0.8055,
+    "fair_odds": 1.24,
+    "market_odds": 1.13,
+    "edge": -0.0862,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SP1|2027-01-04|Betis|Alaves",
+    "league": "SP1",
+    "kickoff": "2027-01-04T20:00:00+00:00",
+    "home": "Betis",
+    "away": "Alaves",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7936,
+    "fair_odds": 1.26,
+    "market_odds": 1.18,
+    "edge": -0.0636,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "SP2|2027-01-04|Leganes|Celta B",
+    "league": "SP2",
+    "kickoff": "2027-01-04T18:00:00+00:00",
+    "home": "Leganes",
+    "away": "Celta B",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7866,
+    "fair_odds": 1.27,
+    "market_odds": 1.16,
+    "edge": -0.0857,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "F2|2027-01-04|Annecy|St Etienne",
+    "league": "F2",
+    "kickoff": "2027-01-04T19:45:00+00:00",
+    "home": "Annecy",
+    "away": "St Etienne",
+    "selection": "X2",
+    "tier": "extra",
+    "probability": 0.7822,
+    "fair_odds": 1.28,
+    "market_odds": 1.15,
+    "edge": -0.1023,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "F2|2027-01-04|Reims|Laval",
+    "league": "F2",
+    "kickoff": "2027-01-04T19:45:00+00:00",
+    "home": "Reims",
+    "away": "Laval",
+    "selection": "1X",
+    "tier": "extra",
+    "probability": 0.7777,
+    "fair_odds": 1.29,
+    "market_odds": 1.17,
+    "edge": -0.0884,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "P1|2027-01-04|Estoril|Maritimo",
+    "league": "P1",
+    "kickoff": "2027-01-04T20:15:00+00:00",
+    "home": "Estoril",
+    "away": "Maritimo",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7556,
+    "fair_odds": 1.32,
+    "market_odds": 1.27,
+    "edge": -0.0384,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   },
+   {
+    "market": "double_chance",
+    "match_id": "F2|2027-01-04|Metz|Nancy",
+    "league": "F2",
+    "kickoff": "2027-01-04T19:45:00+00:00",
+    "home": "Metz",
+    "away": "Nancy",
+    "selection": "12",
+    "tier": "extra",
+    "probability": 0.7435,
+    "fair_odds": 1.34,
+    "market_odds": 1.26,
+    "edge": -0.0628,
+    "published_at": "2027-01-02T02:12:06+00:00",
+    "status": "pending",
+    "result": null
+   }
+  ]
+ },
+ "notified": []
+}

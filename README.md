@@ -1,6 +1,6 @@
 # ⚽ GOLDING'S PREDICTION
 
-_Generated 2027-01-01 22:45 UTC · kick-off times in UTC_
+_Generated 2027-01-02 02:12 UTC · kick-off times in UTC_
 
 **[Open the live dashboard](https://g71212.github.io/G71212/)**
 
@@ -10,17 +10,19 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 32 matches analysed across 4 leagues.
 
+**Results:** ✅ 13 won · ❌ 3 lost · 44 pending
+
 ### 🔒 Bankers: the day's safest tips
 
 | Kick-off | Match | Market | Tip | Probability | Fair odds | Result |
 |---|---|---|---|---|---|---|
-| 15:00 | Middlesbrough vs Preston | Double Chance | 1X | 90% | 1.12 |  |
+| 15:00 | Middlesbrough vs Preston | Double Chance | 1X | 90% | 1.12 | ✅ 7-1 |
 
 ### 🔥 BTTS & Over 2.5
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 15:00 | England · Championship | Southampton vs Cardiff | BTTS & Over 2.5 | 63% ★★★ | 1.58 | - |  |
+| 15:00 | England · Championship | Southampton vs Cardiff | BTTS & Over 2.5 | 63% ★★★ | 1.58 | - | ✅ 2-1 |
 | 15:00 | England · League Two | York vs Salford | BTTS & Over 2.5 | 51% ★ | 1.95 | - |  |
 | 15:00 | England · League One | Wycombe vs Leicester | BTTS & Over 2.5 | 51% ★ | 1.96 | - |  |
 | 15:00 | England · League Two | Grimsby vs Tranmere | BTTS & Over 2.5 | 49% ☆ | 2.03 | - |  |
@@ -32,7 +34,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 15:00 | England · League One | Leyton Orient vs Oxford | BTTS & Over 2.5 | 47% ☆ | 2.14 | - |  |
 | 15:00 | England · League One | Blackpool vs Doncaster | BTTS & Over 2.5 | 46% ☆ | 2.16 | - |  |
 | 15:00 | England · League Two | Rochdale vs Chesterfield | BTTS & Over 2.5 | 46% ☆ | 2.17 | - |  |
-| 15:00 | England · Championship | Watford vs QPR | BTTS & Over 2.5 | 44% ☆ | 2.26 | - |  |
+| 15:00 | England · Championship | Watford vs QPR | BTTS & Over 2.5 | 44% ☆ | 2.26 | - | ❌ 0-1 |
 | 15:00 | England · League Two | Swindon vs Crawley Town | BTTS & Over 2.5 | 44% ☆ | 2.26 | - |  |
 | 15:00 | England · League Two | Crewe vs Oldham | BTTS & Over 2.5 | 43% ☆ | 2.30 | - |  |
 
@@ -40,8 +42,8 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 15:00 | England · Championship | Southampton vs Cardiff | Over 2.5 | 73% ★★★ | 1.36 | 1.30 |  |
-| 15:00 | England · Championship | Middlesbrough vs Preston | Over 2.5 | 63% ★ | 1.59 | 1.47 |  |
+| 15:00 | England · Championship | Southampton vs Cardiff | Over 2.5 | 73% ★★★ | 1.36 | 1.30 | ✅ 2-1 |
+| 15:00 | England · Championship | Middlesbrough vs Preston | Over 2.5 | 63% ★ | 1.59 | 1.47 | ✅ 7-1 |
 | 15:00 | England · League Two | Walsall vs Cheltenham | Over 2.5 | 61% ☆ | 1.63 | 1.53 |  |
 | 15:00 | England · League Two | Grimsby vs Tranmere | Over 2.5 | 61% ☆ | 1.65 | 1.54 |  |
 | 15:00 | England · League Two | York vs Salford | Over 2.5 | 60% ☆ | 1.66 | 1.53 |  |
@@ -49,10 +51,10 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 15:00 | England · League Two | Rochdale vs Chesterfield | Over 2.5 | 59% ☆ | 1.70 | 1.58 |  |
 | 15:00 | England · League One | Reading vs Milton Keynes Dons | Over 2.5 | 57% ☆ | 1.74 | 1.64 |  |
 | 15:00 | England · League One | AFC Wimbledon vs Peterboro | Over 2.5 | 56% ☆ | 1.79 | 1.67 |  |
-| 15:00 | England · Championship | Swansea vs Charlton | Over 2.5 | 56% ☆ | 1.79 | 1.64 |  |
+| 15:00 | England · Championship | Swansea vs Charlton | Over 2.5 | 56% ☆ | 1.79 | 1.64 | ✅ 3-1 |
 | 15:00 | England · League One | Sheffield Weds vs Huddersfield | Over 2.5 | 56% ☆ | 1.80 | 1.68 |  |
 | 15:00 | England · League One | Barnsley vs Notts County | Over 2.5 | 55% ☆ | 1.80 | 1.67 |  |
-| 15:00 | England · Championship | Norwich vs Lincoln | Over 2.5 | 55% ☆ | 1.81 | 1.70 |  |
+| 15:00 | England · Championship | Norwich vs Lincoln | Over 2.5 | 55% ☆ | 1.81 | 1.70 | ✅ 3-0 |
 | 15:00 | England · League One | Leyton Orient vs Oxford | Over 2.5 | 55% ☆ | 1.82 | 1.69 |  |
 | 15:00 | England · League One | Blackpool vs Doncaster | Over 2.5 | 55% ☆ | 1.83 | 1.68 |  |
 
@@ -60,7 +62,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 15:00 | England · Championship | Southampton vs Cardiff | BTTS Yes | 71% ★★★ | 1.40 | - |  |
+| 15:00 | England · Championship | Southampton vs Cardiff | BTTS Yes | 71% ★★★ | 1.40 | - | ✅ 2-1 |
 | 15:00 | England · League Two | York vs Salford | BTTS Yes | 62% ★ | 1.61 | - |  |
 | 15:00 | England · League One | Wycombe vs Leicester | BTTS Yes | 62% ★ | 1.61 | - |  |
 | 15:00 | England · League Two | Grimsby vs Tranmere | BTTS Yes | 59% ☆ | 1.69 | - |  |
@@ -71,7 +73,7 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 15:00 | England · League One | Blackpool vs Doncaster | BTTS Yes | 58% ☆ | 1.72 | - |  |
 | 15:00 | England · League One | Reading vs Milton Keynes Dons | BTTS Yes | 58% ☆ | 1.72 | - |  |
 | 15:00 | England · League Two | Walsall vs Cheltenham | BTTS Yes | 57% ☆ | 1.75 | - |  |
-| 15:00 | England · Championship | Watford vs QPR | BTTS Yes | 56% ☆ | 1.77 | - |  |
+| 15:00 | England · Championship | Watford vs QPR | BTTS Yes | 56% ☆ | 1.77 | - | ❌ 0-1 |
 | 15:00 | England · League Two | Rochdale vs Chesterfield | BTTS Yes | 56% ☆ | 1.78 | - |  |
 | 15:00 | England · League Two | Swindon vs Crawley Town | BTTS Yes | 56% ☆ | 1.79 | - |  |
 | 15:00 | England · League Two | Crewe vs Oldham | BTTS Yes | 56% ☆ | 1.79 | - |  |
@@ -80,19 +82,19 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 
 | Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
 |---|---|---|---|---|---|---|---|
-| 15:00 | England · Championship | Middlesbrough vs Preston | 1X | 90% 🔒 | 1.12 | 1.05 |  |
+| 15:00 | England · Championship | Middlesbrough vs Preston | 1X | 90% 🔒 | 1.12 | 1.05 | ✅ 7-1 |
 | 15:00 | England · League Two | Walsall vs Cheltenham | 1X | 82% ★ | 1.21 | 1.13 |  |
-| 15:00 | England · Championship | Swansea vs Charlton | 1X | 82% ★ | 1.21 | 1.13 |  |
-| 15:00 | England · Championship | Norwich vs Lincoln | 1X | 82% ★ | 1.23 | 1.16 |  |
+| 15:00 | England · Championship | Swansea vs Charlton | 1X | 82% ★ | 1.21 | 1.13 | ✅ 3-1 |
+| 15:00 | England · Championship | Norwich vs Lincoln | 1X | 82% ★ | 1.23 | 1.16 | ✅ 3-0 |
 | 15:00 | England · League Two | Rochdale vs Chesterfield | X2 | 81% ★ | 1.23 | 1.14 |  |
-| 15:00 | England · Championship | Bristol City vs West Ham | X2 | 81% ★ | 1.24 | 1.16 |  |
-| 20:00 | England · Premier League | Leeds vs Everton | 1X | 80% ☆ | 1.25 | 1.18 |  |
-| 15:00 | England · Championship | Southampton vs Cardiff | 12 | 79% ☆ | 1.26 | 1.22 |  |
-| 15:00 | England · Championship | Birmingham vs Portsmouth | 1X | 79% ☆ | 1.26 | 1.18 |  |
+| 15:00 | England · Championship | Bristol City vs West Ham | X2 | 81% ★ | 1.24 | 1.16 | ✅ 1-2 |
+| 20:00 | England · Premier League | Leeds vs Everton | 1X | 80% ☆ | 1.25 | 1.18 | ✅ 3-1 |
+| 15:00 | England · Championship | Southampton vs Cardiff | 12 | 79% ☆ | 1.26 | 1.22 | ✅ 2-1 |
+| 15:00 | England · Championship | Birmingham vs Portsmouth | 1X | 79% ☆ | 1.26 | 1.18 | ✅ 2-1 |
 | 15:00 | England · League Two | Grimsby vs Tranmere | 1X | 78% ☆ | 1.28 | 1.19 |  |
 | 15:00 | England · League One | Reading vs Milton Keynes Dons | 12 | 77% ☆ | 1.31 | 1.24 |  |
 | 15:00 | England · League Two | York vs Salford | 12 | 76% ☆ | 1.32 | 1.24 |  |
-| 15:00 | England · Championship | Wrexham vs Bolton | 1X | 76% ☆ | 1.32 | 1.24 |  |
+| 15:00 | England · Championship | Wrexham vs Bolton | 1X | 76% ☆ | 1.32 | 1.24 | ❌ 1-2 |
 | 15:00 | England · League One | Wycombe vs Leicester | 12 | 76% ☆ | 1.32 | 1.26 |  |
 | 15:00 | England · League Two | Swindon vs Crawley Town | 12 | 75% ☆ | 1.33 | 1.25 |  |
 
@@ -297,15 +299,66 @@ _🔒 banker (safest tip) · ★ to ★★★ confidence · ☆ extra pick below
 | 14:00 | England · Premier League | Chelsea vs Newcastle | 1X | 77% ☆ | 1.30 | 1.22 |  |
 | 13:00 | Spain · La Liga | Villarreal vs Sevilla | 12 | 77% ☆ | 1.30 | 1.25 |  |
 
+
+## Monday 04 January 2027
+
+7 matches analysed across 4 leagues.
+
+### 🔥 BTTS & Over 2.5
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 20:00 | Spain · La Liga | Betis vs Alaves | BTTS & Over 2.5 | 47% ☆ | 2.14 | - |  |
+| 19:45 | France · Ligue 2 | Annecy vs St Etienne | BTTS & Over 2.5 | 44% ☆ | 2.26 | - |  |
+| 19:45 | France · Ligue 2 | Reims vs Laval | BTTS & Over 2.5 | 44% ☆ | 2.27 | - |  |
+| 18:00 | Spain · Segunda División | Leganes vs Celta B | BTTS & Over 2.5 | 43% ☆ | 2.34 | - |  |
+| 20:15 | Portugal · Primeira Liga | Estoril vs Maritimo | BTTS & Over 2.5 | 42% ☆ | 2.36 | - |  |
+| 19:45 | France · Ligue 2 | Metz vs Nancy | BTTS & Over 2.5 | 41% ☆ | 2.42 | - |  |
+
+### ⚽ Over 2.5 Goals
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 20:00 | Spain · La Liga | Betis vs Alaves | Over 2.5 | 58% ☆ | 1.71 | 1.60 |  |
+| 19:45 | France · Ligue 2 | Annecy vs St Etienne | Over 2.5 | 55% ☆ | 1.80 | 1.66 |  |
+| 19:45 | France · Ligue 2 | Reims vs Laval | Over 2.5 | 55% ☆ | 1.82 | 1.68 |  |
+| 18:00 | Spain · Segunda División | Leganes vs Celta B | Over 2.5 | 54% ☆ | 1.86 | 1.72 |  |
+| 20:15 | Portugal · Primeira Liga | Estoril vs Maritimo | Over 2.5 | 51% ☆ | 1.95 | 1.84 |  |
+| 20:00 | Spain · Segunda División | Eldense vs Ceuta | Over 2.5 | 51% ☆ | 1.96 | 1.82 |  |
+
+### 🎯 Both Teams To Score
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 20:00 | Spain · La Liga | Betis vs Alaves | BTTS Yes | 57% ☆ | 1.74 | - |  |
+| 19:45 | France · Ligue 2 | Annecy vs St Etienne | BTTS Yes | 55% ☆ | 1.82 | - |  |
+| 19:45 | France · Ligue 2 | Reims vs Laval | BTTS Yes | 55% ☆ | 1.83 | - |  |
+| 20:15 | Portugal · Primeira Liga | Estoril vs Maritimo | BTTS Yes | 54% ☆ | 1.85 | - |  |
+| 18:00 | Spain · Segunda División | Leganes vs Celta B | BTTS Yes | 54% ☆ | 1.86 | - |  |
+| 19:45 | France · Ligue 2 | Metz vs Nancy | BTTS Yes | 54% ☆ | 1.87 | - |  |
+| 20:00 | Spain · Segunda División | Eldense vs Ceuta | BTTS Yes | 51% ☆ | 1.96 | - |  |
+
+### 🛡️ Double Chance
+
+| Kick-off | League | Match | Tip | Probability | Fair odds | Market odds | Result |
+|---|---|---|---|---|---|---|---|
+| 20:00 | Spain · Segunda División | Eldense vs Ceuta | 1X | 81% ★ | 1.24 | 1.13 |  |
+| 20:00 | Spain · La Liga | Betis vs Alaves | 1X | 79% ☆ | 1.26 | 1.18 |  |
+| 18:00 | Spain · Segunda División | Leganes vs Celta B | 1X | 79% ☆ | 1.27 | 1.16 |  |
+| 19:45 | France · Ligue 2 | Annecy vs St Etienne | X2 | 78% ☆ | 1.28 | 1.15 |  |
+| 19:45 | France · Ligue 2 | Reims vs Laval | 1X | 78% ☆ | 1.29 | 1.17 |  |
+| 20:15 | Portugal · Primeira Liga | Estoril vs Maritimo | 12 | 76% ☆ | 1.32 | 1.27 |  |
+| 19:45 | France · Ligue 2 | Metz vs Nancy | 12 | 74% ☆ | 1.34 | 1.26 |  |
+
 ## 📊 Track record
 
 | Market | Last 7 days | Last 30 days | All time |
 |---|---|---|---|
-| 🔒 Bankers | 11/11 (100%), ROI +2% | 76/84 (90%), ROI -4% | 276/306 (90%), ROI -5% |
-| BTTS & Over 2.5 | 29/65 (45%) | 153/291 (53%) | 513/940 (55%) |
-| Over 2.5 Goals | 43/68 (63%), ROI -5% | 195/298 (65%), ROI -6% | 640/954 (67%), ROI -4% |
-| Both Teams To Score | 42/69 (61%) | 197/304 (65%) | 620/982 (63%) |
-| Double Chance | 60/76 (79%), ROI -10% | 284/342 (83%), ROI -6% | 914/1088 (84%), ROI -5% |
+| 🔒 Bankers | 3/3 (100%), ROI +1% | 76/84 (90%), ROI -4% | 277/307 (90%), ROI -5% |
+| BTTS & Over 2.5 | 24/53 (45%) | 150/285 (53%) | 514/942 (55%) |
+| Over 2.5 Goals | 37/57 (65%), ROI -1% | 193/292 (66%), ROI -5% | 644/958 (67%), ROI -4% |
+| Both Teams To Score | 33/54 (61%) | 192/298 (64%) | 621/984 (63%) |
+| Double Chance | 49/66 (74%), ROI -13% | 277/335 (83%), ROI -7% | 921/1096 (84%), ROI -5% |
 
 > Predictions are model probabilities, not certainties. Bet only what you can afford to lose. 18+ | Gamble responsibly.
 
